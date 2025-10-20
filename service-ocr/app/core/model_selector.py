@@ -1,0 +1,1 @@
+# Choisir entre les modeles ocr: EasyOCR ou TrOCR

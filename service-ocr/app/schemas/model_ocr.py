@@ -4,6 +4,7 @@ import re
 
 
 
+
 class OCRConsultation(BaseModel):
 
 
@@ -43,4 +44,6 @@ class OCRConsultation(BaseModel):
 			if v not in ["HOMME", "FEMME", "M", "F"]:
 				raise ValueError("Sexe invalide (valeurs possibles: M, F)")
 		return v
+
+
 

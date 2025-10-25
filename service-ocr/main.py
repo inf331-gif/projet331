@@ -1,5 +1,10 @@
 from fastapi import FastAPI
 from app.api import routes_upload, routes_ocr
+from app.core.database import Base, engine
+from app.models.ocr_model import Consultation
+
+# Creation automatique de la BD
+Base.metadata.create_all(bind=engine)
 
 
 # Initialisation de l'application

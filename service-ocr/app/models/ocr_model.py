@@ -14,4 +14,4 @@ class Consultation(Base):
 	symptomes = Column(String, nullable=False)
 	diagnostic = Column(String, nullable=False)
 	traitement = Column(String, nullable=False)
-	observation = Column(String, nullable=False)
+	observations = Column(String, nullable=False)

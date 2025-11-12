@@ -1,5 +1,5 @@
 from pydantic import BaseModel, Field, field_validator
-from datetime import date
+from datetime import datetime, date
 import re
 
 
@@ -18,18 +18,21 @@ class OCRConsultation(BaseModel):
 	symptomes: str = Field(..., description="Liste des symptomes du patient")
 	diagnostic: str = Field(..., description="Diagnostic du medecin")
 	traitement: str = Field(..., description="Traitement prescrit")
-	observation: str = Field(..., description="Observations complementaires")
+	observations: str = Field(..., description="Observations complementaires")
 
 
 	# Validation des champs du formulaire
 
 	@field_validator("date_consultation")
 	def validation_date(cls, v):
-		if v:
+		if isinstance(v, date):
+			return v
+		if isinstance(v, str):
 			match = re.match(r"\d{2}/\d{2}/\d{4}", v)
-			if not match:
-				raise ValueError("Le format de la date n'est pas valide (format attendu JJ/MM/AAAA)")
-		return v
+			if match:
+				return datetime.strptime(v, "%d/%m/%Y").date()
+		raise ValueError("date_consultation invalid")
+
 	
 	@field_validator("age")
 	def validation_age(cls, v):

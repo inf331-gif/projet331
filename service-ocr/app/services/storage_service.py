@@ -3,7 +3,7 @@ from app.schemas.model_ocr import OCRConsultation
 from app.models.ocr_model import Consultation
 
 
-def sauvergarde_consultation(db: Session, data: OCRConsultation):
+def sauvergarde_consultation(db: Session, consultation: OCRConsultation):
 	consultation = Consultation(
         date_consultation=consultation.date_consultation,
         nom_patient=consultation.nom_patient,

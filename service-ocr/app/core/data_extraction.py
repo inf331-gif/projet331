@@ -1,55 +1,116 @@
-# Transformation du texte extrait en champs
-
-
 import re
-from datetime import date
+from datetime import datetime
 from ..schemas.model_ocr import OCRConsultation
+from pydantic import ValidationError
 
+FIELD_MAP = {
+    "date_consultation": ["date", "date de consultation", "consultation date"],
+    "nom_patient": ["patient", "nom du patient", "patient name", "name"],
+    "age": ["age", "âge"],
+    "sexe": ["sexe", "gender", "sex"],
+    "adresse": ["adresse", "address", "village"],
+    "symptomes": ["symptomes", "symptoms"],
+    "diagnostic": ["diagnostic", "diagnosis"],
+    "traitement": ["traitement", "treatment"],
+    "observations": ["observations", "notes", "remarks"]
+}
+
+MULTILINE_FIELDS = ["symptomes", "diagnostic", "traitement", "observations"]
 
 class Donnees:
-	
-	def __init__(self):
-		self.champ_scores = {}
+    def __init__(self):
+        self.champ_scores = {}
 
-	def extraire_champ(self, text, pattern, champ_name=None, default=None, conf=1.0):
+    def extraire_valeur(self, texte, champ, conf=1.0):
+        """Extraction par champ avec gestion des champs multiline"""
+        if champ in MULTILINE_FIELDS:
+            autres_champs = [f for f in FIELD_MAP.keys() if f != champ]
+            stop_keywords = "|".join([kw for f in autres_champs for kw in FIELD_MAP[f]])
+            pattern = rf"\b(?:{'|'.join(FIELD_MAP[champ])})[:\s]*(.+?)(?=(?:{stop_keywords})[:\s]|$)"
+        else:
+            pattern = rf"\b(?:{'|'.join(FIELD_MAP[champ])})[:\s]*(.+?)(?:\n|$)"
 
-		match = re.search(pattern, text, re.IGNORECASE)
+        match = re.search(pattern, texte, re.IGNORECASE | re.DOTALL)
+        if match:
+            valeur = match.group(1).strip()
+            self.champ_scores[champ] = round(conf * 100, 2)
 
-		# Calculer le score de chaque champ
-		if champ_name:
-			self.champ_scores[champ_name] = round(conf*100, 2)
+            if champ == "sexe":
+                valeur = valeur.upper()
+                if valeur.startswith("M"):
+                    return "M"
+                elif valeur.startswith("F"):
+                    return "F"
+                else:
+                    return None
+            return valeur
+        return None
 
-		return match.group(1).strip() if match else default
-	
-	def structure_data(self, ocr_text):
+    def structure_data(self, ocr_results):
+        data = {}
+        texte_complet = "\n".join([block[1] for block in ocr_results])
+        confidences = [block[2] for block in ocr_results if isinstance(block[2], (float,int))]
+        conf_moy = (sum(confidences)/len(confidences)) if confidences else 1.0
 
-		# recuperer le texte ocr
-		texte = " ".join([block["texte"] for block in ocr_text])
+        for champ in FIELD_MAP.keys():
+            valeur = self.extraire_valeur(texte_complet, champ, conf=conf_moy)
+            if valeur:
+                data[champ] = valeur
 
-		data = {
-			"date_consultation": self.extraire_champ(texte, r"(\d{2}/\d{2}/\d{4})", "date_consultation"),
-            "nom_patient": self.extraire_champ(texte, r"Nom[:\s]+([A-Za-z\s]+)", "nom_patient"),
-            "age": self.extraire_champ(texte, r"Age[:\s]+(\d{1,3})", "age"),
-            "sexe": self.extraire_champ(texte, r"Sexe[:\s]+(M|F|H|Femme|Homme)", "sexe"),
-            "adresse": self.extraire_champ(texte, r"(?:Adresse|Village)[:\s]+([\w\s]+)", "adresse"),
-            "symptomes": self.extraire_champ(texte, r"Symptômes[:\s]+(.+?)Diagnostic", "symptomes"),
-            "diagnostic": self.extraire_champ(texte, r"Diagnostic[:\s]+(.+?)Traitement", "diagnostic"),
-            "traitement": self.extraire_champ(texte, r"Traitement[:\s]+(.+?)Observations", "traitement"),
-            "observations": self.extraire_champ(texte, r"Observations[:\s]+(.+)$", "observations"),
-        
-		}
+        # Normalisation Date
+        date_str = data.get("date_consultation")
+        parsed_date = None
+        if date_str:
+            date_str = date_str.strip()
+            for fmt in ("%d/%m/%Y","%d-%m-%Y","%d/%m/%y","%d-%m-%y","%Y-%m-%d"):
+                try:
+                    parsed_date = datetime.strptime(date_str, fmt).date()
+                    break
+                except ValueError:
+                    continue
+        data["date_consultation"] = parsed_date
 
+        # Normalisation Age
+        age = data.get("age")
+        if age:
+            match = re.search(r"\d+", str(age))
+            data["age"] = int(match.group(0)) if match else None
+        else:
+            data["age"] = None
 
-		# creation du modele pydantic
-		consultation = OCRConsultation(**data)
-		return consultation
-	
+        # Champs string
+        string_fields = ["nom_patient","sexe","adresse","symptomes","diagnostic","traitement","observations"]
+        for f in string_fields:
+            if f not in data or data[f] is None:
+                data[f] = ""
 
-	# Calcul du score de confiance du texte extrait
-	def score_global(self, ocr_text):
-		if not ocr_text:
-			return 0
-		
-		scores = [conf for _, _, conf in ocr_text]
-		return round(sum(scores)/len(scores) * 100, 2)
+        # Création du modèle Pydantic
+        try:
+            consultation = OCRConsultation(**data)
+        except ValidationError as e:
+            raise ValueError(f"Pydantic validation failed: {e.errors()}")
 
+        return consultation, self.champ_scores
+
+    def score_global(self, ocr_results):
+        if not ocr_results:
+            return 0.0
+        scores = [block[2] for block in ocr_results if len(block) > 2 and isinstance(block[2], (float, int))]
+        return round((sum(scores) / len(scores)) * 100, 2) if scores else 0.0
+
+    def structure_data_for_frontend(self, ocr_results):
+        """
+        Retourne les données pour le frontend sans sauvegarde.
+        """
+        consultation, champ_scores = self.structure_data(ocr_results)
+        fields_dict = consultation.dict()
+
+        # Ajouter les scores pour chaque champ
+        for champ in champ_scores.keys():
+            fields_dict[champ + "_score"] = champ_scores[champ]
+
+        return {
+            "fields": fields_dict,
+            "scores": champ_scores,
+            "score_global": self.score_global(ocr_results)
+        }

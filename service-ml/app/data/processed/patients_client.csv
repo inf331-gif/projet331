@@ -1,0 +1,3 @@
+age,sexe,adresse,symptomes,diagnostic,traitement,observations,date_consultation,age_range,mois,saison,fever,chills,headache,vomiting,fatigue,nausea,diarrhea,muscle_pain,abdominal_pain
+28,M,Village X,"fièvre, maux de tête",Paludisme,Chloroquine,Patient stable,12/10/2025,16-30,10,pluie,1,0,1,0,0,0,0,0,0
+34,F,Village Y,"fièvre, nausée",Paludisme,Artemisinin,Patient légèrement fiévreux,15/10/2025,31-50,10,pluie,1,0,0,0,0,1,0,0,0

@@ -1,0 +1,24 @@
+[
+    {
+        "Nom": "Jean Dupont",
+        "Age": 28,
+        "Sexe": "M",
+        "Adresse": "Village X",
+        "Symptomes": "fièvre, maux de tête",
+        "Diagnostic": "Paludisme",
+        "Traitement": "Chloroquine",
+        "Observations": "Patient stable",
+        "Date": "12/10/2025"
+    },
+    {
+        "Nom": "Marie Claire",
+        "Age": 34,
+        "Sexe": "F",
+        "Adresse": "Village Y",
+        "Symptomes": "fièvre, nausée",
+        "Diagnostic": "Paludisme",
+        "Traitement": "Artemisinin",
+        "Observations": "Patient légèrement fiévreux",
+        "Date": "15/10/2025"
+    }
+]

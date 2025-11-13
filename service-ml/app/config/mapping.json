@@ -1,0 +1,20 @@
+{
+    "Nom complet": "nom",
+    "Name": "nom",
+    "Prenom": "prenom",
+    "CNI": "cni",
+    "Telephone": "telephone",
+    "Phone": "telephone",
+    "Adresse exacte": "adresse_exacte",
+    "Email": "email",
+    "Age": "age",
+    "Sexe": "sexe",
+    "Genre": "sexe",
+    "Date Consultation": "date_consultation",
+    "Date": "date_consultation",
+    "Symptômes": "symptomes",
+    "Symptomes": "symptomes",
+    "Diagnostic": "diagnostic",
+    "Resultat": "resultat",
+    "Prescription": "prescription"
+}

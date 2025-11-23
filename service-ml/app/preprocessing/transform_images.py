@@ -9,19 +9,12 @@ from app.config import settings
 TAILLE_IMAGE = settings.TAILLE_IMAGE
 
 def traduire_niveau_gris(df: pd.DataFrame) -> np.ndarray:
-    """Convertit les features numériques en tableau de niveaux de gris."""
     
-    # Sélectionner uniquement les nombres
     df_numerique = df.select_dtypes(include=np.number)
     
     if df_numerique.empty:
-        # On évite le print ici pour ne pas spammer les logs si c'est attendu
         return np.array([])
-    
-    # --- CORRECTIF CRITIQUE ---
-    # On force la conversion en float32 standard de NumPy.
-    # Cela résout l'erreur "loop of ufunc does not support argument 0..."
-    # qui arrive quand on passe des types Pandas (Int64/Float64) à np.round()
+
     try:
         # 1. On remplace les NaN par 0
         df_clean = df_numerique.fillna(0)
@@ -72,10 +65,7 @@ def sauvergarde_images(image: np.ndarray, filepath: Path):
     cv2.imwrite(str(filepath), image)
     
 def generer_sauvergarde_image(df_x: pd.DataFrame, df_y: pd.Series, repertoire: Path, taille_cible: int):
-    """
-    Fonction principale appelée par services.py pour générer tout le lot d'images.
-    """
-    # Nettoyage du dossier avant génération pour éviter les mélanges
+
     if repertoire.exists():
         try:
             shutil.rmtree(repertoire)
@@ -89,13 +79,12 @@ def generer_sauvergarde_image(df_x: pd.DataFrame, df_y: pd.Series, repertoire: P
     count_success = 0
     count_errors = 0
     
-    # Itération sur les index pour garantir l'alignement X et y
     for idx in df_x.index:
         try:
-            # 1. Extraction Features (garder format DataFrame pour préserver les noms de colonnes si besoin)
+            # 1. Extraction Features 
             row_x = df_x.loc[[idx]]
             
-            # 2. Extraction Label (vérification existence)
+            # 2. Extraction Label 
             if idx not in df_y.index:
                 continue
             val_y = df_y.loc[idx]
@@ -103,17 +92,16 @@ def generer_sauvergarde_image(df_x: pd.DataFrame, df_y: pd.Series, repertoire: P
             # 3. Traitement
             gris = traduire_niveau_gris(row_x)
             
-            # Si la conversion a échoué (tableau vide), on passe
+
             if gris.size == 0:
                 count_errors += 1
                 continue
                 
             image_rgb = transformation_image(gris, taille_cible)
             
-            # Sécurité supplémentaire pour OpenCV
+
             image_uint8 = np.clip(image_rgb, 0, 255).astype(np.uint8)
             
-            # 4. Sauvegarde : format image_ID_LABEL.png
             filename = f"image_{idx}_{int(val_y)}.png"
             filepath = repertoire / filename
             

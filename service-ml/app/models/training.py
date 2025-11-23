@@ -31,8 +31,7 @@ IMAGE_SIZE = settings.TAILLE_IMAGE
 CHANNELS = settings.CHANNELS
 
 DEVICE = torch.device("cuda" if torch.cuda.is_available() else "cpu")
-MODEL_DIR = Path("models")
-MODEL_DIR.mkdir(parents=True, exist_ok=True)
+MODEL_DIR = settings.BASE_DIR / "models"
 BEST_MODEL_PATH = MODEL_DIR / "best_model.pt"
 
 
@@ -159,7 +158,7 @@ def entrainement(
 	batch_size : int = BATCH_SIZE,
 	n_epochs: int = NOMBRE_EPOQUE,
 	patience : int =PATIENCE
-)  :
+    )  :
     
     train_loader, val_loader, test_loader = dataloaders(train_dir, val_dir, test_dir, batch_size)  
     
@@ -169,6 +168,7 @@ def entrainement(
     criterion = nn.CrossEntropyLoss()
     
     best_val_loss = float("inf")
+    best_val_acc = 0.0
     n_epochs_no_improve = 0
     
     
@@ -182,6 +182,7 @@ def entrainement(
         
         if val_loss < best_val_loss:
             best_val_loss = val_loss
+            best_val_acc = val_acc
             n_epochs_no_improve = 0
             
             torch.save({
@@ -201,7 +202,17 @@ def entrainement(
         
     test_loss, test_acc = boucle_evaluation(model, criterion, test_loader, DEVICE)
     
-    return model
+    if BEST_MODEL_PATH.exists():
+        checkpoint = torch.load(BEST_MODEL_PATH, map_location=DEVICE)
+        model.load_state_dict(checkpoint["models_stae_dict"])
+
+    metrics = {
+        "val_loss": round(best_val_loss, 4),
+        "val_accuracy": round(best_val_acc, 4),
+        "test_accuracy": round(test_acc, 4)
+    }
+    
+    return model, metrics
 
 if __name__ == "__main__":
     entrainement()

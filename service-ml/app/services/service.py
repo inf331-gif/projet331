@@ -7,7 +7,7 @@ import logging
 from app.config import settings
 from app.datasets import generateur
 from app.preprocessing import cleaning, transform_images
-from app.models import training 
+from app.models import training, versioning
 from app.models.schemas import PatientInput
 from app.services.etat import DEVICE
 
@@ -54,12 +54,11 @@ def preprocess_input_to_tensor(data: PatientInput) -> torch.Tensor:
 
 
 def pipeline_orchestrator(ml_models_dict):
-    """
-    Exécute tout le flux de travail ML (Extraction -> Train -> Reload)
-    NOTE: On passe ml_models_dict en argument pour pouvoir le mettre à jour.
-    """
+
     logger.info("--- DÉBUT PIPELINE RÉ-ENTRAÎNEMENT ---")
+    
     try:
+        
         # Etape 1: Extraction & Génération CSV
         logger.info("1. Génération du dataset depuis la DB...")
         generateur.generer_dataset(from_db=True, save=True)
@@ -81,7 +80,19 @@ def pipeline_orchestrator(ml_models_dict):
         
         # Etape 4: Entraînement
         logger.info("4. Entraînement du modèle CNN...")
-        new_model = training.entrainement() # Sauvegarde best_model.pt
+        new_model, metrics = training.entrainement() 
+        
+        try:
+            params = {
+                "epochs": settings.NOMBRE_EPOQUE,
+                "lr": settings.LEARNING_RATE,
+                "batch_size": settings.BATCH_SIZE,
+                "image_size": settings.TAILLE_IMAGE
+            }
+            v_id = versioning.enregistrer_nouvelle_version(metrics = metrics, params = params, dataset_info="Mise a jour automatique OCR")
+            logger.info(f"Version {v_id} archive")
+        except Exception as e:
+            logger.warning(f"Erreur versioning: {e}")
         
         # Etape 5: Hot-Reload
         logger.info("5. Mise à jour du modèle en mémoire...")

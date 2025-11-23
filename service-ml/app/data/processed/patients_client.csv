@@ -1,3 +1,1201 @@
-age,sexe,adresse,symptomes,diagnostic,traitement,observations,date_consultation,age_range,mois,saison,fever,chills,headache,vomiting,fatigue,nausea,diarrhea,muscle_pain,abdominal_pain
-28,M,Village X,"fièvre, maux de tête",Paludisme,Chloroquine,Patient stable,12/10/2025,16-30,10,pluie,1,0,1,0,0,0,0,0,0
-34,F,Village Y,"fièvre, nausée",Paludisme,Artemisinin,Patient légèrement fiévreux,15/10/2025,31-50,10,pluie,1,0,0,0,0,1,0,0,0
+id,age,sexe,temperature,date_consultation,symptomes,diagnostic,traitement,observations,age_range,mois,saison,fever,chills,headache,vomiting,fatigue,nausea,diarrhea,muscle_pain,abdominal_pain,malaria_test
+rid_57468845,22,M,41.1,08/02/2025,"fièvre, maux de tête, vomissements",Paludisme simple,Coartem,Patient simulé,16-30,2,seche,0,0,0,0,0,0,0,0,0,1
+rid_19591808,52,F,36.7,23/11/2025,maux de tête,R.A.S,Paracétamol,Patient simulé,51-70,11,seche,0,0,0,0,0,0,0,0,0,0
+rid_8939885,14,F,38.7,30/11/2024,"fièvre, frissons, vomissements",Paludisme simple,Coartem,Patient simulé,6-15,11,seche,0,0,0,0,0,0,0,0,0,1
+rid_16054452,42,F,37.2,25/04/2025,"maux de tête, frissons, fatigue",R.A.S,Paracétamol,Patient simulé,31-50,4,seche,0,0,0,0,0,0,0,0,0,0
+rid_40972270,28,M,38.5,16/10/2025,"fièvre, fatigue",R.A.S,Paracétamol,Patient simulé,16-30,10,pluie,0,0,0,0,0,0,0,0,0,0
+rid_40049159,74,M,40.3,21/12/2024,"fièvre, maux de tête, frissons, vomissements, fatigue",Paludisme simple,Coartem,Patient simulé,70+,12,seche,0,0,0,0,0,0,0,0,0,1
+rid_39147633,24,M,39.4,03/10/2025,"fièvre, vomissements, fatigue",R.A.S,Paracétamol,Patient simulé,16-30,10,pluie,0,0,0,0,0,0,0,0,0,0
+rid_82271801,62,F,37.5,15/10/2025,fatigue,R.A.S,Paracétamol,Patient simulé,51-70,10,pluie,0,0,0,0,0,0,0,0,0,0
+rid_84873252,4,M,36.3,29/03/2025,vomissements,R.A.S,Paracétamol,Patient simulé,0-5,3,seche,0,0,0,0,0,0,0,0,0,0
+rid_20663269,37,F,38.4,15/11/2025,"fièvre, frissons, fatigue",R.A.S,Paracétamol,Patient simulé,31-50,11,seche,0,0,0,0,0,0,0,0,0,0
+rid_35158280,33,F,36.1,20/06/2025,"maux de tête, fatigue",R.A.S,Paracétamol,Patient simulé,31-50,6,pluie,0,0,0,0,0,0,0,0,0,0
+rid_60682999,65,M,40.1,07/01/2025,"fièvre, maux de tête, fatigue",R.A.S,Paracétamol,Patient simulé,51-70,1,seche,0,0,0,0,0,0,0,0,0,0
+rid_33836490,36,M,39.9,02/11/2025,"fièvre, maux de tête",Paludisme simple,Coartem,Patient simulé,31-50,11,seche,0,0,0,0,0,0,0,0,0,1
+rid_247889,74,F,41.0,28/05/2025,"fièvre, fatigue",R.A.S,Paracétamol,Patient simulé,70+,5,pluie,0,0,0,0,0,0,0,0,0,0
+rid_72385953,70,M,39.8,05/12/2024,fièvre,R.A.S,Paracétamol,Patient simulé,51-70,12,seche,0,0,0,0,0,0,0,0,0,0
+rid_53481836,76,F,40.6,21/07/2025,"fièvre, frissons",Paludisme simple,Coartem,Patient simulé,70+,7,pluie,0,0,0,0,0,0,0,0,0,1
+rid_58226177,3,F,37.7,30/11/2024,maux de tête,R.A.S,Paracétamol,Patient simulé,0-5,11,seche,0,0,0,0,0,0,0,0,0,0
+rid_28665534,28,F,38.4,18/10/2025,"fièvre, maux de tête, fatigue",R.A.S,Paracétamol,Patient simulé,16-30,10,pluie,0,0,0,0,0,0,0,0,0,0
+rid_42463684,44,M,39.4,09/01/2025,"fièvre, maux de tête",Paludisme simple,Coartem,Patient simulé,31-50,1,seche,0,0,0,0,0,0,0,0,0,1
+rid_93410356,1,F,41.2,09/10/2025,"fièvre, maux de tête",Paludisme simple,Coartem,Patient simulé,0-5,10,pluie,0,0,0,0,0,0,0,0,0,1
+rid_21206034,29,F,41.0,22/04/2025,"fièvre, frissons",Paludisme simple,Coartem,Patient simulé,16-30,4,seche,0,0,0,0,0,0,0,0,0,1
+rid_142700,60,M,36.3,02/05/2025,"frissons, fatigue",R.A.S,Paracétamol,Patient simulé,51-70,5,pluie,0,0,0,0,0,0,0,0,0,0
+rid_24220709,22,M,38.2,16/09/2025,"fièvre, fatigue",R.A.S,Paracétamol,Patient simulé,16-30,9,pluie,0,0,0,0,0,0,0,0,0,0
+rid_32629093,27,F,37.8,18/04/2025,"maux de tête, vomissements",R.A.S,Paracétamol,Patient simulé,16-30,4,seche,0,0,0,0,0,0,0,0,0,0
+rid_17060159,24,F,38.3,01/09/2025,"fièvre, fatigue",Paludisme simple,Coartem,Patient simulé,16-30,9,pluie,0,0,0,0,0,0,0,0,0,1
+rid_30094800,12,F,41.4,16/06/2025,fièvre,R.A.S,Paracétamol,Patient simulé,6-15,6,pluie,0,0,0,0,0,0,0,0,0,0
+rid_72058117,19,M,40.1,01/03/2025,"fièvre, maux de tête, frissons",Paludisme simple,Coartem,Patient simulé,16-30,3,seche,0,0,0,0,0,0,0,0,0,1
+rid_80956300,44,M,36.4,27/09/2025,maux de tête,R.A.S,Paracétamol,Patient simulé,31-50,9,pluie,0,0,0,0,0,0,0,0,0,0
+rid_2430594,2,F,40.3,12/03/2025,"fièvre, maux de tête",R.A.S,Paracétamol,Patient simulé,0-5,3,seche,0,0,0,0,0,0,0,0,0,0
+rid_43809716,58,M,36.4,05/07/2025,,R.A.S,Paracétamol,Patient simulé,51-70,7,pluie,0,0,0,0,0,0,0,0,0,0
+rid_1825735,13,M,37.2,21/11/2025,fatigue,R.A.S,Paracétamol,Patient simulé,6-15,11,seche,0,0,0,0,0,0,0,0,0,0
+rid_7260313,58,F,39.9,01/05/2025,fièvre,R.A.S,Paracétamol,Patient simulé,51-70,5,pluie,0,0,0,0,0,0,0,0,0,0
+rid_88357994,16,M,40.2,01/02/2025,"fièvre, maux de tête, fatigue",Paludisme simple,Coartem,Patient simulé,16-30,2,seche,0,0,0,0,0,0,0,0,0,1
+rid_57998573,66,F,36.6,09/06/2025,"maux de tête, frissons, vomissements, fatigue",R.A.S,Paracétamol,Patient simulé,51-70,6,pluie,0,0,0,0,0,0,0,0,0,0
+rid_99641598,21,F,38.0,05/05/2025,"frissons, fatigue",R.A.S,Paracétamol,Patient simulé,16-30,5,pluie,0,0,0,0,0,0,0,0,0,0
+rid_33480417,47,M,36.2,01/10/2025,maux de tête,R.A.S,Paracétamol,Patient simulé,31-50,10,pluie,0,0,0,0,0,0,0,0,0,0
+rid_36511337,16,M,40.2,20/02/2025,"fièvre, frissons",Paludisme simple,Coartem,Patient simulé,16-30,2,seche,0,0,0,0,0,0,0,0,0,1
+rid_34657017,36,F,41.1,18/02/2025,"fièvre, fatigue",R.A.S,Paracétamol,Patient simulé,31-50,2,seche,0,0,0,0,0,0,0,0,0,0
+rid_3306467,57,M,36.2,29/08/2025,frissons,Paludisme simple,Coartem,Patient simulé,51-70,8,pluie,0,0,0,0,0,0,0,0,0,1
+rid_90782514,34,F,41.3,25/12/2024,"fièvre, fatigue",R.A.S,Paracétamol,Patient simulé,31-50,12,seche,0,0,0,0,0,0,0,0,0,0
+rid_56887204,74,F,39.9,18/04/2025,fièvre,R.A.S,Paracétamol,Patient simulé,70+,4,seche,0,0,0,0,0,0,0,0,0,0
+rid_27634370,79,M,39.7,15/06/2025,"fièvre, frissons, fatigue",Paludisme simple,Coartem,Patient simulé,70+,6,pluie,0,0,0,0,0,0,0,0,0,1
+rid_92594228,36,F,38.6,10/02/2025,"fièvre, fatigue",R.A.S,Paracétamol,Patient simulé,31-50,2,seche,0,0,0,0,0,0,0,0,0,0
+rid_18873302,17,F,41.5,14/06/2025,"fièvre, frissons, vomissements, fatigue",R.A.S,Paracétamol,Patient simulé,16-30,6,pluie,0,0,0,0,0,0,0,0,0,0
+rid_78277651,46,F,39.5,09/02/2025,"fièvre, fatigue",R.A.S,Paracétamol,Patient simulé,31-50,2,seche,0,0,0,0,0,0,0,0,0,0
+rid_21337789,10,F,41.2,25/08/2025,fièvre,Paludisme simple,Coartem,Patient simulé,6-15,8,pluie,0,0,0,0,0,0,0,0,0,1
+rid_34482226,34,M,38.7,28/05/2025,"fièvre, maux de tête, fatigue",Paludisme simple,Coartem,Patient simulé,31-50,5,pluie,0,0,0,0,0,0,0,0,0,1
+rid_91517952,79,F,36.2,14/07/2025,frissons,R.A.S,Paracétamol,Patient simulé,70+,7,pluie,0,0,0,0,0,0,0,0,0,0
+rid_4355267,15,M,36.8,25/12/2024,"maux de tête, fatigue",R.A.S,Paracétamol,Patient simulé,6-15,12,seche,0,0,0,0,0,0,0,0,0,0
+rid_68264345,43,F,38.8,08/08/2025,"fièvre, maux de tête, frissons, fatigue",R.A.S,Paracétamol,Patient simulé,31-50,8,pluie,0,0,0,0,0,0,0,0,0,0
+rid_78434073,46,F,37.5,26/08/2025,maux de tête,R.A.S,Paracétamol,Patient simulé,31-50,8,pluie,0,0,0,0,0,0,0,0,0,0
+rid_64979973,24,F,36.7,21/09/2025,,R.A.S,Paracétamol,Patient simulé,16-30,9,pluie,0,0,0,0,0,0,0,0,0,0
+rid_47103838,9,M,39.0,26/01/2025,"fièvre, frissons",R.A.S,Paracétamol,Patient simulé,6-15,1,seche,0,0,0,0,0,0,0,0,0,0
+rid_57777718,48,M,40.8,31/07/2025,"fièvre, maux de tête, fatigue",R.A.S,Paracétamol,Patient simulé,31-50,7,pluie,0,0,0,0,0,0,0,0,0,0
+rid_62383544,74,M,40.2,10/02/2025,"fièvre, fatigue",R.A.S,Paracétamol,Patient simulé,70+,2,seche,0,0,0,0,0,0,0,0,0,0
+rid_44799856,9,F,38.9,23/05/2025,"fièvre, maux de tête, fatigue",Paludisme simple,Coartem,Patient simulé,6-15,5,pluie,0,0,0,0,0,0,0,0,0,1
+rid_78356766,57,F,38.0,03/12/2024,,Paludisme simple,Coartem,Patient simulé,51-70,12,seche,0,0,0,0,0,0,0,0,0,1
+rid_17743823,13,F,39.5,19/08/2025,"fièvre, maux de tête",Paludisme simple,Coartem,Patient simulé,6-15,8,pluie,0,0,0,0,0,0,0,0,0,1
+rid_71760605,10,M,39.1,25/08/2025,"fièvre, fatigue",R.A.S,Paracétamol,Patient simulé,6-15,8,pluie,0,0,0,0,0,0,0,0,0,0
+rid_92232864,75,M,36.8,30/07/2025,"maux de tête, vomissements",R.A.S,Paracétamol,Patient simulé,70+,7,pluie,0,0,0,0,0,0,0,0,0,0
+rid_6871758,68,M,37.4,02/12/2024,fatigue,R.A.S,Paracétamol,Patient simulé,51-70,12,seche,0,0,0,0,0,0,0,0,0,0
+rid_4303762,29,F,39.2,02/02/2025,"fièvre, fatigue",R.A.S,Paracétamol,Patient simulé,16-30,2,seche,0,0,0,0,0,0,0,0,0,0
+rid_19003749,5,M,37.4,28/01/2025,fatigue,R.A.S,Paracétamol,Patient simulé,0-5,1,seche,0,0,0,0,0,0,0,0,0,0
+rid_27199493,31,F,37.3,28/10/2025,"maux de tête, fatigue",R.A.S,Paracétamol,Patient simulé,31-50,10,pluie,0,0,0,0,0,0,0,0,0,0
+rid_11959602,6,M,38.9,05/04/2025,"fièvre, fatigue",R.A.S,Paracétamol,Patient simulé,6-15,4,seche,0,0,0,0,0,0,0,0,0,0
+rid_72929509,58,M,36.7,05/04/2025,maux de tête,R.A.S,Paracétamol,Patient simulé,51-70,4,seche,0,0,0,0,0,0,0,0,0,0
+rid_517366,22,F,36.6,26/03/2025,vomissements,R.A.S,Paracétamol,Patient simulé,16-30,3,seche,0,0,0,0,0,0,0,0,0,0
+rid_52856448,45,M,37.4,11/06/2025,maux de tête,R.A.S,Paracétamol,Patient simulé,31-50,6,pluie,0,0,0,0,0,0,0,0,0,0
+rid_92732014,40,F,36.8,25/01/2025,"frissons, fatigue",R.A.S,Paracétamol,Patient simulé,31-50,1,seche,0,0,0,0,0,0,0,0,0,0
+rid_12100320,53,F,36.3,26/12/2024,,R.A.S,Paracétamol,Patient simulé,51-70,12,seche,0,0,0,0,0,0,0,0,0,0
+rid_71175106,76,M,40.5,06/01/2025,fièvre,R.A.S,Paracétamol,Patient simulé,70+,1,seche,0,0,0,0,0,0,0,0,0,0
+rid_70161363,26,F,37.4,21/12/2024,"maux de tête, fatigue",R.A.S,Paracétamol,Patient simulé,16-30,12,seche,0,0,0,0,0,0,0,0,0,0
+rid_84077475,40,M,39.9,18/11/2025,"fièvre, frissons",Paludisme simple,Coartem,Patient simulé,31-50,11,seche,0,0,0,0,0,0,0,0,0,1
+rid_87751239,78,M,36.1,30/10/2025,vomissements,R.A.S,Paracétamol,Patient simulé,70+,10,pluie,0,0,0,0,0,0,0,0,0,0
+rid_71161053,8,M,36.7,11/04/2025,frissons,R.A.S,Paracétamol,Patient simulé,6-15,4,seche,0,0,0,0,0,0,0,0,0,0
+rid_87537913,11,F,36.8,22/02/2025,frissons,R.A.S,Paracétamol,Patient simulé,6-15,2,seche,0,0,0,0,0,0,0,0,0,0
+rid_33124361,38,M,38.4,26/08/2025,"fièvre, maux de tête, vomissements, fatigue",Paludisme simple,Coartem,Patient simulé,31-50,8,pluie,0,0,0,0,0,0,0,0,0,1
+rid_70226060,70,M,38.2,30/07/2025,"fièvre, frissons",R.A.S,Paracétamol,Patient simulé,51-70,7,pluie,0,0,0,0,0,0,0,0,0,0
+rid_20147989,28,F,36.9,13/09/2025,maux de tête,R.A.S,Paracétamol,Patient simulé,16-30,9,pluie,0,0,0,0,0,0,0,0,0,0
+rid_13688317,56,M,40.9,28/03/2025,"fièvre, frissons, vomissements, fatigue",Paludisme simple,Coartem,Patient simulé,51-70,3,seche,0,0,0,0,0,0,0,0,0,1
+rid_56506868,73,F,38.8,02/11/2025,"fièvre, maux de tête, frissons",Paludisme simple,Coartem,Patient simulé,70+,11,seche,0,0,0,0,0,0,0,0,0,1
+rid_45221108,41,F,40.5,29/04/2025,"fièvre, fatigue",R.A.S,Paracétamol,Patient simulé,31-50,4,seche,0,0,0,0,0,0,0,0,0,0
+rid_10074250,4,M,39.4,31/10/2025,"fièvre, fatigue",R.A.S,Paracétamol,Patient simulé,0-5,10,pluie,0,0,0,0,0,0,0,0,0,0
+rid_73413563,74,M,40.3,07/02/2025,"fièvre, fatigue",Paludisme simple,Coartem,Patient simulé,70+,2,seche,0,0,0,0,0,0,0,0,0,1
+rid_51025366,76,M,37.6,17/01/2025,,R.A.S,Paracétamol,Patient simulé,70+,1,seche,0,0,0,0,0,0,0,0,0,0
+rid_82407022,34,F,40.8,17/08/2025,"fièvre, maux de tête",Paludisme simple,Coartem,Patient simulé,31-50,8,pluie,0,0,0,0,0,0,0,0,0,1
+rid_65929534,79,F,36.3,21/05/2025,"maux de tête, fatigue",R.A.S,Paracétamol,Patient simulé,70+,5,pluie,0,0,0,0,0,0,0,0,0,0
+rid_44273764,23,M,40.7,23/06/2025,"fièvre, maux de tête, vomissements",Paludisme simple,Coartem,Patient simulé,16-30,6,pluie,0,0,0,0,0,0,0,0,0,1
+rid_55185557,80,F,36.6,21/12/2024,"frissons, vomissements, fatigue",R.A.S,Paracétamol,Patient simulé,70+,12,seche,0,0,0,0,0,0,0,0,0,0
+rid_65930668,68,M,36.9,08/05/2025,"frissons, vomissements",R.A.S,Paracétamol,Patient simulé,51-70,5,pluie,0,0,0,0,0,0,0,0,0,0
+rid_73155088,77,F,39.7,06/06/2025,"fièvre, frissons, vomissements, fatigue",Paludisme simple,Coartem,Patient simulé,70+,6,pluie,0,0,0,0,0,0,0,0,0,1
+rid_58675377,50,M,41.0,11/01/2025,"fièvre, maux de tête, frissons, fatigue",Paludisme simple,Coartem,Patient simulé,31-50,1,seche,0,0,0,0,0,0,0,0,0,1
+rid_97789990,50,F,36.7,16/11/2025,"maux de tête, frissons, vomissements, fatigue",R.A.S,Paracétamol,Patient simulé,31-50,11,seche,0,0,0,0,0,0,0,0,0,0
+rid_27760317,77,F,37.9,12/07/2025,maux de tête,R.A.S,Paracétamol,Patient simulé,70+,7,pluie,0,0,0,0,0,0,0,0,0,0
+rid_11888544,16,F,40.9,17/10/2025,"fièvre, maux de tête, fatigue",Paludisme simple,Coartem,Patient simulé,16-30,10,pluie,0,0,0,0,0,0,0,0,0,1
+rid_241443,43,M,38.5,15/12/2024,"fièvre, frissons",R.A.S,Paracétamol,Patient simulé,31-50,12,seche,0,0,0,0,0,0,0,0,0,0
+rid_99262049,33,F,38.2,16/12/2024,"fièvre, fatigue",R.A.S,Paracétamol,Patient simulé,31-50,12,seche,0,0,0,0,0,0,0,0,0,0
+rid_59807992,72,F,40.7,01/03/2025,"fièvre, maux de tête, vomissements",Paludisme simple,Coartem,Patient simulé,70+,3,seche,0,0,0,0,0,0,0,0,0,1
+rid_40159302,59,F,39.6,04/09/2025,"fièvre, maux de tête",Paludisme simple,Coartem,Patient simulé,51-70,9,pluie,0,0,0,0,0,0,0,0,0,1
+rid_77191836,11,M,36.0,05/10/2025,"vomissements, fatigue",R.A.S,Paracétamol,Patient simulé,6-15,10,pluie,0,0,0,0,0,0,0,0,0,0
+rid_50714416,19,M,40.2,01/01/2025,"fièvre, maux de tête",Paludisme simple,Coartem,Patient simulé,16-30,1,seche,0,0,0,0,0,0,0,0,0,1
+rid_17968022,39,M,39.7,16/01/2025,"fièvre, frissons, fatigue",Paludisme simple,Coartem,Patient simulé,31-50,1,seche,0,0,0,0,0,0,0,0,0,1
+rid_62058821,3,F,36.1,13/04/2025,"frissons, vomissements",R.A.S,Paracétamol,Patient simulé,0-5,4,seche,0,0,0,0,0,0,0,0,0,0
+rid_57899426,65,F,37.3,16/09/2025,"maux de tête, frissons",Paludisme simple,Coartem,Patient simulé,51-70,9,pluie,0,0,0,0,0,0,0,0,0,1
+rid_37926563,22,M,38.0,28/01/2025,,R.A.S,Paracétamol,Patient simulé,16-30,1,seche,0,0,0,0,0,0,0,0,0,0
+rid_55020237,16,F,36.5,29/01/2025,"maux de tête, vomissements",R.A.S,Paracétamol,Patient simulé,16-30,1,seche,0,0,0,0,0,0,0,0,0,0
+rid_32927475,21,M,39.0,30/06/2025,fièvre,R.A.S,Paracétamol,Patient simulé,16-30,6,pluie,0,0,0,0,0,0,0,0,0,0
+rid_16817496,76,F,37.2,10/06/2025,fatigue,R.A.S,Paracétamol,Patient simulé,70+,6,pluie,0,0,0,0,0,0,0,0,0,0
+rid_97860101,49,F,38.2,26/09/2025,"fièvre, vomissements",R.A.S,Paracétamol,Patient simulé,31-50,9,pluie,0,0,0,0,0,0,0,0,0,0
+rid_17844435,34,F,36.7,11/03/2025,"frissons, vomissements",R.A.S,Paracétamol,Patient simulé,31-50,3,seche,0,0,0,0,0,0,0,0,0,0
+rid_11199231,10,M,40.6,24/10/2025,"fièvre, frissons, vomissements, fatigue",Paludisme simple,Coartem,Patient simulé,6-15,10,pluie,0,0,0,0,0,0,0,0,0,1
+rid_978694,33,M,36.9,04/08/2025,,R.A.S,Paracétamol,Patient simulé,31-50,8,pluie,0,0,0,0,0,0,0,0,0,0
+rid_40320389,4,F,39.0,07/10/2025,fièvre,R.A.S,Paracétamol,Patient simulé,0-5,10,pluie,0,0,0,0,0,0,0,0,0,0
+rid_36072201,27,F,41.0,14/09/2025,"fièvre, fatigue",Paludisme simple,Coartem,Patient simulé,16-30,9,pluie,0,0,0,0,0,0,0,0,0,1
+rid_30104781,58,F,36.5,23/05/2025,fatigue,R.A.S,Paracétamol,Patient simulé,51-70,5,pluie,0,0,0,0,0,0,0,0,0,0
+rid_21771050,5,F,38.6,15/12/2024,"fièvre, maux de tête, frissons",Paludisme simple,Coartem,Patient simulé,0-5,12,seche,0,0,0,0,0,0,0,0,0,1
+rid_6295191,49,F,38.2,31/08/2025,"fièvre, fatigue",R.A.S,Paracétamol,Patient simulé,31-50,8,pluie,0,0,0,0,0,0,0,0,0,0
+rid_93395239,11,F,38.5,09/09/2025,"fièvre, frissons, fatigue",R.A.S,Paracétamol,Patient simulé,6-15,9,pluie,0,0,0,0,0,0,0,0,0,0
+rid_58906369,34,F,38.9,06/10/2025,fièvre,R.A.S,Paracétamol,Patient simulé,31-50,10,pluie,0,0,0,0,0,0,0,0,0,0
+rid_21371174,78,F,36.8,19/09/2025,fatigue,R.A.S,Paracétamol,Patient simulé,70+,9,pluie,0,0,0,0,0,0,0,0,0,0
+rid_90509636,63,M,37.6,03/05/2025,"maux de tête, vomissements",R.A.S,Paracétamol,Patient simulé,51-70,5,pluie,0,0,0,0,0,0,0,0,0,0
+rid_24480236,24,M,39.7,24/01/2025,fièvre,R.A.S,Paracétamol,Patient simulé,16-30,1,seche,0,0,0,0,0,0,0,0,0,0
+rid_11954644,48,M,39.1,15/11/2025,"fièvre, vomissements",R.A.S,Paracétamol,Patient simulé,31-50,11,seche,0,0,0,0,0,0,0,0,0,0
+rid_54555514,31,F,36.4,10/04/2025,"maux de tête, frissons, fatigue",R.A.S,Paracétamol,Patient simulé,31-50,4,seche,0,0,0,0,0,0,0,0,0,0
+rid_89798952,31,M,38.2,21/05/2025,"fièvre, maux de tête, frissons, fatigue",R.A.S,Paracétamol,Patient simulé,31-50,5,pluie,0,0,0,0,0,0,0,0,0,0
+rid_2105330,33,F,36.2,13/04/2025,maux de tête,R.A.S,Paracétamol,Patient simulé,31-50,4,seche,0,0,0,0,0,0,0,0,0,0
+rid_45910325,24,M,41.2,11/08/2025,"fièvre, maux de tête, frissons, fatigue",Paludisme simple,Coartem,Patient simulé,16-30,8,pluie,0,0,0,0,0,0,0,0,0,1
+rid_15995184,48,M,36.1,03/05/2025,"maux de tête, fatigue",R.A.S,Paracétamol,Patient simulé,31-50,5,pluie,0,0,0,0,0,0,0,0,0,0
+rid_20617262,72,M,41.3,09/10/2025,"fièvre, fatigue",R.A.S,Paracétamol,Patient simulé,70+,10,pluie,0,0,0,0,0,0,0,0,0,0
+rid_21114862,80,M,41.4,13/04/2025,"fièvre, maux de tête",Paludisme simple,Coartem,Patient simulé,70+,4,seche,0,0,0,0,0,0,0,0,0,1
+rid_29726561,30,M,38.4,07/02/2025,"fièvre, vomissements, fatigue",R.A.S,Paracétamol,Patient simulé,16-30,2,seche,0,0,0,0,0,0,0,0,0,0
+rid_10807068,21,M,36.7,02/09/2025,,R.A.S,Paracétamol,Patient simulé,16-30,9,pluie,0,0,0,0,0,0,0,0,0,0
+rid_21243187,21,F,39.7,02/07/2025,"fièvre, vomissements",R.A.S,Paracétamol,Patient simulé,16-30,7,pluie,0,0,0,0,0,0,0,0,0,0
+rid_61481818,36,M,39.9,11/07/2025,"fièvre, frissons",R.A.S,Paracétamol,Patient simulé,31-50,7,pluie,0,0,0,0,0,0,0,0,0,0
+rid_64404491,74,F,36.2,25/03/2025,frissons,R.A.S,Paracétamol,Patient simulé,70+,3,seche,0,0,0,0,0,0,0,0,0,0
+rid_54064473,8,F,39.7,22/02/2025,"fièvre, vomissements",R.A.S,Paracétamol,Patient simulé,6-15,2,seche,0,0,0,0,0,0,0,0,0,0
+rid_47302697,52,M,36.5,30/08/2025,"frissons, vomissements",R.A.S,Paracétamol,Patient simulé,51-70,8,pluie,0,0,0,0,0,0,0,0,0,0
+rid_27018312,61,M,37.0,31/05/2025,"frissons, fatigue",R.A.S,Paracétamol,Patient simulé,51-70,5,pluie,0,0,0,0,0,0,0,0,0,0
+rid_7384351,28,M,41.4,06/02/2025,fièvre,R.A.S,Paracétamol,Patient simulé,16-30,2,seche,0,0,0,0,0,0,0,0,0,0
+rid_61217705,13,M,37.5,15/10/2025,"frissons, vomissements, fatigue",R.A.S,Paracétamol,Patient simulé,6-15,10,pluie,0,0,0,0,0,0,0,0,0,0
+rid_79725041,64,F,41.4,07/03/2025,"fièvre, maux de tête, fatigue",R.A.S,Paracétamol,Patient simulé,51-70,3,seche,0,0,0,0,0,0,0,0,0,0
+rid_46904261,78,F,38.9,05/05/2025,"fièvre, frissons",Paludisme simple,Coartem,Patient simulé,70+,5,pluie,0,0,0,0,0,0,0,0,0,1
+rid_35718009,28,F,39.2,25/07/2025,fièvre,R.A.S,Paracétamol,Patient simulé,16-30,7,pluie,0,0,0,0,0,0,0,0,0,0
+rid_50867803,39,F,38.9,18/08/2025,"fièvre, maux de tête",Paludisme simple,Coartem,Patient simulé,31-50,8,pluie,0,0,0,0,0,0,0,0,0,1
+rid_32553235,73,M,40.5,29/03/2025,"fièvre, frissons",R.A.S,Paracétamol,Patient simulé,70+,3,seche,0,0,0,0,0,0,0,0,0,0
+rid_83875212,41,F,38.1,29/04/2025,fièvre,R.A.S,Paracétamol,Patient simulé,31-50,4,seche,0,0,0,0,0,0,0,0,0,0
+rid_95743188,43,F,38.9,21/08/2025,"fièvre, frissons",R.A.S,Paracétamol,Patient simulé,31-50,8,pluie,0,0,0,0,0,0,0,0,0,0
+rid_76708658,12,F,37.0,23/10/2025,"maux de tête, fatigue",R.A.S,Paracétamol,Patient simulé,6-15,10,pluie,0,0,0,0,0,0,0,0,0,0
+rid_70259559,43,F,40.3,18/01/2025,"fièvre, maux de tête, fatigue",Paludisme simple,Coartem,Patient simulé,31-50,1,seche,0,0,0,0,0,0,0,0,0,1
+rid_8895390,1,F,38.2,29/08/2025,fièvre,R.A.S,Paracétamol,Patient simulé,0-5,8,pluie,0,0,0,0,0,0,0,0,0,0
+rid_14100603,17,F,36.9,23/12/2024,frissons,R.A.S,Paracétamol,Patient simulé,16-30,12,seche,0,0,0,0,0,0,0,0,0,0
+rid_38281625,25,F,37.4,19/12/2024,"maux de tête, vomissements, fatigue",R.A.S,Paracétamol,Patient simulé,16-30,12,seche,0,0,0,0,0,0,0,0,0,0
+rid_388870,73,M,41.0,09/05/2025,"fièvre, vomissements",Paludisme simple,Coartem,Patient simulé,70+,5,pluie,0,0,0,0,0,0,0,0,0,1
+rid_57339647,55,M,38.4,15/10/2025,"fièvre, frissons, vomissements",R.A.S,Paracétamol,Patient simulé,51-70,10,pluie,0,0,0,0,0,0,0,0,0,0
+rid_43142292,64,F,38.3,28/05/2025,"fièvre, fatigue",R.A.S,Paracétamol,Patient simulé,51-70,5,pluie,0,0,0,0,0,0,0,0,0,0
+rid_27133734,40,M,39.4,27/09/2025,"fièvre, frissons",Paludisme simple,Coartem,Patient simulé,31-50,9,pluie,0,0,0,0,0,0,0,0,0,1
+rid_41385133,67,F,36.8,14/06/2025,"frissons, fatigue",R.A.S,Paracétamol,Patient simulé,51-70,6,pluie,0,0,0,0,0,0,0,0,0,0
+rid_68443878,14,F,40.6,18/05/2025,"fièvre, frissons",Paludisme simple,Coartem,Patient simulé,6-15,5,pluie,0,0,0,0,0,0,0,0,0,1
+rid_79623088,1,F,37.7,17/10/2025,,R.A.S,Paracétamol,Patient simulé,0-5,10,pluie,0,0,0,0,0,0,0,0,0,0
+rid_10892641,50,F,39.7,06/10/2025,"fièvre, maux de tête",Paludisme simple,Coartem,Patient simulé,31-50,10,pluie,0,0,0,0,0,0,0,0,0,1
+rid_96570781,44,M,39.4,19/11/2025,"fièvre, fatigue",R.A.S,Paracétamol,Patient simulé,31-50,11,seche,0,0,0,0,0,0,0,0,0,0
+rid_65189208,72,F,41.4,11/02/2025,fièvre,R.A.S,Paracétamol,Patient simulé,70+,2,seche,0,0,0,0,0,0,0,0,0,0
+rid_27936103,40,M,36.6,28/06/2025,,R.A.S,Paracétamol,Patient simulé,31-50,6,pluie,0,0,0,0,0,0,0,0,0,0
+rid_26480849,48,F,36.4,20/09/2025,"frissons, fatigue",R.A.S,Paracétamol,Patient simulé,31-50,9,pluie,0,0,0,0,0,0,0,0,0,0
+rid_31169495,41,M,36.5,19/05/2025,"maux de tête, frissons",R.A.S,Paracétamol,Patient simulé,31-50,5,pluie,0,0,0,0,0,0,0,0,0,0
+rid_23749183,63,F,41.3,16/12/2024,"fièvre, vomissements, fatigue",R.A.S,Paracétamol,Patient simulé,51-70,12,seche,0,0,0,0,0,0,0,0,0,0
+rid_42085112,67,F,38.2,13/04/2025,"fièvre, frissons",R.A.S,Paracétamol,Patient simulé,51-70,4,seche,0,0,0,0,0,0,0,0,0,0
+rid_99232232,62,M,36.4,13/06/2025,vomissements,R.A.S,Paracétamol,Patient simulé,51-70,6,pluie,0,0,0,0,0,0,0,0,0,0
+rid_57781352,26,M,40.8,22/07/2025,"fièvre, fatigue",R.A.S,Paracétamol,Patient simulé,16-30,7,pluie,0,0,0,0,0,0,0,0,0,0
+rid_84096345,64,F,41.1,19/01/2025,"fièvre, vomissements, fatigue",R.A.S,Paracétamol,Patient simulé,51-70,1,seche,0,0,0,0,0,0,0,0,0,0
+rid_73582189,51,M,40.1,04/11/2025,"fièvre, frissons",R.A.S,Paracétamol,Patient simulé,51-70,11,seche,0,0,0,0,0,0,0,0,0,0
+rid_57916343,21,F,41.0,06/10/2025,fièvre,R.A.S,Paracétamol,Patient simulé,16-30,10,pluie,0,0,0,0,0,0,0,0,0,0
+rid_62729750,47,F,41.3,18/01/2025,fièvre,R.A.S,Paracétamol,Patient simulé,31-50,1,seche,0,0,0,0,0,0,0,0,0,0
+rid_38932190,12,F,40.0,14/07/2025,"fièvre, maux de tête, fatigue",R.A.S,Paracétamol,Patient simulé,6-15,7,pluie,0,0,0,0,0,0,0,0,0,0
+rid_92217389,9,F,37.3,20/01/2025,"frissons, fatigue",R.A.S,Paracétamol,Patient simulé,6-15,1,seche,0,0,0,0,0,0,0,0,0,0
+rid_42466963,64,M,40.4,25/04/2025,"fièvre, fatigue",R.A.S,Paracétamol,Patient simulé,51-70,4,seche,0,0,0,0,0,0,0,0,0,0
+rid_81189076,13,M,40.5,05/04/2025,"fièvre, frissons, fatigue",R.A.S,Paracétamol,Patient simulé,6-15,4,seche,0,0,0,0,0,0,0,0,0,0
+rid_93177087,31,F,37.6,26/03/2025,frissons,R.A.S,Paracétamol,Patient simulé,31-50,3,seche,0,0,0,0,0,0,0,0,0,0
+rid_13316710,78,M,36.4,24/04/2025,maux de tête,R.A.S,Paracétamol,Patient simulé,70+,4,seche,0,0,0,0,0,0,0,0,0,0
+rid_34851558,4,F,36.2,03/09/2025,,R.A.S,Paracétamol,Patient simulé,0-5,9,pluie,0,0,0,0,0,0,0,0,0,0
+rid_91694630,56,F,38.4,09/01/2025,fièvre,R.A.S,Paracétamol,Patient simulé,51-70,1,seche,0,0,0,0,0,0,0,0,0,0
+rid_50936487,27,M,37.7,25/01/2025,"maux de tête, vomissements, fatigue",R.A.S,Paracétamol,Patient simulé,16-30,1,seche,0,0,0,0,0,0,0,0,0,0
+rid_81072857,36,M,41.5,08/10/2025,"fièvre, maux de tête",Paludisme simple,Coartem,Patient simulé,31-50,10,pluie,0,0,0,0,0,0,0,0,0,1
+rid_42537726,80,F,38.7,17/12/2024,"fièvre, frissons, vomissements, fatigue",Paludisme simple,Coartem,Patient simulé,70+,12,seche,0,0,0,0,0,0,0,0,0,1
+rid_60243065,8,F,38.7,28/08/2025,"fièvre, maux de tête, fatigue",R.A.S,Paracétamol,Patient simulé,6-15,8,pluie,0,0,0,0,0,0,0,0,0,0
+rid_57477011,13,F,39.3,08/09/2025,"fièvre, fatigue",Paludisme simple,Coartem,Patient simulé,6-15,9,pluie,0,0,0,0,0,0,0,0,0,1
+rid_70435507,1,M,37.0,14/07/2025,fatigue,R.A.S,Paracétamol,Patient simulé,0-5,7,pluie,0,0,0,0,0,0,0,0,0,0
+rid_73567621,9,M,39.2,21/11/2025,"fièvre, maux de tête, frissons",Paludisme simple,Coartem,Patient simulé,6-15,11,seche,0,0,0,0,0,0,0,0,0,1
+rid_89063259,46,F,37.8,26/11/2024,fatigue,R.A.S,Paracétamol,Patient simulé,31-50,11,seche,0,0,0,0,0,0,0,0,0,0
+rid_814401,57,M,40.3,08/03/2025,"fièvre, maux de tête",Paludisme simple,Coartem,Patient simulé,51-70,3,seche,0,0,0,0,0,0,0,0,0,1
+rid_86283306,32,M,39.4,10/11/2025,"fièvre, fatigue",R.A.S,Paracétamol,Patient simulé,31-50,11,seche,0,0,0,0,0,0,0,0,0,0
+rid_98495843,74,M,37.4,14/09/2025,fatigue,R.A.S,Paracétamol,Patient simulé,70+,9,pluie,0,0,0,0,0,0,0,0,0,0
+rid_68418886,22,F,39.2,02/04/2025,fièvre,R.A.S,Paracétamol,Patient simulé,16-30,4,seche,0,0,0,0,0,0,0,0,0,0
+rid_64848589,25,M,39.7,09/01/2025,"fièvre, maux de tête, fatigue",Paludisme simple,Coartem,Patient simulé,16-30,1,seche,0,0,0,0,0,0,0,0,0,1
+rid_97525984,51,M,39.2,10/11/2025,"fièvre, maux de tête, fatigue",Paludisme simple,Coartem,Patient simulé,51-70,11,seche,0,0,0,0,0,0,0,0,0,1
+rid_66193009,49,F,36.7,01/04/2025,"maux de tête, vomissements, fatigue",R.A.S,Paracétamol,Patient simulé,31-50,4,seche,0,0,0,0,0,0,0,0,0,0
+rid_59065396,1,M,38.5,01/07/2025,"fièvre, maux de tête, fatigue",R.A.S,Paracétamol,Patient simulé,0-5,7,pluie,0,0,0,0,0,0,0,0,0,0
+rid_7039317,59,F,39.1,17/01/2025,"fièvre, maux de tête, fatigue",Paludisme simple,Coartem,Patient simulé,51-70,1,seche,0,0,0,0,0,0,0,0,0,1
+rid_50512383,26,F,37.4,23/06/2025,"frissons, fatigue",R.A.S,Paracétamol,Patient simulé,16-30,6,pluie,0,0,0,0,0,0,0,0,0,0
+rid_45017323,43,M,39.3,30/06/2025,"fièvre, maux de tête, frissons",R.A.S,Paracétamol,Patient simulé,31-50,6,pluie,0,0,0,0,0,0,0,0,0,0
+rid_98094355,8,M,38.2,25/08/2025,"fièvre, fatigue",R.A.S,Paracétamol,Patient simulé,6-15,8,pluie,0,0,0,0,0,0,0,0,0,0
+rid_29364561,49,F,37.4,12/03/2025,maux de tête,R.A.S,Paracétamol,Patient simulé,31-50,3,seche,0,0,0,0,0,0,0,0,0,0
+rid_15696199,14,F,40.4,04/04/2025,"fièvre, maux de tête",Paludisme simple,Coartem,Patient simulé,6-15,4,seche,0,0,0,0,0,0,0,0,0,1
+rid_28065757,58,F,40.8,25/05/2025,"fièvre, fatigue",R.A.S,Paracétamol,Patient simulé,51-70,5,pluie,0,0,0,0,0,0,0,0,0,0
+rid_7577132,31,M,37.8,13/06/2025,frissons,R.A.S,Paracétamol,Patient simulé,31-50,6,pluie,0,0,0,0,0,0,0,0,0,0
+rid_67049648,67,F,37.5,17/11/2025,"maux de tête, frissons, fatigue",Paludisme simple,Coartem,Patient simulé,51-70,11,seche,0,0,0,0,0,0,0,0,0,1
+rid_40534307,5,F,40.3,15/10/2025,"fièvre, fatigue",R.A.S,Paracétamol,Patient simulé,0-5,10,pluie,0,0,0,0,0,0,0,0,0,0
+rid_71412740,39,M,41.1,30/01/2025,"fièvre, maux de tête",Paludisme simple,Coartem,Patient simulé,31-50,1,seche,0,0,0,0,0,0,0,0,0,1
+rid_58082748,46,F,41.3,27/02/2025,fièvre,R.A.S,Paracétamol,Patient simulé,31-50,2,seche,0,0,0,0,0,0,0,0,0,0
+rid_29005344,17,M,38.4,05/08/2025,fièvre,R.A.S,Paracétamol,Patient simulé,16-30,8,pluie,0,0,0,0,0,0,0,0,0,0
+rid_22235876,23,M,36.8,09/03/2025,"frissons, fatigue",R.A.S,Paracétamol,Patient simulé,16-30,3,seche,0,0,0,0,0,0,0,0,0,0
+rid_90238517,71,F,37.4,22/05/2025,,R.A.S,Paracétamol,Patient simulé,70+,5,pluie,0,0,0,0,0,0,0,0,0,0
+rid_41595331,61,M,39.0,09/06/2025,"fièvre, maux de tête, frissons",Paludisme simple,Coartem,Patient simulé,51-70,6,pluie,0,0,0,0,0,0,0,0,0,1
+rid_77407761,34,F,37.7,08/03/2025,"maux de tête, frissons",R.A.S,Paracétamol,Patient simulé,31-50,3,seche,0,0,0,0,0,0,0,0,0,0
+rid_49488149,22,M,40.4,15/07/2025,"fièvre, frissons",Paludisme simple,Coartem,Patient simulé,16-30,7,pluie,0,0,0,0,0,0,0,0,0,1
+rid_2248605,74,F,36.4,25/11/2024,vomissements,R.A.S,Paracétamol,Patient simulé,70+,11,seche,0,0,0,0,0,0,0,0,0,0
+rid_12285726,11,F,36.1,11/11/2025,fatigue,R.A.S,Paracétamol,Patient simulé,6-15,11,seche,0,0,0,0,0,0,0,0,0,0
+rid_4075057,78,F,39.8,28/10/2025,"fièvre, maux de tête, fatigue",Paludisme simple,Coartem,Patient simulé,70+,10,pluie,0,0,0,0,0,0,0,0,0,1
+rid_10606892,7,M,38.0,10/11/2025,maux de tête,R.A.S,Paracétamol,Patient simulé,6-15,11,seche,0,0,0,0,0,0,0,0,0,0
+rid_62727607,10,M,40.4,01/10/2025,"fièvre, fatigue",R.A.S,Paracétamol,Patient simulé,6-15,10,pluie,0,0,0,0,0,0,0,0,0,0
+rid_67242725,14,M,37.6,28/07/2025,maux de tête,R.A.S,Paracétamol,Patient simulé,6-15,7,pluie,0,0,0,0,0,0,0,0,0,0
+rid_9830964,19,F,39.5,28/03/2025,"fièvre, maux de tête, fatigue",Paludisme simple,Coartem,Patient simulé,16-30,3,seche,0,0,0,0,0,0,0,0,0,1
+rid_16934974,56,M,38.3,08/10/2025,"fièvre, maux de tête, frissons",R.A.S,Paracétamol,Patient simulé,51-70,10,pluie,0,0,0,0,0,0,0,0,0,0
+rid_69033005,14,F,40.1,14/03/2025,"fièvre, maux de tête, fatigue",Paludisme simple,Coartem,Patient simulé,6-15,3,seche,0,0,0,0,0,0,0,0,0,1
+rid_86972968,22,F,40.8,23/02/2025,"fièvre, frissons, fatigue",R.A.S,Paracétamol,Patient simulé,16-30,2,seche,0,0,0,0,0,0,0,0,0,0
+rid_37283651,40,F,39.5,13/05/2025,"fièvre, frissons",R.A.S,Paracétamol,Patient simulé,31-50,5,pluie,0,0,0,0,0,0,0,0,0,0
+rid_54576456,52,M,37.0,31/05/2025,"vomissements, fatigue",R.A.S,Paracétamol,Patient simulé,51-70,5,pluie,0,0,0,0,0,0,0,0,0,0
+rid_4759292,58,M,39.2,14/09/2025,"fièvre, fatigue",Paludisme simple,Coartem,Patient simulé,51-70,9,pluie,0,0,0,0,0,0,0,0,0,1
+rid_20916137,30,F,36.5,08/11/2025,"maux de tête, fatigue",R.A.S,Paracétamol,Patient simulé,16-30,11,seche,0,0,0,0,0,0,0,0,0,0
+rid_60762183,57,F,40.9,27/11/2024,"fièvre, fatigue",R.A.S,Paracétamol,Patient simulé,51-70,11,seche,0,0,0,0,0,0,0,0,0,0
+rid_89372903,52,M,40.6,11/03/2025,fièvre,R.A.S,Paracétamol,Patient simulé,51-70,3,seche,0,0,0,0,0,0,0,0,0,0
+rid_54926283,14,F,39.1,29/06/2025,"fièvre, frissons, fatigue",Paludisme simple,Coartem,Patient simulé,6-15,6,pluie,0,0,0,0,0,0,0,0,0,1
+rid_82711580,14,F,36.4,18/01/2025,vomissements,R.A.S,Paracétamol,Patient simulé,6-15,1,seche,0,0,0,0,0,0,0,0,0,0
+rid_37575529,38,M,36.5,06/11/2025,"maux de tête, fatigue",R.A.S,Paracétamol,Patient simulé,31-50,11,seche,0,0,0,0,0,0,0,0,0,0
+rid_4228117,70,M,40.7,07/06/2025,fièvre,R.A.S,Paracétamol,Patient simulé,51-70,6,pluie,0,0,0,0,0,0,0,0,0,0
+rid_42228462,70,M,38.6,26/08/2025,"fièvre, frissons",R.A.S,Paracétamol,Patient simulé,51-70,8,pluie,0,0,0,0,0,0,0,0,0,0
+rid_35030358,50,F,38.0,23/06/2025,,R.A.S,Paracétamol,Patient simulé,31-50,6,pluie,0,0,0,0,0,0,0,0,0,0
+rid_35581810,27,M,39.0,19/01/2025,"fièvre, frissons",Paludisme simple,Coartem,Patient simulé,16-30,1,seche,0,0,0,0,0,0,0,0,0,1
+rid_75747503,7,F,39.2,06/12/2024,"fièvre, frissons, fatigue",Paludisme simple,Coartem,Patient simulé,6-15,12,seche,0,0,0,0,0,0,0,0,0,1
+rid_48562830,28,F,37.6,06/03/2025,"frissons, fatigue",R.A.S,Paracétamol,Patient simulé,16-30,3,seche,0,0,0,0,0,0,0,0,0,0
+rid_64681769,57,M,37.7,19/06/2025,fatigue,R.A.S,Paracétamol,Patient simulé,51-70,6,pluie,0,0,0,0,0,0,0,0,0,0
+rid_37098819,48,M,37.2,03/12/2024,fatigue,R.A.S,Paracétamol,Patient simulé,31-50,12,seche,0,0,0,0,0,0,0,0,0,0
+rid_74084640,6,M,36.9,24/06/2025,"frissons, vomissements",R.A.S,Paracétamol,Patient simulé,6-15,6,pluie,0,0,0,0,0,0,0,0,0,0
+rid_91029982,60,M,40.3,24/09/2025,"fièvre, vomissements, fatigue",R.A.S,Paracétamol,Patient simulé,51-70,9,pluie,0,0,0,0,0,0,0,0,0,0
+rid_54214837,67,M,37.5,27/03/2025,"maux de tête, vomissements, fatigue",R.A.S,Paracétamol,Patient simulé,51-70,3,seche,0,0,0,0,0,0,0,0,0,0
+rid_51038649,40,M,38.3,13/01/2025,"fièvre, frissons, fatigue",R.A.S,Paracétamol,Patient simulé,31-50,1,seche,0,0,0,0,0,0,0,0,0,0
+rid_86183047,55,F,41.1,14/05/2025,"fièvre, frissons",Paludisme simple,Coartem,Patient simulé,51-70,5,pluie,0,0,0,0,0,0,0,0,0,1
+rid_47452763,47,F,41.0,18/02/2025,"fièvre, maux de tête, frissons, fatigue",Paludisme simple,Coartem,Patient simulé,31-50,2,seche,0,0,0,0,0,0,0,0,0,1
+rid_61107140,76,F,36.4,01/06/2025,"frissons, fatigue",R.A.S,Paracétamol,Patient simulé,70+,6,pluie,0,0,0,0,0,0,0,0,0,0
+rid_96840701,53,M,40.8,15/10/2025,"fièvre, maux de tête, frissons, vomissements",Paludisme simple,Coartem,Patient simulé,51-70,10,pluie,0,0,0,0,0,0,0,0,0,1
+rid_16392222,27,F,40.8,19/03/2025,"fièvre, fatigue",R.A.S,Paracétamol,Patient simulé,16-30,3,seche,0,0,0,0,0,0,0,0,0,0
+rid_51347380,12,M,37.6,14/08/2025,"maux de tête, frissons, fatigue",R.A.S,Paracétamol,Patient simulé,6-15,8,pluie,0,0,0,0,0,0,0,0,0,0
+rid_75991974,67,M,39.6,10/08/2025,"fièvre, maux de tête, vomissements",Paludisme simple,Coartem,Patient simulé,51-70,8,pluie,0,0,0,0,0,0,0,0,0,1
+rid_62246931,74,M,41.0,04/02/2025,"fièvre, frissons",Paludisme simple,Coartem,Patient simulé,70+,2,seche,0,0,0,0,0,0,0,0,0,1
+rid_2411068,14,M,36.5,27/06/2025,"maux de tête, frissons, fatigue",R.A.S,Paracétamol,Patient simulé,6-15,6,pluie,0,0,0,0,0,0,0,0,0,0
+rid_963266,76,F,36.6,23/04/2025,"vomissements, fatigue",R.A.S,Paracétamol,Patient simulé,70+,4,seche,0,0,0,0,0,0,0,0,0,0
+rid_43898918,63,F,40.0,08/04/2025,"fièvre, maux de tête, vomissements",Paludisme simple,Coartem,Patient simulé,51-70,4,seche,0,0,0,0,0,0,0,0,0,1
+rid_43609369,33,F,40.0,15/11/2025,"fièvre, maux de tête",R.A.S,Paracétamol,Patient simulé,31-50,11,seche,0,0,0,0,0,0,0,0,0,0
+rid_55125403,71,M,38.2,28/04/2025,"fièvre, maux de tête, vomissements",R.A.S,Paracétamol,Patient simulé,70+,4,seche,0,0,0,0,0,0,0,0,0,0
+rid_66383356,42,F,38.8,11/07/2025,"fièvre, maux de tête",Paludisme simple,Coartem,Patient simulé,31-50,7,pluie,0,0,0,0,0,0,0,0,0,1
+rid_78214097,39,F,41.2,15/07/2025,"fièvre, maux de tête, frissons",R.A.S,Paracétamol,Patient simulé,31-50,7,pluie,0,0,0,0,0,0,0,0,0,0
+rid_68077025,29,F,39.7,20/09/2025,"fièvre, maux de tête",Paludisme simple,Coartem,Patient simulé,16-30,9,pluie,0,0,0,0,0,0,0,0,0,1
+rid_70176068,27,F,40.1,08/07/2025,"fièvre, maux de tête, frissons",Paludisme simple,Coartem,Patient simulé,16-30,7,pluie,0,0,0,0,0,0,0,0,0,1
+rid_82446718,26,F,40.5,13/02/2025,"fièvre, maux de tête, fatigue",Paludisme simple,Coartem,Patient simulé,16-30,2,seche,0,0,0,0,0,0,0,0,0,1
+rid_75091030,72,F,38.5,21/10/2025,"fièvre, frissons",R.A.S,Paracétamol,Patient simulé,70+,10,pluie,0,0,0,0,0,0,0,0,0,0
+rid_54093262,18,F,39.6,08/05/2025,fièvre,R.A.S,Paracétamol,Patient simulé,16-30,5,pluie,0,0,0,0,0,0,0,0,0,0
+rid_83222812,50,M,39.7,27/11/2024,"fièvre, frissons",R.A.S,Paracétamol,Patient simulé,31-50,11,seche,0,0,0,0,0,0,0,0,0,0
+rid_7549792,54,F,39.4,30/08/2025,"fièvre, vomissements, fatigue",R.A.S,Paracétamol,Patient simulé,51-70,8,pluie,0,0,0,0,0,0,0,0,0,0
+rid_4573615,1,M,36.6,09/07/2025,"maux de tête, frissons, vomissements",R.A.S,Paracétamol,Patient simulé,0-5,7,pluie,0,0,0,0,0,0,0,0,0,0
+rid_68371040,78,M,39.5,06/11/2025,"fièvre, fatigue",R.A.S,Paracétamol,Patient simulé,70+,11,seche,0,0,0,0,0,0,0,0,0,0
+rid_95429438,57,F,40.6,16/01/2025,"fièvre, maux de tête, fatigue",Paludisme simple,Coartem,Patient simulé,51-70,1,seche,0,0,0,0,0,0,0,0,0,1
+rid_58621469,27,M,38.4,03/10/2025,"fièvre, maux de tête, fatigue",R.A.S,Paracétamol,Patient simulé,16-30,10,pluie,0,0,0,0,0,0,0,0,0,0
+rid_90605439,51,M,37.3,09/12/2024,,R.A.S,Paracétamol,Patient simulé,51-70,12,seche,0,0,0,0,0,0,0,0,0,0
+rid_81357475,51,F,36.6,08/03/2025,"maux de tête, fatigue",R.A.S,Paracétamol,Patient simulé,51-70,3,seche,0,0,0,0,0,0,0,0,0,0
+rid_65538712,75,F,37.1,30/07/2025,"frissons, fatigue",R.A.S,Paracétamol,Patient simulé,70+,7,pluie,0,0,0,0,0,0,0,0,0,0
+rid_79850066,79,F,39.2,20/02/2025,"fièvre, frissons",Paludisme simple,Coartem,Patient simulé,70+,2,seche,0,0,0,0,0,0,0,0,0,1
+rid_18262968,38,F,37.6,27/04/2025,"maux de tête, vomissements, fatigue",Paludisme simple,Coartem,Patient simulé,31-50,4,seche,0,0,0,0,0,0,0,0,0,1
+rid_8144730,5,F,41.2,17/10/2025,"fièvre, maux de tête, frissons, vomissements, fatigue",Paludisme simple,Coartem,Patient simulé,0-5,10,pluie,0,0,0,0,0,0,0,0,0,1
+rid_28423359,24,F,36.7,11/07/2025,fatigue,R.A.S,Paracétamol,Patient simulé,16-30,7,pluie,0,0,0,0,0,0,0,0,0,0
+rid_20312608,69,M,36.6,08/08/2025,maux de tête,R.A.S,Paracétamol,Patient simulé,51-70,8,pluie,0,0,0,0,0,0,0,0,0,0
+rid_60483843,23,M,38.1,16/03/2025,fièvre,R.A.S,Paracétamol,Patient simulé,16-30,3,seche,0,0,0,0,0,0,0,0,0,0
+rid_39235523,1,M,37.3,13/04/2025,,R.A.S,Paracétamol,Patient simulé,0-5,4,seche,0,0,0,0,0,0,0,0,0,0
+rid_26209106,67,M,40.3,30/01/2025,"fièvre, fatigue",R.A.S,Paracétamol,Patient simulé,51-70,1,seche,0,0,0,0,0,0,0,0,0,0
+rid_3405321,17,F,37.7,06/06/2025,maux de tête,R.A.S,Paracétamol,Patient simulé,16-30,6,pluie,0,0,0,0,0,0,0,0,0,0
+rid_42157030,70,M,36.5,16/12/2024,fatigue,Paludisme simple,Coartem,Patient simulé,51-70,12,seche,0,0,0,0,0,0,0,0,0,1
+rid_96728761,56,M,36.4,23/11/2024,vomissements,R.A.S,Paracétamol,Patient simulé,51-70,11,seche,0,0,0,0,0,0,0,0,0,0
+rid_55098490,17,M,39.5,29/08/2025,"fièvre, fatigue",R.A.S,Paracétamol,Patient simulé,16-30,8,pluie,0,0,0,0,0,0,0,0,0,0
+rid_98604487,71,M,39.1,29/11/2024,"fièvre, vomissements",R.A.S,Paracétamol,Patient simulé,70+,11,seche,0,0,0,0,0,0,0,0,0,0
+rid_6939993,18,F,38.5,06/10/2025,"fièvre, maux de tête, fatigue",Paludisme simple,Coartem,Patient simulé,16-30,10,pluie,0,0,0,0,0,0,0,0,0,1
+rid_84561520,8,M,39.2,25/11/2024,"fièvre, fatigue",R.A.S,Paracétamol,Patient simulé,6-15,11,seche,0,0,0,0,0,0,0,0,0,0
+rid_88450414,6,F,38.4,02/09/2025,"fièvre, frissons",R.A.S,Paracétamol,Patient simulé,6-15,9,pluie,0,0,0,0,0,0,0,0,0,0
+rid_80660302,50,M,38.5,24/02/2025,"fièvre, vomissements, fatigue",R.A.S,Paracétamol,Patient simulé,31-50,2,seche,0,0,0,0,0,0,0,0,0,0
+rid_88414911,3,F,37.9,26/03/2025,frissons,R.A.S,Paracétamol,Patient simulé,0-5,3,seche,0,0,0,0,0,0,0,0,0,0
+rid_74533966,63,M,37.5,09/02/2025,fatigue,R.A.S,Paracétamol,Patient simulé,51-70,2,seche,0,0,0,0,0,0,0,0,0,0
+rid_71819360,32,F,41.2,22/03/2025,"fièvre, frissons, vomissements, fatigue",Paludisme simple,Coartem,Patient simulé,31-50,3,seche,0,0,0,0,0,0,0,0,0,1
+rid_38921412,15,M,41.1,20/11/2025,"fièvre, vomissements, fatigue",R.A.S,Paracétamol,Patient simulé,6-15,11,seche,0,0,0,0,0,0,0,0,0,0
+rid_77883572,28,M,37.4,21/05/2025,"frissons, fatigue",R.A.S,Paracétamol,Patient simulé,16-30,5,pluie,0,0,0,0,0,0,0,0,0,0
+rid_7477758,75,F,39.1,23/01/2025,"fièvre, maux de tête, frissons",Paludisme simple,Coartem,Patient simulé,70+,1,seche,0,0,0,0,0,0,0,0,0,1
+rid_66725760,44,M,37.3,09/12/2024,fatigue,R.A.S,Paracétamol,Patient simulé,31-50,12,seche,0,0,0,0,0,0,0,0,0,0
+rid_14266889,5,M,36.6,02/06/2025,"maux de tête, fatigue",R.A.S,Paracétamol,Patient simulé,0-5,6,pluie,0,0,0,0,0,0,0,0,0,0
+rid_20024921,49,M,40.6,15/06/2025,fièvre,R.A.S,Paracétamol,Patient simulé,31-50,6,pluie,0,0,0,0,0,0,0,0,0,0
+rid_87031994,24,M,37.5,30/09/2025,"maux de tête, vomissements",R.A.S,Paracétamol,Patient simulé,16-30,9,pluie,0,0,0,0,0,0,0,0,0,0
+rid_17042886,26,F,36.6,25/03/2025,,R.A.S,Paracétamol,Patient simulé,16-30,3,seche,0,0,0,0,0,0,0,0,0,0
+rid_14062657,54,F,40.9,08/06/2025,"fièvre, maux de tête",Paludisme simple,Coartem,Patient simulé,51-70,6,pluie,0,0,0,0,0,0,0,0,0,1
+rid_69180605,31,F,39.5,09/11/2025,"fièvre, frissons, fatigue",Paludisme simple,Coartem,Patient simulé,31-50,11,seche,0,0,0,0,0,0,0,0,0,1
+rid_47077771,23,M,40.2,15/08/2025,fièvre,R.A.S,Paracétamol,Patient simulé,16-30,8,pluie,0,0,0,0,0,0,0,0,0,0
+rid_78840461,28,M,39.0,11/01/2025,fièvre,Paludisme simple,Coartem,Patient simulé,16-30,1,seche,0,0,0,0,0,0,0,0,0,1
+rid_94249227,32,F,40.1,04/08/2025,"fièvre, fatigue",R.A.S,Paracétamol,Patient simulé,31-50,8,pluie,0,0,0,0,0,0,0,0,0,0
+rid_24896057,23,M,41.4,21/01/2025,fièvre,R.A.S,Paracétamol,Patient simulé,16-30,1,seche,0,0,0,0,0,0,0,0,0,0
+rid_5460933,43,F,36.4,19/07/2025,"maux de tête, frissons",R.A.S,Paracétamol,Patient simulé,31-50,7,pluie,0,0,0,0,0,0,0,0,0,0
+rid_28575974,40,M,39.9,01/08/2025,"fièvre, frissons, vomissements, fatigue",R.A.S,Paracétamol,Patient simulé,31-50,8,pluie,0,0,0,0,0,0,0,0,0,0
+rid_78448059,45,F,39.8,03/11/2025,"fièvre, maux de tête, fatigue",Paludisme simple,Coartem,Patient simulé,31-50,11,seche,0,0,0,0,0,0,0,0,0,1
+rid_81444334,4,F,41.3,02/12/2024,"fièvre, frissons, fatigue",Paludisme simple,Coartem,Patient simulé,0-5,12,seche,0,0,0,0,0,0,0,0,0,1
+rid_89035966,15,M,36.6,19/02/2025,"maux de tête, fatigue",Paludisme simple,Coartem,Patient simulé,6-15,2,seche,0,0,0,0,0,0,0,0,0,1
+rid_54575783,17,M,40.2,11/07/2025,"fièvre, maux de tête, fatigue",Paludisme simple,Coartem,Patient simulé,16-30,7,pluie,0,0,0,0,0,0,0,0,0,1
+rid_70834290,65,M,39.8,25/10/2025,"fièvre, frissons",Paludisme simple,Coartem,Patient simulé,51-70,10,pluie,0,0,0,0,0,0,0,0,0,1
+rid_73117575,50,M,37.0,29/04/2025,fatigue,R.A.S,Paracétamol,Patient simulé,31-50,4,seche,0,0,0,0,0,0,0,0,0,0
+rid_48700437,76,M,38.0,30/03/2025,"maux de tête, frissons, fatigue",R.A.S,Paracétamol,Patient simulé,70+,3,seche,0,0,0,0,0,0,0,0,0,0
+rid_99672210,17,F,40.3,13/04/2025,"fièvre, maux de tête, vomissements",Paludisme simple,Coartem,Patient simulé,16-30,4,seche,0,0,0,0,0,0,0,0,0,1
+rid_83701676,57,M,40.4,21/08/2025,"fièvre, fatigue",R.A.S,Paracétamol,Patient simulé,51-70,8,pluie,0,0,0,0,0,0,0,0,0,0
+rid_77876415,6,F,36.5,20/04/2025,maux de tête,R.A.S,Paracétamol,Patient simulé,6-15,4,seche,0,0,0,0,0,0,0,0,0,0
+rid_4908843,8,M,40.5,29/05/2025,"fièvre, frissons, vomissements",Paludisme simple,Coartem,Patient simulé,6-15,5,pluie,0,0,0,0,0,0,0,0,0,1
+rid_91498619,4,F,36.4,14/11/2025,"maux de tête, vomissements",R.A.S,Paracétamol,Patient simulé,0-5,11,seche,0,0,0,0,0,0,0,0,0,0
+rid_79187237,20,F,39.2,04/10/2025,"fièvre, maux de tête",R.A.S,Paracétamol,Patient simulé,16-30,10,pluie,0,0,0,0,0,0,0,0,0,0
+rid_1400147,80,M,40.4,02/11/2025,fièvre,R.A.S,Paracétamol,Patient simulé,70+,11,seche,0,0,0,0,0,0,0,0,0,0
+rid_13257407,1,M,39.9,06/07/2025,"fièvre, frissons, fatigue",Paludisme simple,Coartem,Patient simulé,0-5,7,pluie,0,0,0,0,0,0,0,0,0,1
+rid_2267926,72,F,40.4,21/08/2025,"fièvre, maux de tête",Paludisme simple,Coartem,Patient simulé,70+,8,pluie,0,0,0,0,0,0,0,0,0,1
+rid_99472650,69,F,36.1,16/07/2025,frissons,R.A.S,Paracétamol,Patient simulé,51-70,7,pluie,0,0,0,0,0,0,0,0,0,0
+rid_75432229,51,M,36.5,19/12/2024,"maux de tête, frissons",R.A.S,Paracétamol,Patient simulé,51-70,12,seche,0,0,0,0,0,0,0,0,0,0
+rid_35642787,5,F,40.2,19/05/2025,fièvre,R.A.S,Paracétamol,Patient simulé,0-5,5,pluie,0,0,0,0,0,0,0,0,0,0
+rid_10590561,46,F,38.8,04/12/2024,"fièvre, maux de tête, fatigue",R.A.S,Paracétamol,Patient simulé,31-50,12,seche,0,0,0,0,0,0,0,0,0,0
+rid_43589240,35,M,38.4,16/12/2024,fièvre,Paludisme simple,Coartem,Patient simulé,31-50,12,seche,0,0,0,0,0,0,0,0,0,1
+rid_36062978,70,F,39.0,31/12/2024,"fièvre, vomissements, fatigue",R.A.S,Paracétamol,Patient simulé,51-70,12,seche,0,0,0,0,0,0,0,0,0,0
+rid_49191151,17,M,38.2,21/09/2025,"fièvre, fatigue",R.A.S,Paracétamol,Patient simulé,16-30,9,pluie,0,0,0,0,0,0,0,0,0,0
+rid_62241385,45,F,40.3,06/05/2025,"fièvre, maux de tête, frissons, fatigue",Paludisme simple,Coartem,Patient simulé,31-50,5,pluie,0,0,0,0,0,0,0,0,0,1
+rid_4297640,4,F,40.8,09/04/2025,"fièvre, maux de tête, frissons, fatigue",Paludisme simple,Coartem,Patient simulé,0-5,4,seche,0,0,0,0,0,0,0,0,0,1
+rid_72161917,79,F,39.8,11/02/2025,"fièvre, fatigue",Paludisme simple,Coartem,Patient simulé,70+,2,seche,0,0,0,0,0,0,0,0,0,1
+rid_32296603,30,M,36.6,19/11/2025,"maux de tête, frissons, fatigue",R.A.S,Paracétamol,Patient simulé,16-30,11,seche,0,0,0,0,0,0,0,0,0,0
+rid_86234039,74,F,37.7,21/03/2025,maux de tête,R.A.S,Paracétamol,Patient simulé,70+,3,seche,0,0,0,0,0,0,0,0,0,0
+rid_3553795,66,F,38.8,17/10/2025,fièvre,R.A.S,Paracétamol,Patient simulé,51-70,10,pluie,0,0,0,0,0,0,0,0,0,0
+rid_87400673,37,F,41.0,30/10/2025,"fièvre, fatigue",R.A.S,Paracétamol,Patient simulé,31-50,10,pluie,0,0,0,0,0,0,0,0,0,0
+rid_47897619,54,M,36.7,18/07/2025,"maux de tête, fatigue",R.A.S,Paracétamol,Patient simulé,51-70,7,pluie,0,0,0,0,0,0,0,0,0,0
+rid_12870842,42,M,37.1,17/01/2025,"maux de tête, fatigue",R.A.S,Paracétamol,Patient simulé,31-50,1,seche,0,0,0,0,0,0,0,0,0,0
+rid_52649862,34,F,40.5,16/04/2025,"fièvre, frissons, fatigue",Paludisme simple,Coartem,Patient simulé,31-50,4,seche,0,0,0,0,0,0,0,0,0,1
+rid_55389082,11,F,41.1,05/06/2025,"fièvre, maux de tête",Paludisme simple,Coartem,Patient simulé,6-15,6,pluie,0,0,0,0,0,0,0,0,0,1
+rid_78626108,30,F,39.5,01/08/2025,"fièvre, maux de tête, frissons",R.A.S,Paracétamol,Patient simulé,16-30,8,pluie,0,0,0,0,0,0,0,0,0,0
+rid_92297472,61,F,38.6,01/07/2025,"fièvre, maux de tête, fatigue",Paludisme simple,Coartem,Patient simulé,51-70,7,pluie,0,0,0,0,0,0,0,0,0,1
+rid_43727182,47,F,37.8,01/06/2025,fatigue,R.A.S,Paracétamol,Patient simulé,31-50,6,pluie,0,0,0,0,0,0,0,0,0,0
+rid_38938261,78,F,41.2,17/10/2025,fièvre,Paludisme simple,Coartem,Patient simulé,70+,10,pluie,0,0,0,0,0,0,0,0,0,1
+rid_36123230,21,F,38.3,05/09/2025,fièvre,R.A.S,Paracétamol,Patient simulé,16-30,9,pluie,0,0,0,0,0,0,0,0,0,0
+rid_94614613,52,M,40.5,06/09/2025,"fièvre, maux de tête, frissons",Paludisme simple,Coartem,Patient simulé,51-70,9,pluie,0,0,0,0,0,0,0,0,0,1
+rid_13966887,35,M,37.7,06/07/2025,"vomissements, fatigue",R.A.S,Paracétamol,Patient simulé,31-50,7,pluie,0,0,0,0,0,0,0,0,0,0
+rid_76189619,16,M,37.6,27/04/2025,"maux de tête, frissons, vomissements",R.A.S,Paracétamol,Patient simulé,16-30,4,seche,0,0,0,0,0,0,0,0,0,0
+rid_69304167,52,M,41.0,27/06/2025,"fièvre, fatigue",R.A.S,Paracétamol,Patient simulé,51-70,6,pluie,0,0,0,0,0,0,0,0,0,0
+rid_98066258,33,F,38.1,08/03/2025,"fièvre, fatigue",R.A.S,Paracétamol,Patient simulé,31-50,3,seche,0,0,0,0,0,0,0,0,0,0
+rid_88241901,43,M,39.4,19/01/2025,fièvre,R.A.S,Paracétamol,Patient simulé,31-50,1,seche,0,0,0,0,0,0,0,0,0,0
+rid_89671753,13,M,39.1,18/04/2025,"fièvre, maux de tête, frissons, vomissements",Paludisme simple,Coartem,Patient simulé,6-15,4,seche,0,0,0,0,0,0,0,0,0,1
+rid_11752290,10,F,40.0,28/01/2025,fièvre,R.A.S,Paracétamol,Patient simulé,6-15,1,seche,0,0,0,0,0,0,0,0,0,0
+rid_27304185,68,M,36.7,18/07/2025,"frissons, fatigue",R.A.S,Paracétamol,Patient simulé,51-70,7,pluie,0,0,0,0,0,0,0,0,0,0
+rid_62206082,75,F,41.1,02/02/2025,"fièvre, fatigue",R.A.S,Paracétamol,Patient simulé,70+,2,seche,0,0,0,0,0,0,0,0,0,0
+rid_39121808,16,M,37.1,17/08/2025,"maux de tête, vomissements, fatigue",R.A.S,Paracétamol,Patient simulé,16-30,8,pluie,0,0,0,0,0,0,0,0,0,0
+rid_97767542,69,F,41.4,19/04/2025,"fièvre, maux de tête, fatigue",Paludisme simple,Coartem,Patient simulé,51-70,4,seche,0,0,0,0,0,0,0,0,0,1
+rid_46267326,3,M,36.1,15/06/2025,fatigue,R.A.S,Paracétamol,Patient simulé,0-5,6,pluie,0,0,0,0,0,0,0,0,0,0
+rid_13871768,51,F,38.7,31/01/2025,"fièvre, vomissements, fatigue",R.A.S,Paracétamol,Patient simulé,51-70,1,seche,0,0,0,0,0,0,0,0,0,0
+rid_73168989,65,F,36.3,17/02/2025,"vomissements, fatigue",Paludisme simple,Coartem,Patient simulé,51-70,2,seche,0,0,0,0,0,0,0,0,0,1
+rid_23990328,60,M,38.0,04/07/2025,fatigue,R.A.S,Paracétamol,Patient simulé,51-70,7,pluie,0,0,0,0,0,0,0,0,0,0
+rid_80964143,49,M,36.7,12/09/2025,fatigue,R.A.S,Paracétamol,Patient simulé,31-50,9,pluie,0,0,0,0,0,0,0,0,0,0
+rid_49571972,69,F,39.3,07/08/2025,"fièvre, maux de tête, fatigue",Paludisme simple,Coartem,Patient simulé,51-70,8,pluie,0,0,0,0,0,0,0,0,0,1
+rid_14702600,72,M,40.2,23/10/2025,"fièvre, maux de tête, fatigue",Paludisme simple,Coartem,Patient simulé,70+,10,pluie,0,0,0,0,0,0,0,0,0,1
+rid_1451380,34,M,38.9,18/09/2025,"fièvre, maux de tête",R.A.S,Paracétamol,Patient simulé,31-50,9,pluie,0,0,0,0,0,0,0,0,0,0
+rid_11411299,49,M,40.9,22/08/2025,"fièvre, maux de tête, vomissements, fatigue",R.A.S,Paracétamol,Patient simulé,31-50,8,pluie,0,0,0,0,0,0,0,0,0,0
+rid_40349960,49,F,37.5,13/05/2025,fatigue,R.A.S,Paracétamol,Patient simulé,31-50,5,pluie,0,0,0,0,0,0,0,0,0,0
+rid_93717122,24,M,39.8,08/08/2025,"fièvre, vomissements, fatigue",Paludisme simple,Coartem,Patient simulé,16-30,8,pluie,0,0,0,0,0,0,0,0,0,1
+rid_72287157,56,M,38.9,24/04/2025,"fièvre, frissons, vomissements, fatigue",R.A.S,Paracétamol,Patient simulé,51-70,4,seche,0,0,0,0,0,0,0,0,0,0
+rid_18655672,30,F,39.2,22/12/2024,fièvre,R.A.S,Paracétamol,Patient simulé,16-30,12,seche,0,0,0,0,0,0,0,0,0,0
+rid_96786147,79,M,41.5,16/03/2025,"fièvre, maux de tête, frissons, vomissements, fatigue",Paludisme simple,Coartem,Patient simulé,70+,3,seche,0,0,0,0,0,0,0,0,0,1
+rid_29127555,44,M,37.3,18/05/2025,maux de tête,R.A.S,Paracétamol,Patient simulé,31-50,5,pluie,0,0,0,0,0,0,0,0,0,0
+rid_1796403,72,F,37.1,02/02/2025,fatigue,R.A.S,Paracétamol,Patient simulé,70+,2,seche,0,0,0,0,0,0,0,0,0,0
+rid_15781202,80,M,38.1,18/05/2025,"fièvre, maux de tête, fatigue",R.A.S,Paracétamol,Patient simulé,70+,5,pluie,0,0,0,0,0,0,0,0,0,0
+rid_5820715,29,F,41.1,25/06/2025,"fièvre, maux de tête, frissons",R.A.S,Paracétamol,Patient simulé,16-30,6,pluie,0,0,0,0,0,0,0,0,0,0
+rid_72827998,70,F,39.1,07/03/2025,"fièvre, frissons, fatigue",Paludisme simple,Coartem,Patient simulé,51-70,3,seche,0,0,0,0,0,0,0,0,0,1
+rid_5507736,57,M,40.7,10/08/2025,"fièvre, maux de tête, frissons",Paludisme simple,Coartem,Patient simulé,51-70,8,pluie,0,0,0,0,0,0,0,0,0,1
+rid_30343613,20,M,40.9,19/01/2025,fièvre,R.A.S,Paracétamol,Patient simulé,16-30,1,seche,0,0,0,0,0,0,0,0,0,0
+rid_26065151,77,M,39.1,03/11/2025,"fièvre, vomissements, fatigue",R.A.S,Paracétamol,Patient simulé,70+,11,seche,0,0,0,0,0,0,0,0,0,0
+rid_94714986,44,M,36.0,11/01/2025,"maux de tête, frissons",R.A.S,Paracétamol,Patient simulé,31-50,1,seche,0,0,0,0,0,0,0,0,0,0
+rid_36977603,38,F,41.2,06/11/2025,"fièvre, maux de tête, vomissements",Paludisme simple,Coartem,Patient simulé,31-50,11,seche,0,0,0,0,0,0,0,0,0,1
+rid_79983083,31,F,39.8,05/08/2025,"fièvre, fatigue",R.A.S,Paracétamol,Patient simulé,31-50,8,pluie,0,0,0,0,0,0,0,0,0,0
+rid_19885987,52,M,39.8,19/07/2025,"fièvre, maux de tête, vomissements, fatigue",R.A.S,Paracétamol,Patient simulé,51-70,7,pluie,0,0,0,0,0,0,0,0,0,0
+rid_66350995,22,M,39.8,12/10/2025,fièvre,R.A.S,Paracétamol,Patient simulé,16-30,10,pluie,0,0,0,0,0,0,0,0,0,0
+rid_5996606,55,F,40.7,17/02/2025,"fièvre, fatigue",R.A.S,Paracétamol,Patient simulé,51-70,2,seche,0,0,0,0,0,0,0,0,0,0
+rid_22412050,25,F,36.4,26/05/2025,"frissons, fatigue",R.A.S,Paracétamol,Patient simulé,16-30,5,pluie,0,0,0,0,0,0,0,0,0,0
+rid_57437679,69,M,39.8,08/10/2025,"fièvre, maux de tête, vomissements, fatigue",Paludisme simple,Coartem,Patient simulé,51-70,10,pluie,0,0,0,0,0,0,0,0,0,1
+rid_18986576,48,F,41.3,24/11/2024,"fièvre, maux de tête",Paludisme simple,Coartem,Patient simulé,31-50,11,seche,0,0,0,0,0,0,0,0,0,1
+rid_51685681,4,F,40.2,24/04/2025,"fièvre, frissons",Paludisme simple,Coartem,Patient simulé,0-5,4,seche,0,0,0,0,0,0,0,0,0,1
+rid_90992792,14,F,40.9,12/11/2025,fièvre,R.A.S,Paracétamol,Patient simulé,6-15,11,seche,0,0,0,0,0,0,0,0,0,0
+rid_41916393,34,F,37.5,19/04/2025,maux de tête,R.A.S,Paracétamol,Patient simulé,31-50,4,seche,0,0,0,0,0,0,0,0,0,0
+rid_57205393,14,F,40.6,24/04/2025,fièvre,R.A.S,Paracétamol,Patient simulé,6-15,4,seche,0,0,0,0,0,0,0,0,0,0
+rid_204630,63,F,38.6,08/12/2024,"fièvre, frissons",Paludisme simple,Coartem,Patient simulé,51-70,12,seche,0,0,0,0,0,0,0,0,0,1
+rid_66350382,71,F,39.8,10/07/2025,"fièvre, fatigue",R.A.S,Paracétamol,Patient simulé,70+,7,pluie,0,0,0,0,0,0,0,0,0,0
+rid_7674905,35,M,36.9,30/04/2025,,R.A.S,Paracétamol,Patient simulé,31-50,4,seche,0,0,0,0,0,0,0,0,0,0
+rid_80951874,68,M,40.8,11/04/2025,"fièvre, maux de tête",Paludisme simple,Coartem,Patient simulé,51-70,4,seche,0,0,0,0,0,0,0,0,0,1
+rid_20959396,56,M,36.5,22/08/2025,"maux de tête, frissons",R.A.S,Paracétamol,Patient simulé,51-70,8,pluie,0,0,0,0,0,0,0,0,0,0
+rid_83053397,67,M,38.1,26/05/2025,"fièvre, maux de tête",R.A.S,Paracétamol,Patient simulé,51-70,5,pluie,0,0,0,0,0,0,0,0,0,0
+rid_84460685,7,F,36.8,23/11/2025,maux de tête,R.A.S,Paracétamol,Patient simulé,6-15,11,seche,0,0,0,0,0,0,0,0,0,0
+rid_23206603,47,F,40.1,14/11/2025,"fièvre, fatigue",R.A.S,Paracétamol,Patient simulé,31-50,11,seche,0,0,0,0,0,0,0,0,0,0
+rid_46634098,24,F,37.2,20/03/2025,fatigue,R.A.S,Paracétamol,Patient simulé,16-30,3,seche,0,0,0,0,0,0,0,0,0,0
+rid_48267616,30,M,37.3,22/12/2024,fatigue,R.A.S,Paracétamol,Patient simulé,16-30,12,seche,0,0,0,0,0,0,0,0,0,0
+rid_3078836,11,M,41.2,04/07/2025,"fièvre, maux de tête, frissons",Paludisme simple,Coartem,Patient simulé,6-15,7,pluie,0,0,0,0,0,0,0,0,0,1
+rid_17458033,3,F,37.2,16/02/2025,"maux de tête, frissons",R.A.S,Paracétamol,Patient simulé,0-5,2,seche,0,0,0,0,0,0,0,0,0,0
+rid_48995740,66,M,41.4,28/09/2025,"fièvre, maux de tête",Paludisme simple,Coartem,Patient simulé,51-70,9,pluie,0,0,0,0,0,0,0,0,0,1
+rid_33860004,32,M,39.2,11/07/2025,"fièvre, maux de tête, fatigue",R.A.S,Paracétamol,Patient simulé,31-50,7,pluie,0,0,0,0,0,0,0,0,0,0
+rid_3113867,30,F,39.7,20/03/2025,"fièvre, maux de tête",Paludisme simple,Coartem,Patient simulé,16-30,3,seche,0,0,0,0,0,0,0,0,0,1
+rid_87617266,37,F,40.7,14/12/2024,"fièvre, maux de tête, fatigue",Paludisme simple,Coartem,Patient simulé,31-50,12,seche,0,0,0,0,0,0,0,0,0,1
+rid_16229544,31,F,36.2,19/12/2024,fatigue,R.A.S,Paracétamol,Patient simulé,31-50,12,seche,0,0,0,0,0,0,0,0,0,0
+rid_64802936,37,F,39.7,11/03/2025,"fièvre, fatigue",R.A.S,Paracétamol,Patient simulé,31-50,3,seche,0,0,0,0,0,0,0,0,0,0
+rid_19534626,68,M,38.6,04/01/2025,"fièvre, maux de tête, vomissements",Paludisme simple,Coartem,Patient simulé,51-70,1,seche,0,0,0,0,0,0,0,0,0,1
+rid_60509653,79,F,37.6,23/11/2025,"vomissements, fatigue",R.A.S,Paracétamol,Patient simulé,70+,11,seche,0,0,0,0,0,0,0,0,0,0
+rid_85069325,8,M,38.0,22/09/2025,"maux de tête, frissons, fatigue",R.A.S,Paracétamol,Patient simulé,6-15,9,pluie,0,0,0,0,0,0,0,0,0,0
+rid_49837568,64,M,37.9,10/11/2025,"maux de tête, fatigue",R.A.S,Paracétamol,Patient simulé,51-70,11,seche,0,0,0,0,0,0,0,0,0,0
+rid_5482232,70,F,37.1,23/03/2025,"frissons, vomissements",R.A.S,Paracétamol,Patient simulé,51-70,3,seche,0,0,0,0,0,0,0,0,0,0
+rid_90227366,36,M,38.2,16/04/2025,"fièvre, fatigue",R.A.S,Paracétamol,Patient simulé,31-50,4,seche,0,0,0,0,0,0,0,0,0,0
+rid_61424873,69,M,36.8,26/10/2025,"maux de tête, fatigue",R.A.S,Paracétamol,Patient simulé,51-70,10,pluie,0,0,0,0,0,0,0,0,0,0
+rid_42002127,76,M,39.1,29/09/2025,"fièvre, maux de tête, fatigue",R.A.S,Paracétamol,Patient simulé,70+,9,pluie,0,0,0,0,0,0,0,0,0,0
+rid_51711897,35,M,39.9,20/07/2025,"fièvre, fatigue",Paludisme simple,Coartem,Patient simulé,31-50,7,pluie,0,0,0,0,0,0,0,0,0,1
+rid_65074109,66,F,40.4,17/02/2025,"fièvre, fatigue",R.A.S,Paracétamol,Patient simulé,51-70,2,seche,0,0,0,0,0,0,0,0,0,0
+rid_69053942,34,M,37.5,14/07/2025,vomissements,R.A.S,Paracétamol,Patient simulé,31-50,7,pluie,0,0,0,0,0,0,0,0,0,0
+rid_25901239,66,M,39.0,17/08/2025,"fièvre, frissons",Paludisme simple,Coartem,Patient simulé,51-70,8,pluie,0,0,0,0,0,0,0,0,0,1
+rid_36057070,8,M,37.8,02/04/2025,,R.A.S,Paracétamol,Patient simulé,6-15,4,seche,0,0,0,0,0,0,0,0,0,0
+rid_83294433,58,F,36.7,20/01/2025,fatigue,Paludisme simple,Coartem,Patient simulé,51-70,1,seche,0,0,0,0,0,0,0,0,0,1
+rid_68163965,4,M,37.4,04/09/2025,"frissons, fatigue",R.A.S,Paracétamol,Patient simulé,0-5,9,pluie,0,0,0,0,0,0,0,0,0,0
+rid_24517766,47,F,36.2,06/12/2024,maux de tête,R.A.S,Paracétamol,Patient simulé,31-50,12,seche,0,0,0,0,0,0,0,0,0,0
+rid_58091331,18,F,36.2,25/04/2025,frissons,R.A.S,Paracétamol,Patient simulé,16-30,4,seche,0,0,0,0,0,0,0,0,0,0
+rid_10918712,70,M,40.4,05/02/2025,fièvre,R.A.S,Paracétamol,Patient simulé,51-70,2,seche,0,0,0,0,0,0,0,0,0,0
+rid_14721523,54,M,37.8,25/03/2025,"maux de tête, fatigue",R.A.S,Paracétamol,Patient simulé,51-70,3,seche,0,0,0,0,0,0,0,0,0,0
+rid_36527799,33,M,39.6,21/03/2025,fièvre,Paludisme simple,Coartem,Patient simulé,31-50,3,seche,0,0,0,0,0,0,0,0,0,1
+rid_40085948,72,F,37.4,29/12/2024,maux de tête,R.A.S,Paracétamol,Patient simulé,70+,12,seche,0,0,0,0,0,0,0,0,0,0
+rid_77562217,51,M,41.4,17/01/2025,"fièvre, maux de tête, frissons",Paludisme simple,Coartem,Patient simulé,51-70,1,seche,0,0,0,0,0,0,0,0,0,1
+rid_47487701,9,M,37.1,10/10/2025,fatigue,R.A.S,Paracétamol,Patient simulé,6-15,10,pluie,0,0,0,0,0,0,0,0,0,0
+rid_12430376,1,F,38.3,22/11/2025,"fièvre, maux de tête, frissons, vomissements, fatigue",R.A.S,Paracétamol,Patient simulé,0-5,11,seche,0,0,0,0,0,0,0,0,0,0
+rid_31573493,21,M,41.3,01/06/2025,"fièvre, maux de tête, frissons",Paludisme simple,Coartem,Patient simulé,16-30,6,pluie,0,0,0,0,0,0,0,0,0,1
+rid_88620212,43,M,39.4,18/09/2025,"fièvre, fatigue",R.A.S,Paracétamol,Patient simulé,31-50,9,pluie,0,0,0,0,0,0,0,0,0,0
+rid_33886998,29,F,39.1,16/09/2025,"fièvre, fatigue",R.A.S,Paracétamol,Patient simulé,16-30,9,pluie,0,0,0,0,0,0,0,0,0,0
+rid_32763600,18,F,36.8,29/10/2025,"maux de tête, vomissements",R.A.S,Paracétamol,Patient simulé,16-30,10,pluie,0,0,0,0,0,0,0,0,0,0
+rid_89526371,71,M,37.1,17/10/2025,"vomissements, fatigue",R.A.S,Paracétamol,Patient simulé,70+,10,pluie,0,0,0,0,0,0,0,0,0,0
+rid_95826015,19,F,37.9,11/07/2025,"maux de tête, fatigue",R.A.S,Paracétamol,Patient simulé,16-30,7,pluie,0,0,0,0,0,0,0,0,0,0
+rid_32598711,70,F,39.3,23/11/2025,"fièvre, maux de tête, frissons, fatigue",Paludisme simple,Coartem,Patient simulé,51-70,11,seche,0,0,0,0,0,0,0,0,0,1
+rid_49976802,53,F,39.7,16/07/2025,"fièvre, vomissements",R.A.S,Paracétamol,Patient simulé,51-70,7,pluie,0,0,0,0,0,0,0,0,0,0
+rid_75228257,71,F,39.4,10/03/2025,"fièvre, vomissements",R.A.S,Paracétamol,Patient simulé,70+,3,seche,0,0,0,0,0,0,0,0,0,0
+rid_54556130,71,F,38.0,09/11/2025,"frissons, fatigue",R.A.S,Paracétamol,Patient simulé,70+,11,seche,0,0,0,0,0,0,0,0,0,0
+rid_83463403,69,F,39.6,16/02/2025,"fièvre, maux de tête, fatigue",Paludisme simple,Coartem,Patient simulé,51-70,2,seche,0,0,0,0,0,0,0,0,0,1
+rid_93713332,18,M,40.6,31/12/2024,"fièvre, frissons",Paludisme simple,Coartem,Patient simulé,16-30,12,seche,0,0,0,0,0,0,0,0,0,1
+rid_11266997,28,M,37.4,11/04/2025,"maux de tête, frissons",Paludisme simple,Coartem,Patient simulé,16-30,4,seche,0,0,0,0,0,0,0,0,0,1
+rid_85983866,33,M,39.9,18/03/2025,"fièvre, frissons",R.A.S,Paracétamol,Patient simulé,31-50,3,seche,0,0,0,0,0,0,0,0,0,0
+rid_17022327,46,F,40.2,25/07/2025,"fièvre, maux de tête, frissons, fatigue",R.A.S,Paracétamol,Patient simulé,31-50,7,pluie,0,0,0,0,0,0,0,0,0,0
+rid_13142958,22,M,38.3,16/08/2025,"fièvre, maux de tête",R.A.S,Paracétamol,Patient simulé,16-30,8,pluie,0,0,0,0,0,0,0,0,0,0
+rid_4478740,43,F,41.0,21/07/2025,"fièvre, fatigue",Paludisme simple,Coartem,Patient simulé,31-50,7,pluie,0,0,0,0,0,0,0,0,0,1
+rid_31444744,33,M,40.3,09/10/2025,fièvre,R.A.S,Paracétamol,Patient simulé,31-50,10,pluie,0,0,0,0,0,0,0,0,0,0
+rid_56083847,11,M,39.9,26/09/2025,"fièvre, maux de tête",Paludisme simple,Coartem,Patient simulé,6-15,9,pluie,0,0,0,0,0,0,0,0,0,1
+rid_77290821,64,M,41.5,13/01/2025,"fièvre, maux de tête, frissons",Paludisme simple,Coartem,Patient simulé,51-70,1,seche,0,0,0,0,0,0,0,0,0,1
+rid_2345991,51,F,36.2,09/08/2025,frissons,R.A.S,Paracétamol,Patient simulé,51-70,8,pluie,0,0,0,0,0,0,0,0,0,0
+rid_38207604,49,M,40.9,04/10/2025,"fièvre, maux de tête, frissons, fatigue",Paludisme simple,Coartem,Patient simulé,31-50,10,pluie,0,0,0,0,0,0,0,0,0,1
+rid_14049071,27,F,40.1,11/10/2025,"fièvre, maux de tête, fatigue",R.A.S,Paracétamol,Patient simulé,16-30,10,pluie,0,0,0,0,0,0,0,0,0,0
+rid_75331854,50,M,41.1,29/05/2025,"fièvre, maux de tête, frissons",R.A.S,Paracétamol,Patient simulé,31-50,5,pluie,0,0,0,0,0,0,0,0,0,0
+rid_59486343,30,M,39.7,07/03/2025,"fièvre, maux de tête, fatigue",Paludisme simple,Coartem,Patient simulé,16-30,3,seche,0,0,0,0,0,0,0,0,0,1
+rid_74369409,67,F,39.7,14/06/2025,"fièvre, maux de tête, fatigue",Paludisme simple,Coartem,Patient simulé,51-70,6,pluie,0,0,0,0,0,0,0,0,0,1
+rid_32658127,60,F,40.3,17/12/2024,fièvre,R.A.S,Paracétamol,Patient simulé,51-70,12,seche,0,0,0,0,0,0,0,0,0,0
+rid_81142128,40,F,38.3,27/09/2025,"fièvre, maux de tête",R.A.S,Paracétamol,Patient simulé,31-50,9,pluie,0,0,0,0,0,0,0,0,0,0
+rid_57423455,13,F,41.4,04/03/2025,"fièvre, maux de tête, frissons, vomissements, fatigue",Paludisme simple,Coartem,Patient simulé,6-15,3,seche,0,0,0,0,0,0,0,0,0,1
+rid_42893171,46,F,38.5,09/06/2025,"fièvre, maux de tête, frissons",R.A.S,Paracétamol,Patient simulé,31-50,6,pluie,0,0,0,0,0,0,0,0,0,0
+rid_94846478,78,M,38.8,28/07/2025,"fièvre, frissons",Paludisme simple,Coartem,Patient simulé,70+,7,pluie,0,0,0,0,0,0,0,0,0,1
+rid_77673785,36,M,38.1,15/12/2024,fièvre,R.A.S,Paracétamol,Patient simulé,31-50,12,seche,0,0,0,0,0,0,0,0,0,0
+rid_55485972,8,F,36.5,07/02/2025,"maux de tête, fatigue",Paludisme simple,Coartem,Patient simulé,6-15,2,seche,0,0,0,0,0,0,0,0,0,1
+rid_19502271,47,F,39.2,31/12/2024,"fièvre, maux de tête",Paludisme simple,Coartem,Patient simulé,31-50,12,seche,0,0,0,0,0,0,0,0,0,1
+rid_65776929,54,M,37.8,24/01/2025,maux de tête,R.A.S,Paracétamol,Patient simulé,51-70,1,seche,0,0,0,0,0,0,0,0,0,0
+rid_62887350,10,M,36.3,28/03/2025,"vomissements, fatigue",R.A.S,Paracétamol,Patient simulé,6-15,3,seche,0,0,0,0,0,0,0,0,0,0
+rid_17749988,48,F,41.0,14/06/2025,"fièvre, maux de tête",Paludisme simple,Coartem,Patient simulé,31-50,6,pluie,0,0,0,0,0,0,0,0,0,1
+rid_15508398,38,M,39.3,18/01/2025,"fièvre, maux de tête",Paludisme simple,Coartem,Patient simulé,31-50,1,seche,0,0,0,0,0,0,0,0,0,1
+rid_38076382,65,M,41.3,25/12/2024,"fièvre, maux de tête",Paludisme simple,Coartem,Patient simulé,51-70,12,seche,0,0,0,0,0,0,0,0,0,1
+rid_28221848,54,M,39.3,29/08/2025,"fièvre, fatigue",R.A.S,Paracétamol,Patient simulé,51-70,8,pluie,0,0,0,0,0,0,0,0,0,0
+rid_92832476,68,M,36.9,23/06/2025,fatigue,R.A.S,Paracétamol,Patient simulé,51-70,6,pluie,0,0,0,0,0,0,0,0,0,0
+rid_10418791,45,F,37.7,19/03/2025,"maux de tête, frissons, fatigue",R.A.S,Paracétamol,Patient simulé,31-50,3,seche,0,0,0,0,0,0,0,0,0,0
+rid_39702798,68,F,36.7,09/04/2025,"vomissements, fatigue",R.A.S,Paracétamol,Patient simulé,51-70,4,seche,0,0,0,0,0,0,0,0,0,0
+rid_90437075,43,M,40.5,11/09/2025,fièvre,R.A.S,Paracétamol,Patient simulé,31-50,9,pluie,0,0,0,0,0,0,0,0,0,0
+rid_83969790,26,F,37.0,23/05/2025,"vomissements, fatigue",R.A.S,Paracétamol,Patient simulé,16-30,5,pluie,0,0,0,0,0,0,0,0,0,0
+rid_38807544,68,M,39.1,22/06/2025,fièvre,R.A.S,Paracétamol,Patient simulé,51-70,6,pluie,0,0,0,0,0,0,0,0,0,0
+rid_63132705,27,M,37.1,24/10/2025,maux de tête,R.A.S,Paracétamol,Patient simulé,16-30,10,pluie,0,0,0,0,0,0,0,0,0,0
+rid_49651930,1,F,39.7,17/08/2025,"fièvre, fatigue",R.A.S,Paracétamol,Patient simulé,0-5,8,pluie,0,0,0,0,0,0,0,0,0,0
+rid_25107238,56,M,40.7,23/05/2025,"fièvre, vomissements, fatigue",R.A.S,Paracétamol,Patient simulé,51-70,5,pluie,0,0,0,0,0,0,0,0,0,0
+rid_73974612,79,F,37.8,03/05/2025,"maux de tête, fatigue",R.A.S,Paracétamol,Patient simulé,70+,5,pluie,0,0,0,0,0,0,0,0,0,0
+rid_86220159,36,F,41.4,03/02/2025,"fièvre, frissons",Paludisme simple,Coartem,Patient simulé,31-50,2,seche,0,0,0,0,0,0,0,0,0,1
+rid_62934734,56,M,37.7,19/04/2025,"maux de tête, fatigue",R.A.S,Paracétamol,Patient simulé,51-70,4,seche,0,0,0,0,0,0,0,0,0,0
+rid_64482825,47,M,40.6,17/01/2025,"fièvre, fatigue",R.A.S,Paracétamol,Patient simulé,31-50,1,seche,0,0,0,0,0,0,0,0,0,0
+rid_75005091,16,M,37.1,20/12/2024,vomissements,Paludisme simple,Coartem,Patient simulé,16-30,12,seche,0,0,0,0,0,0,0,0,0,1
+rid_97574306,7,M,39.4,03/11/2025,"fièvre, vomissements, fatigue",Paludisme simple,Coartem,Patient simulé,6-15,11,seche,0,0,0,0,0,0,0,0,0,1
+rid_99928874,35,F,40.3,10/08/2025,"fièvre, maux de tête, frissons, fatigue",Paludisme simple,Coartem,Patient simulé,31-50,8,pluie,0,0,0,0,0,0,0,0,0,1
+rid_73751229,33,F,38.5,26/11/2024,"fièvre, vomissements",Paludisme simple,Coartem,Patient simulé,31-50,11,seche,0,0,0,0,0,0,0,0,0,1
+rid_83795273,65,F,38.7,13/10/2025,"fièvre, fatigue",R.A.S,Paracétamol,Patient simulé,51-70,10,pluie,0,0,0,0,0,0,0,0,0,0
+rid_4644054,51,F,38.7,06/07/2025,"fièvre, maux de tête",R.A.S,Paracétamol,Patient simulé,51-70,7,pluie,0,0,0,0,0,0,0,0,0,0
+rid_23982039,56,F,40.1,05/09/2025,"fièvre, maux de tête",R.A.S,Paracétamol,Patient simulé,51-70,9,pluie,0,0,0,0,0,0,0,0,0,0
+rid_44236229,66,M,39.9,29/05/2025,"fièvre, maux de tête, frissons",R.A.S,Paracétamol,Patient simulé,51-70,5,pluie,0,0,0,0,0,0,0,0,0,0
+rid_42377783,55,M,37.5,07/04/2025,"frissons, fatigue",R.A.S,Paracétamol,Patient simulé,51-70,4,seche,0,0,0,0,0,0,0,0,0,0
+rid_18447240,25,F,38.6,26/09/2025,"fièvre, maux de tête, fatigue",Paludisme simple,Coartem,Patient simulé,16-30,9,pluie,0,0,0,0,0,0,0,0,0,1
+rid_44430296,31,M,37.8,07/11/2025,frissons,R.A.S,Paracétamol,Patient simulé,31-50,11,seche,0,0,0,0,0,0,0,0,0,0
+rid_74512731,8,F,40.8,23/06/2025,"fièvre, maux de tête, fatigue",Paludisme simple,Coartem,Patient simulé,6-15,6,pluie,0,0,0,0,0,0,0,0,0,1
+rid_62800028,12,M,36.9,10/09/2025,frissons,R.A.S,Paracétamol,Patient simulé,6-15,9,pluie,0,0,0,0,0,0,0,0,0,0
+rid_51673271,65,M,38.4,15/08/2025,"fièvre, maux de tête",R.A.S,Paracétamol,Patient simulé,51-70,8,pluie,0,0,0,0,0,0,0,0,0,0
+rid_42623163,9,M,38.4,25/08/2025,"fièvre, maux de tête, frissons",R.A.S,Paracétamol,Patient simulé,6-15,8,pluie,0,0,0,0,0,0,0,0,0,0
+rid_46019078,27,M,41.3,20/07/2025,"fièvre, maux de tête",R.A.S,Paracétamol,Patient simulé,16-30,7,pluie,0,0,0,0,0,0,0,0,0,0
+rid_47122844,73,F,38.4,01/07/2025,"fièvre, maux de tête, vomissements",R.A.S,Paracétamol,Patient simulé,70+,7,pluie,0,0,0,0,0,0,0,0,0,0
+rid_70055662,19,M,38.4,05/06/2025,fièvre,R.A.S,Paracétamol,Patient simulé,16-30,6,pluie,0,0,0,0,0,0,0,0,0,0
+rid_91742905,20,F,40.9,21/09/2025,"fièvre, maux de tête, frissons",Paludisme simple,Coartem,Patient simulé,16-30,9,pluie,0,0,0,0,0,0,0,0,0,1
+rid_78144413,46,F,37.5,17/11/2025,fatigue,R.A.S,Paracétamol,Patient simulé,31-50,11,seche,0,0,0,0,0,0,0,0,0,0
+rid_43995881,14,F,36.6,11/10/2025,"maux de tête, fatigue",R.A.S,Paracétamol,Patient simulé,6-15,10,pluie,0,0,0,0,0,0,0,0,0,0
+rid_48304399,40,M,36.8,08/02/2025,"maux de tête, frissons",R.A.S,Paracétamol,Patient simulé,31-50,2,seche,0,0,0,0,0,0,0,0,0,0
+rid_13600160,67,F,41.4,19/12/2024,"fièvre, maux de tête",Paludisme simple,Coartem,Patient simulé,51-70,12,seche,0,0,0,0,0,0,0,0,0,1
+rid_27797552,60,M,36.9,07/08/2025,"vomissements, fatigue",R.A.S,Paracétamol,Patient simulé,51-70,8,pluie,0,0,0,0,0,0,0,0,0,0
+rid_8479224,28,F,40.0,29/09/2025,"fièvre, fatigue",R.A.S,Paracétamol,Patient simulé,16-30,9,pluie,0,0,0,0,0,0,0,0,0,0
+rid_30009865,53,M,36.7,22/10/2025,fatigue,R.A.S,Paracétamol,Patient simulé,51-70,10,pluie,0,0,0,0,0,0,0,0,0,0
+rid_40739887,79,F,36.6,07/10/2025,"maux de tête, frissons, fatigue",R.A.S,Paracétamol,Patient simulé,70+,10,pluie,0,0,0,0,0,0,0,0,0,0
+rid_90379360,47,F,38.7,16/12/2024,"fièvre, maux de tête, frissons, fatigue",R.A.S,Paracétamol,Patient simulé,31-50,12,seche,0,0,0,0,0,0,0,0,0,0
+rid_19486672,3,F,39.8,17/05/2025,"fièvre, maux de tête, frissons",Paludisme simple,Coartem,Patient simulé,0-5,5,pluie,0,0,0,0,0,0,0,0,0,1
+rid_11734529,21,M,39.6,07/05/2025,"fièvre, maux de tête, frissons",Paludisme simple,Coartem,Patient simulé,16-30,5,pluie,0,0,0,0,0,0,0,0,0,1
+rid_39683063,66,F,40.0,10/10/2025,"fièvre, fatigue",R.A.S,Paracétamol,Patient simulé,51-70,10,pluie,0,0,0,0,0,0,0,0,0,0
+rid_59110348,76,M,41.4,29/04/2025,"fièvre, maux de tête, frissons, vomissements, fatigue",R.A.S,Paracétamol,Patient simulé,70+,4,seche,0,0,0,0,0,0,0,0,0,0
+rid_35269969,15,M,40.8,31/01/2025,"fièvre, fatigue",R.A.S,Paracétamol,Patient simulé,6-15,1,seche,0,0,0,0,0,0,0,0,0,0
+rid_64409767,7,M,39.6,09/07/2025,fièvre,R.A.S,Paracétamol,Patient simulé,6-15,7,pluie,0,0,0,0,0,0,0,0,0,0
+rid_92084862,8,F,39.5,31/07/2025,fièvre,R.A.S,Paracétamol,Patient simulé,6-15,7,pluie,0,0,0,0,0,0,0,0,0,0
+rid_98852252,21,F,40.7,13/08/2025,fièvre,Paludisme simple,Coartem,Patient simulé,16-30,8,pluie,0,0,0,0,0,0,0,0,0,1
+rid_72919838,70,F,37.6,02/02/2025,"maux de tête, frissons, fatigue",R.A.S,Paracétamol,Patient simulé,51-70,2,seche,0,0,0,0,0,0,0,0,0,0
+rid_65287242,40,F,40.7,11/07/2025,"fièvre, maux de tête, frissons, fatigue",Paludisme simple,Coartem,Patient simulé,31-50,7,pluie,0,0,0,0,0,0,0,0,0,1
+rid_93680250,19,M,38.2,30/08/2025,"fièvre, fatigue",R.A.S,Paracétamol,Patient simulé,16-30,8,pluie,0,0,0,0,0,0,0,0,0,0
+rid_78466885,41,M,40.8,03/06/2025,fièvre,R.A.S,Paracétamol,Patient simulé,31-50,6,pluie,0,0,0,0,0,0,0,0,0,0
+rid_34646109,36,F,37.8,23/09/2025,,R.A.S,Paracétamol,Patient simulé,31-50,9,pluie,0,0,0,0,0,0,0,0,0,0
+rid_78001761,60,F,39.4,30/03/2025,"fièvre, fatigue",R.A.S,Paracétamol,Patient simulé,51-70,3,seche,0,0,0,0,0,0,0,0,0,0
+rid_15211998,23,M,38.6,03/12/2024,fièvre,R.A.S,Paracétamol,Patient simulé,16-30,12,seche,0,0,0,0,0,0,0,0,0,0
+rid_61297120,39,M,37.3,27/11/2024,"frissons, vomissements, fatigue",R.A.S,Paracétamol,Patient simulé,31-50,11,seche,0,0,0,0,0,0,0,0,0,0
+rid_59823712,17,M,39.5,18/12/2024,"fièvre, maux de tête, fatigue",Paludisme simple,Coartem,Patient simulé,16-30,12,seche,0,0,0,0,0,0,0,0,0,1
+rid_23446548,24,M,38.9,08/04/2025,"fièvre, maux de tête, frissons, fatigue",Paludisme simple,Coartem,Patient simulé,16-30,4,seche,0,0,0,0,0,0,0,0,0,1
+rid_99970415,75,M,37.9,06/05/2025,fatigue,R.A.S,Paracétamol,Patient simulé,70+,5,pluie,0,0,0,0,0,0,0,0,0,0
+rid_11042045,43,M,37.9,23/03/2025,"vomissements, fatigue",R.A.S,Paracétamol,Patient simulé,31-50,3,seche,0,0,0,0,0,0,0,0,0,0
+rid_58996948,48,F,36.9,20/04/2025,maux de tête,R.A.S,Paracétamol,Patient simulé,31-50,4,seche,0,0,0,0,0,0,0,0,0,0
+rid_94808153,6,F,39.3,11/03/2025,"fièvre, frissons, vomissements",Paludisme simple,Coartem,Patient simulé,6-15,3,seche,0,0,0,0,0,0,0,0,0,1
+rid_12714226,51,F,41.2,04/01/2025,"fièvre, vomissements, fatigue",R.A.S,Paracétamol,Patient simulé,51-70,1,seche,0,0,0,0,0,0,0,0,0,0
+rid_19523840,5,M,39.6,08/10/2025,"fièvre, maux de tête, fatigue",Paludisme simple,Coartem,Patient simulé,0-5,10,pluie,0,0,0,0,0,0,0,0,0,1
+rid_45790550,29,M,38.0,30/06/2025,fatigue,R.A.S,Paracétamol,Patient simulé,16-30,6,pluie,0,0,0,0,0,0,0,0,0,0
+rid_50928520,36,F,38.9,29/07/2025,"fièvre, frissons, vomissements",R.A.S,Paracétamol,Patient simulé,31-50,7,pluie,0,0,0,0,0,0,0,0,0,0
+rid_34624552,75,F,36.2,06/01/2025,frissons,R.A.S,Paracétamol,Patient simulé,70+,1,seche,0,0,0,0,0,0,0,0,0,0
+rid_4146800,63,F,39.6,14/08/2025,"fièvre, maux de tête, vomissements, fatigue",Paludisme simple,Coartem,Patient simulé,51-70,8,pluie,0,0,0,0,0,0,0,0,0,1
+rid_80485958,21,M,41.3,29/03/2025,"fièvre, maux de tête, frissons, fatigue",Paludisme simple,Coartem,Patient simulé,16-30,3,seche,0,0,0,0,0,0,0,0,0,1
+rid_27505324,78,F,40.2,19/09/2025,"fièvre, maux de tête, frissons",Paludisme simple,Coartem,Patient simulé,70+,9,pluie,0,0,0,0,0,0,0,0,0,1
+rid_90562648,25,M,38.6,09/04/2025,"fièvre, fatigue",R.A.S,Paracétamol,Patient simulé,16-30,4,seche,0,0,0,0,0,0,0,0,0,0
+rid_48571991,58,F,37.4,27/05/2025,"frissons, fatigue",R.A.S,Paracétamol,Patient simulé,51-70,5,pluie,0,0,0,0,0,0,0,0,0,0
+rid_81986601,47,M,36.9,14/02/2025,"maux de tête, frissons",R.A.S,Paracétamol,Patient simulé,31-50,2,seche,0,0,0,0,0,0,0,0,0,0
+rid_19901767,5,M,36.6,21/12/2024,fatigue,R.A.S,Paracétamol,Patient simulé,0-5,12,seche,0,0,0,0,0,0,0,0,0,0
+rid_43001292,33,F,36.9,03/09/2025,,R.A.S,Paracétamol,Patient simulé,31-50,9,pluie,0,0,0,0,0,0,0,0,0,0
+rid_69263276,19,F,38.5,27/01/2025,"fièvre, maux de tête, vomissements",R.A.S,Paracétamol,Patient simulé,16-30,1,seche,0,0,0,0,0,0,0,0,0,0
+rid_265073,38,M,38.7,25/01/2025,"fièvre, frissons, vomissements",Paludisme simple,Coartem,Patient simulé,31-50,1,seche,0,0,0,0,0,0,0,0,0,1
+rid_9009824,61,F,38.7,10/12/2024,"fièvre, maux de tête",Paludisme simple,Coartem,Patient simulé,51-70,12,seche,0,0,0,0,0,0,0,0,0,1
+rid_49680649,5,F,40.7,04/06/2025,"fièvre, maux de tête, fatigue",Paludisme simple,Coartem,Patient simulé,0-5,6,pluie,0,0,0,0,0,0,0,0,0,1
+rid_21461215,9,F,38.5,21/04/2025,"fièvre, maux de tête",R.A.S,Paracétamol,Patient simulé,6-15,4,seche,0,0,0,0,0,0,0,0,0,0
+rid_40940422,1,F,38.3,10/04/2025,"fièvre, frissons",Paludisme simple,Coartem,Patient simulé,0-5,4,seche,0,0,0,0,0,0,0,0,0,1
+rid_57283085,3,F,38.1,01/05/2025,"fièvre, fatigue",R.A.S,Paracétamol,Patient simulé,0-5,5,pluie,0,0,0,0,0,0,0,0,0,0
+rid_62725285,55,F,36.8,01/12/2024,frissons,R.A.S,Paracétamol,Patient simulé,51-70,12,seche,0,0,0,0,0,0,0,0,0,0
+rid_56584421,27,M,36.8,04/12/2024,"vomissements, fatigue",R.A.S,Paracétamol,Patient simulé,16-30,12,seche,0,0,0,0,0,0,0,0,0,0
+rid_65138257,28,F,36.0,03/06/2025,"maux de tête, frissons, fatigue",R.A.S,Paracétamol,Patient simulé,16-30,6,pluie,0,0,0,0,0,0,0,0,0,0
+rid_3273434,21,M,38.9,04/08/2025,fièvre,R.A.S,Paracétamol,Patient simulé,16-30,8,pluie,0,0,0,0,0,0,0,0,0,0
+rid_69891028,36,F,39.8,05/07/2025,"fièvre, vomissements, fatigue",R.A.S,Paracétamol,Patient simulé,31-50,7,pluie,0,0,0,0,0,0,0,0,0,0
+rid_29097735,12,F,38.2,27/12/2024,"fièvre, maux de tête, frissons, fatigue",R.A.S,Paracétamol,Patient simulé,6-15,12,seche,0,0,0,0,0,0,0,0,0,0
+rid_32064502,61,M,37.8,22/12/2024,fatigue,R.A.S,Paracétamol,Patient simulé,51-70,12,seche,0,0,0,0,0,0,0,0,0,0
+rid_91944075,34,M,40.3,23/03/2025,"fièvre, frissons, fatigue",Paludisme simple,Coartem,Patient simulé,31-50,3,seche,0,0,0,0,0,0,0,0,0,1
+rid_47988891,21,M,38.5,26/04/2025,"fièvre, maux de tête, frissons",R.A.S,Paracétamol,Patient simulé,16-30,4,seche,0,0,0,0,0,0,0,0,0,0
+rid_15485942,34,F,39.6,14/07/2025,"fièvre, maux de tête, vomissements",Paludisme simple,Coartem,Patient simulé,31-50,7,pluie,0,0,0,0,0,0,0,0,0,1
+rid_40216881,39,M,41.0,19/09/2025,"fièvre, fatigue",R.A.S,Paracétamol,Patient simulé,31-50,9,pluie,0,0,0,0,0,0,0,0,0,0
+rid_89089601,10,F,39.4,08/11/2025,"fièvre, maux de tête",Paludisme simple,Coartem,Patient simulé,6-15,11,seche,0,0,0,0,0,0,0,0,0,1
+rid_66476561,75,M,36.8,15/10/2025,vomissements,R.A.S,Paracétamol,Patient simulé,70+,10,pluie,0,0,0,0,0,0,0,0,0,0
+rid_82038286,16,F,38.4,03/06/2025,"fièvre, frissons",R.A.S,Paracétamol,Patient simulé,16-30,6,pluie,0,0,0,0,0,0,0,0,0,0
+rid_3778715,61,F,36.1,11/07/2025,"maux de tête, vomissements",R.A.S,Paracétamol,Patient simulé,51-70,7,pluie,0,0,0,0,0,0,0,0,0,0
+rid_53390645,32,F,37.5,12/11/2025,fatigue,R.A.S,Paracétamol,Patient simulé,31-50,11,seche,0,0,0,0,0,0,0,0,0,0
+rid_50301724,50,M,40.6,30/08/2025,"fièvre, vomissements, fatigue",R.A.S,Paracétamol,Patient simulé,31-50,8,pluie,0,0,0,0,0,0,0,0,0,0
+rid_72562079,70,F,38.1,06/06/2025,"fièvre, maux de tête, fatigue",Paludisme simple,Coartem,Patient simulé,51-70,6,pluie,0,0,0,0,0,0,0,0,0,1
+rid_24300306,48,M,36.7,26/04/2025,frissons,R.A.S,Paracétamol,Patient simulé,31-50,4,seche,0,0,0,0,0,0,0,0,0,0
+rid_92085436,50,M,41.2,06/06/2025,"fièvre, fatigue",R.A.S,Paracétamol,Patient simulé,31-50,6,pluie,0,0,0,0,0,0,0,0,0,0
+rid_77095399,2,F,38.8,05/04/2025,fièvre,R.A.S,Paracétamol,Patient simulé,0-5,4,seche,0,0,0,0,0,0,0,0,0,0
+rid_66752670,72,F,37.8,09/12/2024,"frissons, vomissements",R.A.S,Paracétamol,Patient simulé,70+,12,seche,0,0,0,0,0,0,0,0,0,0
+rid_54548018,71,F,41.0,01/06/2025,"fièvre, maux de tête, frissons",Paludisme simple,Coartem,Patient simulé,70+,6,pluie,0,0,0,0,0,0,0,0,0,1
+rid_8072506,53,M,40.0,09/04/2025,fièvre,R.A.S,Paracétamol,Patient simulé,51-70,4,seche,0,0,0,0,0,0,0,0,0,0
+rid_15700825,37,F,39.7,14/09/2025,"fièvre, maux de tête, vomissements, fatigue",Paludisme simple,Coartem,Patient simulé,31-50,9,pluie,0,0,0,0,0,0,0,0,0,1
+rid_50130922,5,F,37.3,25/08/2025,"frissons, vomissements",Paludisme simple,Coartem,Patient simulé,0-5,8,pluie,0,0,0,0,0,0,0,0,0,1
+rid_60136692,46,M,40.8,30/03/2025,"fièvre, frissons",Paludisme simple,Coartem,Patient simulé,31-50,3,seche,0,0,0,0,0,0,0,0,0,1
+rid_87561102,66,M,38.6,02/02/2025,"fièvre, maux de tête, frissons",Paludisme simple,Coartem,Patient simulé,51-70,2,seche,0,0,0,0,0,0,0,0,0,1
+rid_66899786,16,M,36.4,15/04/2025,frissons,R.A.S,Paracétamol,Patient simulé,16-30,4,seche,0,0,0,0,0,0,0,0,0,0
+rid_55654778,34,F,39.8,23/12/2024,"fièvre, maux de tête",Paludisme simple,Coartem,Patient simulé,31-50,12,seche,0,0,0,0,0,0,0,0,0,1
+rid_44225683,42,M,39.4,13/01/2025,"fièvre, vomissements",Paludisme simple,Coartem,Patient simulé,31-50,1,seche,0,0,0,0,0,0,0,0,0,1
+rid_93450849,6,M,38.7,22/07/2025,"fièvre, maux de tête, fatigue",Paludisme simple,Coartem,Patient simulé,6-15,7,pluie,0,0,0,0,0,0,0,0,0,1
+rid_81376916,39,M,40.1,05/04/2025,"fièvre, maux de tête, frissons, fatigue",R.A.S,Paracétamol,Patient simulé,31-50,4,seche,0,0,0,0,0,0,0,0,0,0
+rid_47456122,31,M,39.1,30/03/2025,"fièvre, vomissements",R.A.S,Paracétamol,Patient simulé,31-50,3,seche,0,0,0,0,0,0,0,0,0,0
+rid_44418573,9,M,39.5,12/03/2025,"fièvre, maux de tête, fatigue",Paludisme simple,Coartem,Patient simulé,6-15,3,seche,0,0,0,0,0,0,0,0,0,1
+rid_75505984,30,F,39.1,01/05/2025,"fièvre, maux de tête, frissons, vomissements, fatigue",Paludisme simple,Coartem,Patient simulé,16-30,5,pluie,0,0,0,0,0,0,0,0,0,1
+rid_61044428,77,M,39.4,14/04/2025,fièvre,R.A.S,Paracétamol,Patient simulé,70+,4,seche,0,0,0,0,0,0,0,0,0,0
+rid_40137505,68,M,37.4,05/03/2025,"maux de tête, frissons, fatigue",R.A.S,Paracétamol,Patient simulé,51-70,3,seche,0,0,0,0,0,0,0,0,0,0
+rid_35238027,40,M,36.8,21/05/2025,,R.A.S,Paracétamol,Patient simulé,31-50,5,pluie,0,0,0,0,0,0,0,0,0,0
+rid_42748914,62,F,40.1,22/11/2025,"fièvre, maux de tête",Paludisme simple,Coartem,Patient simulé,51-70,11,seche,0,0,0,0,0,0,0,0,0,1
+rid_93392810,77,M,38.5,31/10/2025,"fièvre, maux de tête, fatigue",R.A.S,Paracétamol,Patient simulé,70+,10,pluie,0,0,0,0,0,0,0,0,0,0
+rid_56778551,17,M,37.6,16/12/2024,fatigue,R.A.S,Paracétamol,Patient simulé,16-30,12,seche,0,0,0,0,0,0,0,0,0,0
+rid_4989001,1,F,37.0,27/09/2025,vomissements,R.A.S,Paracétamol,Patient simulé,0-5,9,pluie,0,0,0,0,0,0,0,0,0,0
+rid_81011228,78,F,39.0,08/02/2025,"fièvre, maux de tête, fatigue",Paludisme simple,Coartem,Patient simulé,70+,2,seche,0,0,0,0,0,0,0,0,0,1
+rid_87038807,79,F,37.3,09/04/2025,"maux de tête, frissons, vomissements",R.A.S,Paracétamol,Patient simulé,70+,4,seche,0,0,0,0,0,0,0,0,0,0
+rid_63472179,4,F,38.5,19/09/2025,fièvre,R.A.S,Paracétamol,Patient simulé,0-5,9,pluie,0,0,0,0,0,0,0,0,0,0
+rid_86322915,67,F,38.8,02/05/2025,"fièvre, vomissements, fatigue",R.A.S,Paracétamol,Patient simulé,51-70,5,pluie,0,0,0,0,0,0,0,0,0,0
+rid_64057480,61,M,40.4,01/01/2025,"fièvre, maux de tête, frissons, fatigue",Paludisme simple,Coartem,Patient simulé,51-70,1,seche,0,0,0,0,0,0,0,0,0,1
+rid_24843869,46,M,36.9,21/11/2025,maux de tête,R.A.S,Paracétamol,Patient simulé,31-50,11,seche,0,0,0,0,0,0,0,0,0,0
+rid_85277992,56,M,40.2,16/12/2024,"fièvre, frissons, fatigue",R.A.S,Paracétamol,Patient simulé,51-70,12,seche,0,0,0,0,0,0,0,0,0,0
+rid_66812569,67,M,38.6,18/06/2025,fièvre,R.A.S,Paracétamol,Patient simulé,51-70,6,pluie,0,0,0,0,0,0,0,0,0,0
+rid_18635321,57,M,38.8,21/02/2025,"fièvre, maux de tête, fatigue",Paludisme simple,Coartem,Patient simulé,51-70,2,seche,0,0,0,0,0,0,0,0,0,1
+rid_98829440,8,F,36.6,11/07/2025,"maux de tête, fatigue",R.A.S,Paracétamol,Patient simulé,6-15,7,pluie,0,0,0,0,0,0,0,0,0,0
+rid_85910021,6,M,38.7,12/09/2025,"fièvre, maux de tête",R.A.S,Paracétamol,Patient simulé,6-15,9,pluie,0,0,0,0,0,0,0,0,0,0
+rid_53396208,2,F,36.2,15/09/2025,"maux de tête, frissons",R.A.S,Paracétamol,Patient simulé,0-5,9,pluie,0,0,0,0,0,0,0,0,0,0
+rid_37463717,80,M,38.3,01/03/2025,fièvre,R.A.S,Paracétamol,Patient simulé,70+,3,seche,0,0,0,0,0,0,0,0,0,0
+rid_34388130,53,M,37.6,12/06/2025,fatigue,R.A.S,Paracétamol,Patient simulé,51-70,6,pluie,0,0,0,0,0,0,0,0,0,0
+rid_19362673,3,M,36.0,05/09/2025,,R.A.S,Paracétamol,Patient simulé,0-5,9,pluie,0,0,0,0,0,0,0,0,0,0
+rid_19106763,66,F,37.3,08/02/2025,fatigue,Paludisme simple,Coartem,Patient simulé,51-70,2,seche,0,0,0,0,0,0,0,0,0,1
+rid_10770261,57,F,39.6,16/07/2025,"fièvre, maux de tête, fatigue",Paludisme simple,Coartem,Patient simulé,51-70,7,pluie,0,0,0,0,0,0,0,0,0,1
+rid_61126885,31,M,36.9,26/10/2025,"frissons, vomissements, fatigue",Paludisme simple,Coartem,Patient simulé,31-50,10,pluie,0,0,0,0,0,0,0,0,0,1
+rid_64816763,9,F,37.0,05/06/2025,frissons,R.A.S,Paracétamol,Patient simulé,6-15,6,pluie,0,0,0,0,0,0,0,0,0,0
+rid_77876407,32,M,37.6,27/06/2025,vomissements,R.A.S,Paracétamol,Patient simulé,31-50,6,pluie,0,0,0,0,0,0,0,0,0,0
+rid_96663000,62,F,37.3,22/01/2025,,R.A.S,Paracétamol,Patient simulé,51-70,1,seche,0,0,0,0,0,0,0,0,0,0
+rid_85755455,59,M,36.8,20/02/2025,fatigue,R.A.S,Paracétamol,Patient simulé,51-70,2,seche,0,0,0,0,0,0,0,0,0,0
+rid_147081,43,F,39.3,22/04/2025,"fièvre, maux de tête",Paludisme simple,Coartem,Patient simulé,31-50,4,seche,0,0,0,0,0,0,0,0,0,1
+rid_47503634,11,F,37.0,27/06/2025,maux de tête,Paludisme simple,Coartem,Patient simulé,6-15,6,pluie,0,0,0,0,0,0,0,0,0,1
+rid_65587048,22,F,36.2,11/09/2025,,R.A.S,Paracétamol,Patient simulé,16-30,9,pluie,0,0,0,0,0,0,0,0,0,0
+rid_527773,22,F,38.9,01/02/2025,"fièvre, frissons, fatigue",Paludisme simple,Coartem,Patient simulé,16-30,2,seche,0,0,0,0,0,0,0,0,0,1
+rid_11726845,6,F,37.0,22/04/2025,"frissons, fatigue",R.A.S,Paracétamol,Patient simulé,6-15,4,seche,0,0,0,0,0,0,0,0,0,0
+rid_71451955,20,F,38.8,04/02/2025,fièvre,R.A.S,Paracétamol,Patient simulé,16-30,2,seche,0,0,0,0,0,0,0,0,0,0
+rid_26907071,46,F,37.3,03/03/2025,"frissons, fatigue",R.A.S,Paracétamol,Patient simulé,31-50,3,seche,0,0,0,0,0,0,0,0,0,0
+rid_76451608,42,F,39.4,15/07/2025,"fièvre, maux de tête, vomissements",Paludisme simple,Coartem,Patient simulé,31-50,7,pluie,0,0,0,0,0,0,0,0,0,1
+rid_71816419,4,M,40.6,27/04/2025,"fièvre, maux de tête, frissons, fatigue",Paludisme simple,Coartem,Patient simulé,0-5,4,seche,0,0,0,0,0,0,0,0,0,1
+rid_92134668,38,F,39.1,27/09/2025,"fièvre, fatigue",Paludisme simple,Coartem,Patient simulé,31-50,9,pluie,0,0,0,0,0,0,0,0,0,1
+rid_68462273,32,M,39.7,26/11/2024,"fièvre, maux de tête, frissons",Paludisme simple,Coartem,Patient simulé,31-50,11,seche,0,0,0,0,0,0,0,0,0,1
+rid_25612460,13,F,39.5,19/03/2025,fièvre,R.A.S,Paracétamol,Patient simulé,6-15,3,seche,0,0,0,0,0,0,0,0,0,0
+rid_7189456,42,M,37.5,17/11/2025,"maux de tête, fatigue",R.A.S,Paracétamol,Patient simulé,31-50,11,seche,0,0,0,0,0,0,0,0,0,0
+rid_42825221,54,M,37.1,13/11/2025,maux de tête,R.A.S,Paracétamol,Patient simulé,51-70,11,seche,0,0,0,0,0,0,0,0,0,0
+rid_99104361,70,M,39.8,05/06/2025,"fièvre, fatigue",R.A.S,Paracétamol,Patient simulé,51-70,6,pluie,0,0,0,0,0,0,0,0,0,0
+rid_25102726,13,M,37.6,02/09/2025,"maux de tête, frissons",R.A.S,Paracétamol,Patient simulé,6-15,9,pluie,0,0,0,0,0,0,0,0,0,0
+rid_21689360,13,F,37.8,16/06/2025,,R.A.S,Paracétamol,Patient simulé,6-15,6,pluie,0,0,0,0,0,0,0,0,0,0
+rid_90177737,12,F,36.1,14/02/2025,maux de tête,R.A.S,Paracétamol,Patient simulé,6-15,2,seche,0,0,0,0,0,0,0,0,0,0
+rid_89373924,34,F,36.2,18/02/2025,maux de tête,R.A.S,Paracétamol,Patient simulé,31-50,2,seche,0,0,0,0,0,0,0,0,0,0
+rid_32837482,55,M,38.6,15/04/2025,"fièvre, fatigue",R.A.S,Paracétamol,Patient simulé,51-70,4,seche,0,0,0,0,0,0,0,0,0,0
+rid_20319613,30,F,36.2,28/09/2025,"maux de tête, frissons, fatigue",R.A.S,Paracétamol,Patient simulé,16-30,9,pluie,0,0,0,0,0,0,0,0,0,0
+rid_26418286,5,F,37.6,30/08/2025,fatigue,Paludisme simple,Coartem,Patient simulé,0-5,8,pluie,0,0,0,0,0,0,0,0,0,1
+rid_44856974,44,F,36.9,22/03/2025,frissons,R.A.S,Paracétamol,Patient simulé,31-50,3,seche,0,0,0,0,0,0,0,0,0,0
+rid_95758412,70,F,38.5,07/11/2025,"fièvre, frissons",R.A.S,Paracétamol,Patient simulé,51-70,11,seche,0,0,0,0,0,0,0,0,0,0
+rid_23435813,43,M,37.8,27/03/2025,fatigue,Paludisme simple,Coartem,Patient simulé,31-50,3,seche,0,0,0,0,0,0,0,0,0,1
+rid_48119520,74,M,40.9,07/03/2025,"fièvre, maux de tête",Paludisme simple,Coartem,Patient simulé,70+,3,seche,0,0,0,0,0,0,0,0,0,1
+rid_85473158,20,M,40.4,03/08/2025,"fièvre, frissons",Paludisme simple,Coartem,Patient simulé,16-30,8,pluie,0,0,0,0,0,0,0,0,0,1
+rid_72116423,71,F,40.1,28/10/2025,"fièvre, maux de tête, fatigue",R.A.S,Paracétamol,Patient simulé,70+,10,pluie,0,0,0,0,0,0,0,0,0,0
+rid_58747515,36,F,37.3,21/10/2025,"frissons, fatigue",R.A.S,Paracétamol,Patient simulé,31-50,10,pluie,0,0,0,0,0,0,0,0,0,0
+rid_75046146,10,F,38.0,03/04/2025,frissons,R.A.S,Paracétamol,Patient simulé,6-15,4,seche,0,0,0,0,0,0,0,0,0,0
+rid_55886975,27,M,36.5,14/06/2025,"frissons, fatigue",R.A.S,Paracétamol,Patient simulé,16-30,6,pluie,0,0,0,0,0,0,0,0,0,0
+rid_83215590,45,M,36.9,23/08/2025,vomissements,R.A.S,Paracétamol,Patient simulé,31-50,8,pluie,0,0,0,0,0,0,0,0,0,0
+rid_43423831,72,M,36.8,03/09/2025,fatigue,R.A.S,Paracétamol,Patient simulé,70+,9,pluie,0,0,0,0,0,0,0,0,0,0
+rid_15079635,73,F,37.3,18/07/2025,frissons,R.A.S,Paracétamol,Patient simulé,70+,7,pluie,0,0,0,0,0,0,0,0,0,0
+rid_91278827,53,F,40.5,07/01/2025,"fièvre, fatigue",R.A.S,Paracétamol,Patient simulé,51-70,1,seche,0,0,0,0,0,0,0,0,0,0
+rid_38592824,31,M,37.4,15/11/2025,"maux de tête, fatigue",R.A.S,Paracétamol,Patient simulé,31-50,11,seche,0,0,0,0,0,0,0,0,0,0
+rid_55080257,47,F,40.2,14/10/2025,"fièvre, fatigue",R.A.S,Paracétamol,Patient simulé,31-50,10,pluie,0,0,0,0,0,0,0,0,0,0
+rid_30312789,1,M,38.5,25/04/2025,"fièvre, fatigue",R.A.S,Paracétamol,Patient simulé,0-5,4,seche,0,0,0,0,0,0,0,0,0,0
+rid_41248996,50,F,37.0,03/08/2025,,R.A.S,Paracétamol,Patient simulé,31-50,8,pluie,0,0,0,0,0,0,0,0,0,0
+rid_27872666,15,F,36.2,02/01/2025,"maux de tête, fatigue",R.A.S,Paracétamol,Patient simulé,6-15,1,seche,0,0,0,0,0,0,0,0,0,0
+rid_50762097,7,F,36.6,11/07/2025,fatigue,R.A.S,Paracétamol,Patient simulé,6-15,7,pluie,0,0,0,0,0,0,0,0,0,0
+rid_50552308,3,M,36.9,25/06/2025,fatigue,R.A.S,Paracétamol,Patient simulé,0-5,6,pluie,0,0,0,0,0,0,0,0,0,0
+rid_16197183,47,F,40.8,09/01/2025,"fièvre, maux de tête, frissons, fatigue",Paludisme simple,Coartem,Patient simulé,31-50,1,seche,0,0,0,0,0,0,0,0,0,1
+rid_97807165,68,M,37.2,13/06/2025,,R.A.S,Paracétamol,Patient simulé,51-70,6,pluie,0,0,0,0,0,0,0,0,0,0
+rid_89200190,31,F,40.2,23/11/2025,"fièvre, maux de tête",R.A.S,Paracétamol,Patient simulé,31-50,11,seche,0,0,0,0,0,0,0,0,0,0
+rid_77056100,16,M,40.5,01/09/2025,"fièvre, fatigue",R.A.S,Paracétamol,Patient simulé,16-30,9,pluie,0,0,0,0,0,0,0,0,0,0
+rid_19822663,49,M,37.8,06/04/2025,,R.A.S,Paracétamol,Patient simulé,31-50,4,seche,0,0,0,0,0,0,0,0,0,0
+rid_88850190,8,M,36.3,25/07/2025,fatigue,Paludisme simple,Coartem,Patient simulé,6-15,7,pluie,0,0,0,0,0,0,0,0,0,1
+rid_65548099,75,M,38.7,24/06/2025,fièvre,R.A.S,Paracétamol,Patient simulé,70+,6,pluie,0,0,0,0,0,0,0,0,0,0
+rid_1877657,37,M,39.8,26/05/2025,"fièvre, maux de tête, frissons",R.A.S,Paracétamol,Patient simulé,31-50,5,pluie,0,0,0,0,0,0,0,0,0,0
+rid_99975155,7,M,41.1,30/03/2025,"fièvre, frissons, vomissements, fatigue",Paludisme simple,Coartem,Patient simulé,6-15,3,seche,0,0,0,0,0,0,0,0,0,1
+rid_16023136,65,F,36.9,01/06/2025,fatigue,R.A.S,Paracétamol,Patient simulé,51-70,6,pluie,0,0,0,0,0,0,0,0,0,0
+rid_56362806,31,F,37.4,22/05/2025,fatigue,R.A.S,Paracétamol,Patient simulé,31-50,5,pluie,0,0,0,0,0,0,0,0,0,0
+rid_11780878,19,M,37.9,18/08/2025,,R.A.S,Paracétamol,Patient simulé,16-30,8,pluie,0,0,0,0,0,0,0,0,0,0
+rid_73375961,21,F,36.5,07/11/2025,"frissons, fatigue",R.A.S,Paracétamol,Patient simulé,16-30,11,seche,0,0,0,0,0,0,0,0,0,0
+rid_64911104,8,F,41.4,14/12/2024,"fièvre, frissons, vomissements, fatigue",Paludisme simple,Coartem,Patient simulé,6-15,12,seche,0,0,0,0,0,0,0,0,0,1
+rid_87430006,55,M,36.7,20/02/2025,"maux de tête, frissons",R.A.S,Paracétamol,Patient simulé,51-70,2,seche,0,0,0,0,0,0,0,0,0,0
+rid_88666465,14,F,40.7,13/08/2025,"fièvre, vomissements",R.A.S,Paracétamol,Patient simulé,6-15,8,pluie,0,0,0,0,0,0,0,0,0,0
+rid_88175301,27,F,41.0,01/08/2025,"fièvre, maux de tête, fatigue",Paludisme simple,Coartem,Patient simulé,16-30,8,pluie,0,0,0,0,0,0,0,0,0,1
+rid_21696018,54,M,40.1,14/04/2025,"fièvre, vomissements",R.A.S,Paracétamol,Patient simulé,51-70,4,seche,0,0,0,0,0,0,0,0,0,0
+rid_66829318,18,M,41.4,06/01/2025,"fièvre, fatigue",R.A.S,Paracétamol,Patient simulé,16-30,1,seche,0,0,0,0,0,0,0,0,0,0
+rid_98748056,75,M,39.6,07/07/2025,"fièvre, maux de tête",Paludisme simple,Coartem,Patient simulé,70+,7,pluie,0,0,0,0,0,0,0,0,0,1
+rid_41653094,50,F,37.3,19/10/2025,"maux de tête, frissons, vomissements",R.A.S,Paracétamol,Patient simulé,31-50,10,pluie,0,0,0,0,0,0,0,0,0,0
+rid_68436689,19,F,37.0,29/05/2025,maux de tête,R.A.S,Paracétamol,Patient simulé,16-30,5,pluie,0,0,0,0,0,0,0,0,0,0
+rid_93856295,30,F,36.2,08/09/2025,,R.A.S,Paracétamol,Patient simulé,16-30,9,pluie,0,0,0,0,0,0,0,0,0,0
+rid_73373383,10,M,36.2,01/06/2025,"maux de tête, frissons",R.A.S,Paracétamol,Patient simulé,6-15,6,pluie,0,0,0,0,0,0,0,0,0,0
+rid_37715393,4,M,41.2,19/03/2025,"fièvre, maux de tête",Paludisme simple,Coartem,Patient simulé,0-5,3,seche,0,0,0,0,0,0,0,0,0,1
+rid_58266954,7,F,37.2,11/12/2024,frissons,R.A.S,Paracétamol,Patient simulé,6-15,12,seche,0,0,0,0,0,0,0,0,0,0
+rid_87822725,32,M,39.2,07/09/2025,"fièvre, maux de tête, vomissements, fatigue",R.A.S,Paracétamol,Patient simulé,31-50,9,pluie,0,0,0,0,0,0,0,0,0,0
+rid_25363494,66,F,40.0,10/11/2025,"fièvre, fatigue",R.A.S,Paracétamol,Patient simulé,51-70,11,seche,0,0,0,0,0,0,0,0,0,0
+rid_13962934,3,M,37.9,04/06/2025,maux de tête,R.A.S,Paracétamol,Patient simulé,0-5,6,pluie,0,0,0,0,0,0,0,0,0,0
+rid_30929350,4,M,39.8,13/02/2025,fièvre,R.A.S,Paracétamol,Patient simulé,0-5,2,seche,0,0,0,0,0,0,0,0,0,0
+rid_36240873,47,F,36.0,11/03/2025,"maux de tête, frissons, fatigue",Paludisme simple,Coartem,Patient simulé,31-50,3,seche,0,0,0,0,0,0,0,0,0,1
+rid_77863596,29,M,36.9,17/07/2025,vomissements,R.A.S,Paracétamol,Patient simulé,16-30,7,pluie,0,0,0,0,0,0,0,0,0,0
+rid_45211141,76,F,37.5,02/12/2024,fatigue,R.A.S,Paracétamol,Patient simulé,70+,12,seche,0,0,0,0,0,0,0,0,0,0
+rid_56794183,58,M,40.1,26/04/2025,"fièvre, maux de tête, fatigue",Paludisme simple,Coartem,Patient simulé,51-70,4,seche,0,0,0,0,0,0,0,0,0,1
+rid_93608937,25,M,40.8,22/02/2025,"fièvre, maux de tête, fatigue",Paludisme simple,Coartem,Patient simulé,16-30,2,seche,0,0,0,0,0,0,0,0,0,1
+rid_8042268,54,F,40.7,17/08/2025,"fièvre, maux de tête, fatigue",Paludisme simple,Coartem,Patient simulé,51-70,8,pluie,0,0,0,0,0,0,0,0,0,1
+rid_29892808,57,F,37.9,10/11/2025,"frissons, vomissements, fatigue",R.A.S,Paracétamol,Patient simulé,51-70,11,seche,0,0,0,0,0,0,0,0,0,0
+rid_8004170,79,M,37.5,16/08/2025,,R.A.S,Paracétamol,Patient simulé,70+,8,pluie,0,0,0,0,0,0,0,0,0,0
+rid_74794642,1,F,39.5,14/05/2025,"fièvre, maux de tête, vomissements, fatigue",R.A.S,Paracétamol,Patient simulé,0-5,5,pluie,0,0,0,0,0,0,0,0,0,0
+rid_70817296,17,M,39.1,21/02/2025,"fièvre, fatigue",R.A.S,Paracétamol,Patient simulé,16-30,2,seche,0,0,0,0,0,0,0,0,0,0
+rid_24781744,52,M,36.2,11/11/2025,,R.A.S,Paracétamol,Patient simulé,51-70,11,seche,0,0,0,0,0,0,0,0,0,0
+rid_22417018,54,F,37.5,09/12/2024,,R.A.S,Paracétamol,Patient simulé,51-70,12,seche,0,0,0,0,0,0,0,0,0,0
+rid_55315442,42,F,37.0,24/09/2025,"maux de tête, fatigue",R.A.S,Paracétamol,Patient simulé,31-50,9,pluie,0,0,0,0,0,0,0,0,0,0
+rid_13299295,27,M,36.7,01/07/2025,"maux de tête, frissons",R.A.S,Paracétamol,Patient simulé,16-30,7,pluie,0,0,0,0,0,0,0,0,0,0
+rid_75619226,14,M,38.7,28/07/2025,"fièvre, maux de tête, frissons, fatigue",Paludisme simple,Coartem,Patient simulé,6-15,7,pluie,0,0,0,0,0,0,0,0,0,1
+rid_43011138,58,M,38.5,30/05/2025,"fièvre, maux de tête",R.A.S,Paracétamol,Patient simulé,51-70,5,pluie,0,0,0,0,0,0,0,0,0,0
+rid_77925433,13,F,40.2,08/11/2025,"fièvre, frissons",Paludisme simple,Coartem,Patient simulé,6-15,11,seche,0,0,0,0,0,0,0,0,0,1
+rid_91352349,72,M,41.3,05/11/2025,"fièvre, frissons, vomissements, fatigue",Paludisme simple,Coartem,Patient simulé,70+,11,seche,0,0,0,0,0,0,0,0,0,1
+rid_78678643,25,F,38.6,22/07/2025,"fièvre, maux de tête",Paludisme simple,Coartem,Patient simulé,16-30,7,pluie,0,0,0,0,0,0,0,0,0,1
+rid_40054641,21,F,38.3,24/04/2025,"fièvre, fatigue",R.A.S,Paracétamol,Patient simulé,16-30,4,seche,0,0,0,0,0,0,0,0,0,0
+rid_14663022,6,M,39.9,06/02/2025,"fièvre, maux de tête",Paludisme simple,Coartem,Patient simulé,6-15,2,seche,0,0,0,0,0,0,0,0,0,1
+rid_92180910,11,F,40.8,05/05/2025,"fièvre, maux de tête, fatigue",R.A.S,Paracétamol,Patient simulé,6-15,5,pluie,0,0,0,0,0,0,0,0,0,0
+rid_55920887,80,F,41.0,14/02/2025,"fièvre, fatigue",R.A.S,Paracétamol,Patient simulé,70+,2,seche,0,0,0,0,0,0,0,0,0,0
+rid_43268244,47,M,37.2,26/07/2025,frissons,R.A.S,Paracétamol,Patient simulé,31-50,7,pluie,0,0,0,0,0,0,0,0,0,0
+rid_79107304,77,F,41.3,13/02/2025,"fièvre, fatigue",Paludisme simple,Coartem,Patient simulé,70+,2,seche,0,0,0,0,0,0,0,0,0,1
+rid_17763744,21,F,38.2,09/06/2025,"fièvre, maux de tête",R.A.S,Paracétamol,Patient simulé,16-30,6,pluie,0,0,0,0,0,0,0,0,0,0
+rid_67871737,44,F,41.2,11/07/2025,"fièvre, maux de tête",Paludisme simple,Coartem,Patient simulé,31-50,7,pluie,0,0,0,0,0,0,0,0,0,1
+rid_68303755,3,F,41.1,09/05/2025,"fièvre, maux de tête",Paludisme simple,Coartem,Patient simulé,0-5,5,pluie,0,0,0,0,0,0,0,0,0,1
+rid_96413441,61,M,38.3,08/07/2025,"fièvre, maux de tête",Paludisme simple,Coartem,Patient simulé,51-70,7,pluie,0,0,0,0,0,0,0,0,0,1
+rid_5032172,2,F,36.7,06/05/2025,frissons,Paludisme simple,Coartem,Patient simulé,0-5,5,pluie,0,0,0,0,0,0,0,0,0,1
+rid_73832874,52,M,36.3,07/02/2025,"maux de tête, frissons",R.A.S,Paracétamol,Patient simulé,51-70,2,seche,0,0,0,0,0,0,0,0,0,0
+rid_99856342,67,M,40.3,14/06/2025,"fièvre, fatigue",R.A.S,Paracétamol,Patient simulé,51-70,6,pluie,0,0,0,0,0,0,0,0,0,0
+rid_60011218,4,M,37.8,29/01/2025,frissons,R.A.S,Paracétamol,Patient simulé,0-5,1,seche,0,0,0,0,0,0,0,0,0,0
+rid_99313417,80,M,36.4,04/06/2025,fatigue,R.A.S,Paracétamol,Patient simulé,70+,6,pluie,0,0,0,0,0,0,0,0,0,0
+rid_84858197,50,F,40.9,22/02/2025,"fièvre, frissons, fatigue",Paludisme simple,Coartem,Patient simulé,31-50,2,seche,0,0,0,0,0,0,0,0,0,1
+rid_26129981,63,M,37.3,30/08/2025,"maux de tête, fatigue",R.A.S,Paracétamol,Patient simulé,51-70,8,pluie,0,0,0,0,0,0,0,0,0,0
+rid_65874878,77,M,36.1,13/05/2025,frissons,R.A.S,Paracétamol,Patient simulé,70+,5,pluie,0,0,0,0,0,0,0,0,0,0
+rid_95808976,69,M,40.6,12/11/2025,fièvre,Paludisme simple,Coartem,Patient simulé,51-70,11,seche,0,0,0,0,0,0,0,0,0,1
+rid_72639277,50,M,37.4,08/06/2025,,R.A.S,Paracétamol,Patient simulé,31-50,6,pluie,0,0,0,0,0,0,0,0,0,0
+rid_71288821,31,F,40.0,15/04/2025,"fièvre, maux de tête, fatigue",Paludisme simple,Coartem,Patient simulé,31-50,4,seche,0,0,0,0,0,0,0,0,0,1
+rid_4016883,77,F,38.7,15/08/2025,fièvre,R.A.S,Paracétamol,Patient simulé,70+,8,pluie,0,0,0,0,0,0,0,0,0,0
+rid_5805903,54,M,37.3,14/10/2025,"frissons, fatigue",R.A.S,Paracétamol,Patient simulé,51-70,10,pluie,0,0,0,0,0,0,0,0,0,0
+rid_59524806,31,F,38.8,03/10/2025,"fièvre, maux de tête, vomissements",R.A.S,Paracétamol,Patient simulé,31-50,10,pluie,0,0,0,0,0,0,0,0,0,0
+rid_59147259,65,F,40.4,18/12/2024,"fièvre, maux de tête, frissons, fatigue",Paludisme simple,Coartem,Patient simulé,51-70,12,seche,0,0,0,0,0,0,0,0,0,1
+rid_54651050,3,F,37.1,30/10/2025,"maux de tête, frissons",R.A.S,Paracétamol,Patient simulé,0-5,10,pluie,0,0,0,0,0,0,0,0,0,0
+rid_6778828,24,M,37.3,09/10/2025,"frissons, fatigue",R.A.S,Paracétamol,Patient simulé,16-30,10,pluie,0,0,0,0,0,0,0,0,0,0
+rid_14321548,12,F,36.6,14/03/2025,"maux de tête, frissons",R.A.S,Paracétamol,Patient simulé,6-15,3,seche,0,0,0,0,0,0,0,0,0,0
+rid_47895327,29,F,36.6,29/07/2025,"vomissements, fatigue",R.A.S,Paracétamol,Patient simulé,16-30,7,pluie,0,0,0,0,0,0,0,0,0,0
+rid_40261075,41,M,38.0,29/05/2025,maux de tête,R.A.S,Paracétamol,Patient simulé,31-50,5,pluie,0,0,0,0,0,0,0,0,0,0
+rid_62454988,41,M,41.3,30/07/2025,"fièvre, fatigue",R.A.S,Paracétamol,Patient simulé,31-50,7,pluie,0,0,0,0,0,0,0,0,0,0
+rid_3236241,27,M,37.1,05/12/2024,"frissons, vomissements",R.A.S,Paracétamol,Patient simulé,16-30,12,seche,0,0,0,0,0,0,0,0,0,0
+rid_12544145,38,M,39.4,20/12/2024,"fièvre, frissons",R.A.S,Paracétamol,Patient simulé,31-50,12,seche,0,0,0,0,0,0,0,0,0,0
+rid_2294837,20,M,38.6,24/11/2024,fièvre,R.A.S,Paracétamol,Patient simulé,16-30,11,seche,0,0,0,0,0,0,0,0,0,0
+rid_74114440,48,F,39.0,24/01/2025,"fièvre, maux de tête, fatigue",Paludisme simple,Coartem,Patient simulé,31-50,1,seche,0,0,0,0,0,0,0,0,0,1
+rid_73808891,70,M,38.4,01/12/2024,"fièvre, frissons",R.A.S,Paracétamol,Patient simulé,51-70,12,seche,0,0,0,0,0,0,0,0,0,0
+rid_31902614,80,F,36.8,22/03/2025,maux de tête,R.A.S,Paracétamol,Patient simulé,70+,3,seche,0,0,0,0,0,0,0,0,0,0
+rid_59440352,68,F,37.4,24/01/2025,"frissons, fatigue",R.A.S,Paracétamol,Patient simulé,51-70,1,seche,0,0,0,0,0,0,0,0,0,0
+rid_52566535,79,F,39.6,13/01/2025,"fièvre, frissons",Paludisme simple,Coartem,Patient simulé,70+,1,seche,0,0,0,0,0,0,0,0,0,1
+rid_6263085,7,M,40.9,06/01/2025,"fièvre, fatigue",R.A.S,Paracétamol,Patient simulé,6-15,1,seche,0,0,0,0,0,0,0,0,0,0
+rid_61833320,44,F,40.4,31/03/2025,"fièvre, frissons",R.A.S,Paracétamol,Patient simulé,31-50,3,seche,0,0,0,0,0,0,0,0,0,0
+rid_50049245,44,M,37.3,06/07/2025,"maux de tête, fatigue",R.A.S,Paracétamol,Patient simulé,31-50,7,pluie,0,0,0,0,0,0,0,0,0,0
+rid_17576702,32,M,37.6,17/05/2025,fatigue,R.A.S,Paracétamol,Patient simulé,31-50,5,pluie,0,0,0,0,0,0,0,0,0,0
+rid_93156436,62,M,39.7,13/02/2025,"fièvre, fatigue",R.A.S,Paracétamol,Patient simulé,51-70,2,seche,0,0,0,0,0,0,0,0,0,0
+rid_38963566,33,F,38.4,10/04/2025,"fièvre, maux de tête, frissons, fatigue",R.A.S,Paracétamol,Patient simulé,31-50,4,seche,0,0,0,0,0,0,0,0,0,0
+rid_42607203,22,F,39.1,27/11/2024,fièvre,R.A.S,Paracétamol,Patient simulé,16-30,11,seche,0,0,0,0,0,0,0,0,0,0
+rid_95456553,27,F,38.9,11/04/2025,"fièvre, fatigue",R.A.S,Paracétamol,Patient simulé,16-30,4,seche,0,0,0,0,0,0,0,0,0,0
+rid_79711886,17,F,39.1,27/11/2024,"fièvre, maux de tête, frissons, fatigue",Paludisme simple,Coartem,Patient simulé,16-30,11,seche,0,0,0,0,0,0,0,0,0,1
+rid_38457927,27,M,37.1,08/05/2025,vomissements,R.A.S,Paracétamol,Patient simulé,16-30,5,pluie,0,0,0,0,0,0,0,0,0,0
+rid_75949571,73,F,37.0,31/08/2025,fatigue,R.A.S,Paracétamol,Patient simulé,70+,8,pluie,0,0,0,0,0,0,0,0,0,0
+rid_49067780,22,M,36.9,05/03/2025,,R.A.S,Paracétamol,Patient simulé,16-30,3,seche,0,0,0,0,0,0,0,0,0,0
+rid_82717741,9,F,40.2,15/05/2025,"fièvre, maux de tête, vomissements, fatigue",Paludisme simple,Coartem,Patient simulé,6-15,5,pluie,0,0,0,0,0,0,0,0,0,1
+rid_28760128,79,F,36.5,13/10/2025,frissons,R.A.S,Paracétamol,Patient simulé,70+,10,pluie,0,0,0,0,0,0,0,0,0,0
+rid_27382771,67,M,41.1,17/11/2025,"fièvre, fatigue",R.A.S,Paracétamol,Patient simulé,51-70,11,seche,0,0,0,0,0,0,0,0,0,0
+rid_89780563,8,M,38.6,04/08/2025,"fièvre, frissons",R.A.S,Paracétamol,Patient simulé,6-15,8,pluie,0,0,0,0,0,0,0,0,0,0
+rid_67427607,21,F,40.5,01/10/2025,"fièvre, frissons, fatigue",Paludisme simple,Coartem,Patient simulé,16-30,10,pluie,0,0,0,0,0,0,0,0,0,1
+rid_61233960,58,F,41.3,31/12/2024,"fièvre, maux de tête, fatigue",Paludisme simple,Coartem,Patient simulé,51-70,12,seche,0,0,0,0,0,0,0,0,0,1
+rid_40620533,26,F,37.8,24/12/2024,"frissons, fatigue",R.A.S,Paracétamol,Patient simulé,16-30,12,seche,0,0,0,0,0,0,0,0,0,0
+rid_76595746,35,F,37.7,15/09/2025,"maux de tête, vomissements, fatigue",R.A.S,Paracétamol,Patient simulé,31-50,9,pluie,0,0,0,0,0,0,0,0,0,0
+rid_81704239,18,M,37.6,27/04/2025,,R.A.S,Paracétamol,Patient simulé,16-30,4,seche,0,0,0,0,0,0,0,0,0,0
+rid_73939021,60,M,37.1,02/01/2025,,R.A.S,Paracétamol,Patient simulé,51-70,1,seche,0,0,0,0,0,0,0,0,0,0
+rid_60569858,27,F,37.4,14/07/2025,fatigue,R.A.S,Paracétamol,Patient simulé,16-30,7,pluie,0,0,0,0,0,0,0,0,0,0
+rid_11782755,8,F,41.0,04/07/2025,"fièvre, frissons",Paludisme simple,Coartem,Patient simulé,6-15,7,pluie,0,0,0,0,0,0,0,0,0,1
+rid_90669163,22,F,38.5,19/01/2025,"fièvre, maux de tête, fatigue",Paludisme simple,Coartem,Patient simulé,16-30,1,seche,0,0,0,0,0,0,0,0,0,1
+rid_8709629,4,M,38.8,29/03/2025,"fièvre, fatigue",R.A.S,Paracétamol,Patient simulé,0-5,3,seche,0,0,0,0,0,0,0,0,0,0
+rid_99555114,40,M,36.6,18/02/2025,"maux de tête, fatigue",R.A.S,Paracétamol,Patient simulé,31-50,2,seche,0,0,0,0,0,0,0,0,0,0
+rid_82781143,72,F,41.3,12/05/2025,"fièvre, maux de tête, frissons, fatigue",R.A.S,Paracétamol,Patient simulé,70+,5,pluie,0,0,0,0,0,0,0,0,0,0
+rid_57188407,42,M,36.5,17/05/2025,fatigue,R.A.S,Paracétamol,Patient simulé,31-50,5,pluie,0,0,0,0,0,0,0,0,0,0
+rid_46360006,68,M,36.6,26/09/2025,fatigue,R.A.S,Paracétamol,Patient simulé,51-70,9,pluie,0,0,0,0,0,0,0,0,0,0
+rid_60338875,54,F,38.8,24/12/2024,"fièvre, fatigue",R.A.S,Paracétamol,Patient simulé,51-70,12,seche,0,0,0,0,0,0,0,0,0,0
+rid_6482199,37,M,38.1,02/08/2025,"fièvre, fatigue",Paludisme simple,Coartem,Patient simulé,31-50,8,pluie,0,0,0,0,0,0,0,0,0,1
+rid_67759341,17,M,39.4,07/09/2025,"fièvre, maux de tête",Paludisme simple,Coartem,Patient simulé,16-30,9,pluie,0,0,0,0,0,0,0,0,0,1
+rid_5403851,79,F,37.7,15/02/2025,"vomissements, fatigue",R.A.S,Paracétamol,Patient simulé,70+,2,seche,0,0,0,0,0,0,0,0,0,0
+rid_64598009,48,F,39.1,30/06/2025,fièvre,R.A.S,Paracétamol,Patient simulé,31-50,6,pluie,0,0,0,0,0,0,0,0,0,0
+rid_39136661,45,F,36.2,27/02/2025,frissons,R.A.S,Paracétamol,Patient simulé,31-50,2,seche,0,0,0,0,0,0,0,0,0,0
+rid_17133914,32,F,36.5,10/10/2025,"maux de tête, fatigue",R.A.S,Paracétamol,Patient simulé,31-50,10,pluie,0,0,0,0,0,0,0,0,0,0
+rid_27815430,3,M,38.9,07/12/2024,fièvre,R.A.S,Paracétamol,Patient simulé,0-5,12,seche,0,0,0,0,0,0,0,0,0,0
+rid_29168524,61,F,40.2,05/01/2025,"fièvre, frissons, vomissements",R.A.S,Paracétamol,Patient simulé,51-70,1,seche,0,0,0,0,0,0,0,0,0,0
+rid_53982857,20,F,36.6,07/06/2025,"vomissements, fatigue",R.A.S,Paracétamol,Patient simulé,16-30,6,pluie,0,0,0,0,0,0,0,0,0,0
+rid_853752,39,F,37.7,04/04/2025,,R.A.S,Paracétamol,Patient simulé,31-50,4,seche,0,0,0,0,0,0,0,0,0,0
+rid_7576786,50,M,40.5,06/06/2025,fièvre,R.A.S,Paracétamol,Patient simulé,31-50,6,pluie,0,0,0,0,0,0,0,0,0,0
+rid_24171061,79,F,36.1,17/05/2025,"maux de tête, frissons, fatigue",R.A.S,Paracétamol,Patient simulé,70+,5,pluie,0,0,0,0,0,0,0,0,0,0
+rid_31114602,55,F,40.2,31/10/2025,"fièvre, maux de tête",Paludisme simple,Coartem,Patient simulé,51-70,10,pluie,0,0,0,0,0,0,0,0,0,1
+rid_5585677,31,M,40.6,29/09/2025,"fièvre, maux de tête",R.A.S,Paracétamol,Patient simulé,31-50,9,pluie,0,0,0,0,0,0,0,0,0,0
+rid_33820407,73,M,37.8,02/06/2025,maux de tête,R.A.S,Paracétamol,Patient simulé,70+,6,pluie,0,0,0,0,0,0,0,0,0,0
+rid_12028130,45,M,37.6,10/07/2025,maux de tête,R.A.S,Paracétamol,Patient simulé,31-50,7,pluie,0,0,0,0,0,0,0,0,0,0
+rid_21017950,51,M,36.1,15/10/2025,,R.A.S,Paracétamol,Patient simulé,51-70,10,pluie,0,0,0,0,0,0,0,0,0,0
+rid_53081764,4,F,38.7,21/07/2025,"fièvre, fatigue",Paludisme simple,Coartem,Patient simulé,0-5,7,pluie,0,0,0,0,0,0,0,0,0,1
+rid_49397222,61,F,39.7,15/03/2025,"fièvre, frissons, vomissements",Paludisme simple,Coartem,Patient simulé,51-70,3,seche,0,0,0,0,0,0,0,0,0,1
+rid_94559166,39,M,41.1,09/08/2025,"fièvre, fatigue",R.A.S,Paracétamol,Patient simulé,31-50,8,pluie,0,0,0,0,0,0,0,0,0,0
+rid_13711909,10,M,39.1,30/04/2025,"fièvre, frissons",Paludisme simple,Coartem,Patient simulé,6-15,4,seche,0,0,0,0,0,0,0,0,0,1
+rid_28064245,73,F,37.4,11/01/2025,frissons,R.A.S,Paracétamol,Patient simulé,70+,1,seche,0,0,0,0,0,0,0,0,0,0
+rid_22832539,1,M,38.2,26/10/2025,"fièvre, maux de tête, fatigue",R.A.S,Paracétamol,Patient simulé,0-5,10,pluie,0,0,0,0,0,0,0,0,0,0
+rid_75227491,35,F,38.6,28/05/2025,"fièvre, frissons",Paludisme simple,Coartem,Patient simulé,31-50,5,pluie,0,0,0,0,0,0,0,0,0,1
+rid_35073826,31,M,38.6,04/07/2025,"fièvre, vomissements, fatigue",R.A.S,Paracétamol,Patient simulé,31-50,7,pluie,0,0,0,0,0,0,0,0,0,0
+rid_80769735,30,M,39.6,07/08/2025,"fièvre, fatigue",R.A.S,Paracétamol,Patient simulé,16-30,8,pluie,0,0,0,0,0,0,0,0,0,0
+rid_84836489,14,F,37.5,04/06/2025,frissons,R.A.S,Paracétamol,Patient simulé,6-15,6,pluie,0,0,0,0,0,0,0,0,0,0
+rid_12104674,72,F,41.4,20/11/2025,fièvre,R.A.S,Paracétamol,Patient simulé,70+,11,seche,0,0,0,0,0,0,0,0,0,0
+rid_27958778,48,F,41.4,11/05/2025,"fièvre, maux de tête",Paludisme simple,Coartem,Patient simulé,31-50,5,pluie,0,0,0,0,0,0,0,0,0,1
+rid_72812707,35,M,38.1,23/06/2025,"fièvre, maux de tête, frissons",R.A.S,Paracétamol,Patient simulé,31-50,6,pluie,0,0,0,0,0,0,0,0,0,0
+rid_67604704,77,F,40.1,28/04/2025,fièvre,R.A.S,Paracétamol,Patient simulé,70+,4,seche,0,0,0,0,0,0,0,0,0,0
+rid_29631366,42,M,40.9,26/04/2025,"fièvre, maux de tête",Paludisme simple,Coartem,Patient simulé,31-50,4,seche,0,0,0,0,0,0,0,0,0,1
+rid_99013774,62,F,39.4,29/09/2025,fièvre,Paludisme simple,Coartem,Patient simulé,51-70,9,pluie,0,0,0,0,0,0,0,0,0,1
+rid_18478333,34,M,40.7,16/04/2025,fièvre,Paludisme simple,Coartem,Patient simulé,31-50,4,seche,0,0,0,0,0,0,0,0,0,1
+rid_67680514,24,M,40.1,24/11/2024,"fièvre, vomissements, fatigue",Paludisme simple,Coartem,Patient simulé,16-30,11,seche,0,0,0,0,0,0,0,0,0,1
+rid_4727659,80,F,37.6,17/02/2025,"maux de tête, fatigue",R.A.S,Paracétamol,Patient simulé,70+,2,seche,0,0,0,0,0,0,0,0,0,0
+rid_95285989,44,F,40.7,20/02/2025,"fièvre, maux de tête, fatigue",Paludisme simple,Coartem,Patient simulé,31-50,2,seche,0,0,0,0,0,0,0,0,0,1
+rid_51693725,53,M,38.7,23/03/2025,"fièvre, maux de tête",Paludisme simple,Coartem,Patient simulé,51-70,3,seche,0,0,0,0,0,0,0,0,0,1
+rid_3427432,32,F,39.3,15/12/2024,"fièvre, frissons, vomissements",Paludisme simple,Coartem,Patient simulé,31-50,12,seche,0,0,0,0,0,0,0,0,0,1
+rid_38857116,34,F,38.6,29/09/2025,"fièvre, frissons",R.A.S,Paracétamol,Patient simulé,31-50,9,pluie,0,0,0,0,0,0,0,0,0,0
+rid_88521287,24,M,40.7,03/11/2025,"fièvre, maux de tête, fatigue",R.A.S,Paracétamol,Patient simulé,16-30,11,seche,0,0,0,0,0,0,0,0,0,0
+rid_15018640,19,M,38.6,06/02/2025,"fièvre, frissons",Paludisme simple,Coartem,Patient simulé,16-30,2,seche,0,0,0,0,0,0,0,0,0,1
+rid_75074163,63,F,38.5,07/04/2025,"fièvre, fatigue",R.A.S,Paracétamol,Patient simulé,51-70,4,seche,0,0,0,0,0,0,0,0,0,0
+rid_37029688,61,M,38.1,29/06/2025,"fièvre, fatigue",R.A.S,Paracétamol,Patient simulé,51-70,6,pluie,0,0,0,0,0,0,0,0,0,0
+rid_41977856,51,F,40.3,19/05/2025,fièvre,R.A.S,Paracétamol,Patient simulé,51-70,5,pluie,0,0,0,0,0,0,0,0,0,0
+rid_13411426,47,F,38.6,03/07/2025,"fièvre, maux de tête",Paludisme simple,Coartem,Patient simulé,31-50,7,pluie,0,0,0,0,0,0,0,0,0,1
+rid_88793352,18,M,38.1,20/03/2025,"fièvre, maux de tête",R.A.S,Paracétamol,Patient simulé,16-30,3,seche,0,0,0,0,0,0,0,0,0,0
+rid_53196125,42,F,38.5,29/03/2025,fièvre,R.A.S,Paracétamol,Patient simulé,31-50,3,seche,0,0,0,0,0,0,0,0,0,0
+rid_5210124,26,M,39.4,22/09/2025,"fièvre, maux de tête, fatigue",Paludisme simple,Coartem,Patient simulé,16-30,9,pluie,0,0,0,0,0,0,0,0,0,1
+rid_6596813,17,M,39.0,07/04/2025,"fièvre, fatigue",R.A.S,Paracétamol,Patient simulé,16-30,4,seche,0,0,0,0,0,0,0,0,0,0
+rid_16774382,23,F,36.8,20/06/2025,maux de tête,R.A.S,Paracétamol,Patient simulé,16-30,6,pluie,0,0,0,0,0,0,0,0,0,0
+rid_27381461,39,M,40.2,25/01/2025,"fièvre, maux de tête, frissons, fatigue",Paludisme simple,Coartem,Patient simulé,31-50,1,seche,0,0,0,0,0,0,0,0,0,1
+rid_10752581,3,F,37.6,20/02/2025,fatigue,R.A.S,Paracétamol,Patient simulé,0-5,2,seche,0,0,0,0,0,0,0,0,0,0
+rid_90976372,65,M,38.8,03/02/2025,"fièvre, maux de tête, frissons, vomissements",Paludisme simple,Coartem,Patient simulé,51-70,2,seche,0,0,0,0,0,0,0,0,0,1
+rid_36175100,68,M,40.4,15/12/2024,"fièvre, frissons",Paludisme simple,Coartem,Patient simulé,51-70,12,seche,0,0,0,0,0,0,0,0,0,1
+rid_32418790,66,M,39.6,20/03/2025,"fièvre, maux de tête",Paludisme simple,Coartem,Patient simulé,51-70,3,seche,0,0,0,0,0,0,0,0,0,1
+rid_4328237,5,M,36.2,12/06/2025,,R.A.S,Paracétamol,Patient simulé,0-5,6,pluie,0,0,0,0,0,0,0,0,0,0
+rid_52139353,74,F,36.3,10/04/2025,"maux de tête, vomissements, fatigue",R.A.S,Paracétamol,Patient simulé,70+,4,seche,0,0,0,0,0,0,0,0,0,0
+rid_6438626,25,F,37.8,27/01/2025,"maux de tête, fatigue",R.A.S,Paracétamol,Patient simulé,16-30,1,seche,0,0,0,0,0,0,0,0,0,0
+rid_77902319,17,M,37.0,13/02/2025,"maux de tête, frissons, fatigue",R.A.S,Paracétamol,Patient simulé,16-30,2,seche,0,0,0,0,0,0,0,0,0,0
+rid_91072275,22,F,37.6,27/02/2025,"maux de tête, fatigue",R.A.S,Paracétamol,Patient simulé,16-30,2,seche,0,0,0,0,0,0,0,0,0,0
+rid_34532925,21,F,39.2,01/07/2025,"fièvre, frissons",Paludisme simple,Coartem,Patient simulé,16-30,7,pluie,0,0,0,0,0,0,0,0,0,1
+rid_21741017,37,M,40.5,21/02/2025,"fièvre, fatigue",Paludisme simple,Coartem,Patient simulé,31-50,2,seche,0,0,0,0,0,0,0,0,0,1
+rid_50751240,36,M,37.6,30/12/2024,,R.A.S,Paracétamol,Patient simulé,31-50,12,seche,0,0,0,0,0,0,0,0,0,0
+rid_62259532,35,M,38.6,14/06/2025,"fièvre, frissons",Paludisme simple,Coartem,Patient simulé,31-50,6,pluie,0,0,0,0,0,0,0,0,0,1
+rid_96101379,18,M,37.2,16/03/2025,frissons,R.A.S,Paracétamol,Patient simulé,16-30,3,seche,0,0,0,0,0,0,0,0,0,0
+rid_86950479,20,M,40.7,04/02/2025,"fièvre, fatigue",R.A.S,Paracétamol,Patient simulé,16-30,2,seche,0,0,0,0,0,0,0,0,0,0
+rid_68900271,60,M,38.8,23/01/2025,fièvre,R.A.S,Paracétamol,Patient simulé,51-70,1,seche,0,0,0,0,0,0,0,0,0,0
+rid_69723422,66,F,41.2,08/11/2025,fièvre,R.A.S,Paracétamol,Patient simulé,51-70,11,seche,0,0,0,0,0,0,0,0,0,0
+rid_77772827,72,F,36.1,05/03/2025,,R.A.S,Paracétamol,Patient simulé,70+,3,seche,0,0,0,0,0,0,0,0,0,0
+rid_45856158,2,M,40.9,10/08/2025,"fièvre, maux de tête, fatigue",Paludisme simple,Coartem,Patient simulé,0-5,8,pluie,0,0,0,0,0,0,0,0,0,1
+rid_5993572,12,F,37.6,03/04/2025,frissons,R.A.S,Paracétamol,Patient simulé,6-15,4,seche,0,0,0,0,0,0,0,0,0,0
+rid_34332913,33,F,38.8,31/03/2025,"fièvre, frissons, vomissements, fatigue",Paludisme simple,Coartem,Patient simulé,31-50,3,seche,0,0,0,0,0,0,0,0,0,1
+rid_92715632,64,F,37.6,22/07/2025,maux de tête,R.A.S,Paracétamol,Patient simulé,51-70,7,pluie,0,0,0,0,0,0,0,0,0,0
+rid_83852135,68,F,41.0,18/02/2025,"fièvre, fatigue",R.A.S,Paracétamol,Patient simulé,51-70,2,seche,0,0,0,0,0,0,0,0,0,0
+rid_92054579,48,M,39.6,13/06/2025,"fièvre, vomissements, fatigue",R.A.S,Paracétamol,Patient simulé,31-50,6,pluie,0,0,0,0,0,0,0,0,0,0
+rid_82908730,20,M,40.7,05/03/2025,"fièvre, maux de tête, frissons, vomissements",Paludisme simple,Coartem,Patient simulé,16-30,3,seche,0,0,0,0,0,0,0,0,0,1
+rid_39873521,68,M,41.1,09/04/2025,"fièvre, frissons, fatigue",R.A.S,Paracétamol,Patient simulé,51-70,4,seche,0,0,0,0,0,0,0,0,0,0
+rid_82961849,8,M,38.9,09/11/2025,"fièvre, frissons, fatigue",Paludisme simple,Coartem,Patient simulé,6-15,11,seche,0,0,0,0,0,0,0,0,0,1
+rid_30960060,23,F,41.5,22/11/2025,"fièvre, fatigue",R.A.S,Paracétamol,Patient simulé,16-30,11,seche,0,0,0,0,0,0,0,0,0,0
+rid_76777573,53,F,36.1,12/07/2025,vomissements,R.A.S,Paracétamol,Patient simulé,51-70,7,pluie,0,0,0,0,0,0,0,0,0,0
+rid_84346925,59,M,41.0,05/12/2024,"fièvre, maux de tête, fatigue",Paludisme simple,Coartem,Patient simulé,51-70,12,seche,0,0,0,0,0,0,0,0,0,1
+rid_43226970,15,F,38.6,27/06/2025,fièvre,R.A.S,Paracétamol,Patient simulé,6-15,6,pluie,0,0,0,0,0,0,0,0,0,0
+rid_64435602,54,M,41.3,06/11/2025,"fièvre, maux de tête",Paludisme simple,Coartem,Patient simulé,51-70,11,seche,0,0,0,0,0,0,0,0,0,1
+rid_15824573,49,F,39.3,20/08/2025,"fièvre, frissons, fatigue",Paludisme simple,Coartem,Patient simulé,31-50,8,pluie,0,0,0,0,0,0,0,0,0,1
+rid_46050667,80,M,37.0,20/07/2025,vomissements,R.A.S,Paracétamol,Patient simulé,70+,7,pluie,0,0,0,0,0,0,0,0,0,0
+rid_59562029,32,M,38.8,25/02/2025,fièvre,R.A.S,Paracétamol,Patient simulé,31-50,2,seche,0,0,0,0,0,0,0,0,0,0
+rid_33451520,14,M,37.1,08/09/2025,"maux de tête, vomissements",R.A.S,Paracétamol,Patient simulé,6-15,9,pluie,0,0,0,0,0,0,0,0,0,0
+rid_10505620,75,M,41.4,20/12/2024,"fièvre, fatigue",R.A.S,Paracétamol,Patient simulé,70+,12,seche,0,0,0,0,0,0,0,0,0,0
+rid_68005349,28,F,37.5,13/11/2025,,R.A.S,Paracétamol,Patient simulé,16-30,11,seche,0,0,0,0,0,0,0,0,0,0
+rid_55828578,62,F,38.8,22/05/2025,"fièvre, fatigue",R.A.S,Paracétamol,Patient simulé,51-70,5,pluie,0,0,0,0,0,0,0,0,0,0
+rid_68319111,25,M,40.3,08/11/2025,"fièvre, frissons",R.A.S,Paracétamol,Patient simulé,16-30,11,seche,0,0,0,0,0,0,0,0,0,0
+rid_6730035,22,F,38.8,11/04/2025,fièvre,R.A.S,Paracétamol,Patient simulé,16-30,4,seche,0,0,0,0,0,0,0,0,0,0
+rid_98992906,45,F,39.8,01/11/2025,"fièvre, frissons, fatigue",Paludisme simple,Coartem,Patient simulé,31-50,11,seche,0,0,0,0,0,0,0,0,0,1
+rid_4054889,75,F,37.2,20/08/2025,,R.A.S,Paracétamol,Patient simulé,70+,8,pluie,0,0,0,0,0,0,0,0,0,0
+rid_45600170,17,F,37.2,21/05/2025,frissons,R.A.S,Paracétamol,Patient simulé,16-30,5,pluie,0,0,0,0,0,0,0,0,0,0
+rid_81724435,63,F,40.5,15/09/2025,fièvre,R.A.S,Paracétamol,Patient simulé,51-70,9,pluie,0,0,0,0,0,0,0,0,0,0
+rid_27019781,60,M,37.0,28/08/2025,"maux de tête, vomissements, fatigue",R.A.S,Paracétamol,Patient simulé,51-70,8,pluie,0,0,0,0,0,0,0,0,0,0
+rid_99526910,10,M,36.8,05/11/2025,"maux de tête, fatigue",R.A.S,Paracétamol,Patient simulé,6-15,11,seche,0,0,0,0,0,0,0,0,0,0
+rid_46553458,16,M,37.9,21/03/2025,fatigue,R.A.S,Paracétamol,Patient simulé,16-30,3,seche,0,0,0,0,0,0,0,0,0,0
+rid_54897154,79,F,38.0,22/11/2025,,R.A.S,Paracétamol,Patient simulé,70+,11,seche,0,0,0,0,0,0,0,0,0,0
+rid_56289389,4,M,36.1,08/01/2025,"maux de tête, fatigue",R.A.S,Paracétamol,Patient simulé,0-5,1,seche,0,0,0,0,0,0,0,0,0,0
+rid_90605395,42,M,40.7,03/08/2025,"fièvre, fatigue",R.A.S,Paracétamol,Patient simulé,31-50,8,pluie,0,0,0,0,0,0,0,0,0,0
+rid_31090688,1,F,41.1,10/12/2024,"fièvre, vomissements, fatigue",R.A.S,Paracétamol,Patient simulé,0-5,12,seche,0,0,0,0,0,0,0,0,0,0
+rid_51054273,6,M,41.2,05/11/2025,"fièvre, fatigue",Paludisme simple,Coartem,Patient simulé,6-15,11,seche,0,0,0,0,0,0,0,0,0,1
+rid_35171558,77,F,40.1,23/06/2025,"fièvre, fatigue",R.A.S,Paracétamol,Patient simulé,70+,6,pluie,0,0,0,0,0,0,0,0,0,0
+rid_8212528,78,F,39.2,03/11/2025,"fièvre, vomissements",R.A.S,Paracétamol,Patient simulé,70+,11,seche,0,0,0,0,0,0,0,0,0,0
+rid_18039205,60,M,38.6,02/03/2025,"fièvre, maux de tête, frissons",Paludisme simple,Coartem,Patient simulé,51-70,3,seche,0,0,0,0,0,0,0,0,0,1
+rid_35614317,25,F,39.1,05/10/2025,"fièvre, frissons, vomissements, fatigue",Paludisme simple,Coartem,Patient simulé,16-30,10,pluie,0,0,0,0,0,0,0,0,0,1
+rid_81050863,55,M,37.5,04/07/2025,fatigue,R.A.S,Paracétamol,Patient simulé,51-70,7,pluie,0,0,0,0,0,0,0,0,0,0
+rid_45033028,36,F,41.1,18/08/2025,"fièvre, fatigue",R.A.S,Paracétamol,Patient simulé,31-50,8,pluie,0,0,0,0,0,0,0,0,0,0
+rid_86266599,61,M,36.3,02/01/2025,"maux de tête, fatigue",R.A.S,Paracétamol,Patient simulé,51-70,1,seche,0,0,0,0,0,0,0,0,0,0
+rid_47074948,47,F,37.7,17/01/2025,,R.A.S,Paracétamol,Patient simulé,31-50,1,seche,0,0,0,0,0,0,0,0,0,0
+rid_47664057,15,F,41.0,29/04/2025,"fièvre, frissons, fatigue",R.A.S,Paracétamol,Patient simulé,6-15,4,seche,0,0,0,0,0,0,0,0,0,0
+rid_53983478,35,M,37.7,16/11/2025,frissons,Paludisme simple,Coartem,Patient simulé,31-50,11,seche,0,0,0,0,0,0,0,0,0,1
+rid_407175,10,M,40.5,08/04/2025,"fièvre, fatigue",R.A.S,Paracétamol,Patient simulé,6-15,4,seche,0,0,0,0,0,0,0,0,0,0
+rid_73778037,15,F,36.9,06/12/2024,"maux de tête, vomissements, fatigue",R.A.S,Paracétamol,Patient simulé,6-15,12,seche,0,0,0,0,0,0,0,0,0,0
+rid_98220599,4,M,39.4,05/03/2025,fièvre,R.A.S,Paracétamol,Patient simulé,0-5,3,seche,0,0,0,0,0,0,0,0,0,0
+rid_5702580,58,M,38.5,02/12/2024,"fièvre, maux de tête, fatigue",R.A.S,Paracétamol,Patient simulé,51-70,12,seche,0,0,0,0,0,0,0,0,0,0
+rid_94886866,1,F,37.7,01/08/2025,maux de tête,R.A.S,Paracétamol,Patient simulé,0-5,8,pluie,0,0,0,0,0,0,0,0,0,0
+rid_91111366,73,F,36.4,11/07/2025,,R.A.S,Paracétamol,Patient simulé,70+,7,pluie,0,0,0,0,0,0,0,0,0,0
+rid_34641786,5,M,37.7,13/09/2025,vomissements,R.A.S,Paracétamol,Patient simulé,0-5,9,pluie,0,0,0,0,0,0,0,0,0,0
+rid_1714886,47,F,37.0,06/04/2025,"frissons, vomissements, fatigue",R.A.S,Paracétamol,Patient simulé,31-50,4,seche,0,0,0,0,0,0,0,0,0,0
+rid_19254646,34,M,40.7,09/09/2025,"fièvre, vomissements",R.A.S,Paracétamol,Patient simulé,31-50,9,pluie,0,0,0,0,0,0,0,0,0,0
+rid_10839221,36,F,37.9,06/02/2025,"maux de tête, vomissements, fatigue",R.A.S,Paracétamol,Patient simulé,31-50,2,seche,0,0,0,0,0,0,0,0,0,0
+rid_51800186,65,F,39.5,09/05/2025,"fièvre, maux de tête",Paludisme simple,Coartem,Patient simulé,51-70,5,pluie,0,0,0,0,0,0,0,0,0,1
+rid_58975248,31,M,38.3,31/07/2025,"fièvre, maux de tête",R.A.S,Paracétamol,Patient simulé,31-50,7,pluie,0,0,0,0,0,0,0,0,0,0
+rid_18300340,26,M,36.2,24/02/2025,"frissons, fatigue",Paludisme simple,Coartem,Patient simulé,16-30,2,seche,0,0,0,0,0,0,0,0,0,1
+rid_13749221,31,F,36.1,24/08/2025,fatigue,R.A.S,Paracétamol,Patient simulé,31-50,8,pluie,0,0,0,0,0,0,0,0,0,0
+rid_32122818,23,M,40.8,23/07/2025,"fièvre, maux de tête, fatigue",Paludisme simple,Coartem,Patient simulé,16-30,7,pluie,0,0,0,0,0,0,0,0,0,1
+rid_5596370,43,F,37.8,10/08/2025,"frissons, vomissements, fatigue",R.A.S,Paracétamol,Patient simulé,31-50,8,pluie,0,0,0,0,0,0,0,0,0,0
+rid_49819554,52,M,40.5,15/08/2025,"fièvre, maux de tête",R.A.S,Paracétamol,Patient simulé,51-70,8,pluie,0,0,0,0,0,0,0,0,0,0
+rid_96685093,56,F,36.5,10/09/2025,"maux de tête, fatigue",R.A.S,Paracétamol,Patient simulé,51-70,9,pluie,0,0,0,0,0,0,0,0,0,0
+rid_66206264,56,M,41.2,07/06/2025,"fièvre, frissons, fatigue",R.A.S,Paracétamol,Patient simulé,51-70,6,pluie,0,0,0,0,0,0,0,0,0,0
+rid_71793964,20,F,40.4,22/10/2025,"fièvre, maux de tête",R.A.S,Paracétamol,Patient simulé,16-30,10,pluie,0,0,0,0,0,0,0,0,0,0
+rid_60755443,65,F,38.8,10/06/2025,"fièvre, maux de tête, frissons",Paludisme simple,Coartem,Patient simulé,51-70,6,pluie,0,0,0,0,0,0,0,0,0,1
+rid_8156083,54,M,40.3,28/04/2025,"fièvre, frissons, fatigue",Paludisme simple,Coartem,Patient simulé,51-70,4,seche,0,0,0,0,0,0,0,0,0,1
+rid_85248220,68,M,38.4,15/11/2025,"fièvre, vomissements",R.A.S,Paracétamol,Patient simulé,51-70,11,seche,0,0,0,0,0,0,0,0,0,0
+rid_80939058,52,F,39.7,30/09/2025,"fièvre, maux de tête",Paludisme simple,Coartem,Patient simulé,51-70,9,pluie,0,0,0,0,0,0,0,0,0,1
+rid_72756107,22,F,41.0,07/11/2025,"fièvre, vomissements",R.A.S,Paracétamol,Patient simulé,16-30,11,seche,0,0,0,0,0,0,0,0,0,0
+rid_63691530,17,F,41.2,21/05/2025,"fièvre, maux de tête, frissons",R.A.S,Paracétamol,Patient simulé,16-30,5,pluie,0,0,0,0,0,0,0,0,0,0
+rid_59043407,65,F,36.8,29/11/2024,fatigue,R.A.S,Paracétamol,Patient simulé,51-70,11,seche,0,0,0,0,0,0,0,0,0,0
+rid_85155703,73,M,40.0,10/07/2025,fièvre,R.A.S,Paracétamol,Patient simulé,70+,7,pluie,0,0,0,0,0,0,0,0,0,0
+rid_60080102,30,F,38.2,04/02/2025,"fièvre, frissons",R.A.S,Paracétamol,Patient simulé,16-30,2,seche,0,0,0,0,0,0,0,0,0,0
+rid_12687105,38,M,41.0,01/07/2025,"fièvre, maux de tête, fatigue",Paludisme simple,Coartem,Patient simulé,31-50,7,pluie,0,0,0,0,0,0,0,0,0,1
+rid_30493305,35,F,39.0,14/08/2025,"fièvre, maux de tête, fatigue",Paludisme simple,Coartem,Patient simulé,31-50,8,pluie,0,0,0,0,0,0,0,0,0,1
+rid_64620965,49,F,36.9,01/08/2025,"maux de tête, fatigue",R.A.S,Paracétamol,Patient simulé,31-50,8,pluie,0,0,0,0,0,0,0,0,0,0
+rid_7606378,19,M,40.1,26/09/2025,"fièvre, fatigue",R.A.S,Paracétamol,Patient simulé,16-30,9,pluie,0,0,0,0,0,0,0,0,0,0
+rid_404,50,F,41.4,27/04/2025,"fièvre, vomissements",R.A.S,Paracétamol,Patient simulé,31-50,4,seche,0,0,0,0,0,0,0,0,0,0
+rid_36064532,33,M,38.5,20/11/2025,fièvre,Paludisme simple,Coartem,Patient simulé,31-50,11,seche,0,0,0,0,0,0,0,0,0,1
+rid_73314061,34,F,38.0,29/06/2025,,Paludisme simple,Coartem,Patient simulé,31-50,6,pluie,0,0,0,0,0,0,0,0,0,1
+rid_52328832,27,M,37.9,11/04/2025,fatigue,R.A.S,Paracétamol,Patient simulé,16-30,4,seche,0,0,0,0,0,0,0,0,0,0
+rid_86993887,19,F,36.2,09/11/2025,"maux de tête, fatigue",Paludisme simple,Coartem,Patient simulé,16-30,11,seche,0,0,0,0,0,0,0,0,0,1
+rid_28524641,46,F,41.4,16/11/2025,"fièvre, fatigue",R.A.S,Paracétamol,Patient simulé,31-50,11,seche,0,0,0,0,0,0,0,0,0,0
+rid_35181386,39,M,37.1,27/02/2025,frissons,R.A.S,Paracétamol,Patient simulé,31-50,2,seche,0,0,0,0,0,0,0,0,0,0
+rid_92765048,3,F,39.5,25/12/2024,"fièvre, frissons, fatigue",Paludisme simple,Coartem,Patient simulé,0-5,12,seche,0,0,0,0,0,0,0,0,0,1
+rid_71140984,12,F,40.4,22/01/2025,"fièvre, frissons, fatigue",R.A.S,Paracétamol,Patient simulé,6-15,1,seche,0,0,0,0,0,0,0,0,0,0
+rid_23264124,35,F,38.7,24/01/2025,"fièvre, maux de tête",Paludisme simple,Coartem,Patient simulé,31-50,1,seche,0,0,0,0,0,0,0,0,0,1
+rid_91683105,13,F,41.1,05/10/2025,"fièvre, maux de tête, fatigue",Paludisme simple,Coartem,Patient simulé,6-15,10,pluie,0,0,0,0,0,0,0,0,0,1
+rid_34646938,78,M,38.2,20/08/2025,"fièvre, maux de tête, frissons, fatigue",R.A.S,Paracétamol,Patient simulé,70+,8,pluie,0,0,0,0,0,0,0,0,0,0
+rid_90877517,57,M,36.5,19/11/2025,frissons,R.A.S,Paracétamol,Patient simulé,51-70,11,seche,0,0,0,0,0,0,0,0,0,0
+rid_9000352,72,F,38.1,25/11/2024,"fièvre, fatigue",R.A.S,Paracétamol,Patient simulé,70+,11,seche,0,0,0,0,0,0,0,0,0,0
+rid_5347540,15,F,41.4,14/11/2025,"fièvre, fatigue",R.A.S,Paracétamol,Patient simulé,6-15,11,seche,0,0,0,0,0,0,0,0,0,0
+rid_76134465,12,F,37.5,03/06/2025,maux de tête,R.A.S,Paracétamol,Patient simulé,6-15,6,pluie,0,0,0,0,0,0,0,0,0,0
+rid_40124056,45,F,37.6,20/01/2025,"maux de tête, vomissements",R.A.S,Paracétamol,Patient simulé,31-50,1,seche,0,0,0,0,0,0,0,0,0,0
+rid_84787103,25,F,41.3,14/11/2025,"fièvre, fatigue",R.A.S,Paracétamol,Patient simulé,16-30,11,seche,0,0,0,0,0,0,0,0,0,0
+rid_70642954,7,F,41.1,27/09/2025,"fièvre, maux de tête, frissons, vomissements",Paludisme simple,Coartem,Patient simulé,6-15,9,pluie,0,0,0,0,0,0,0,0,0,1
+rid_85820806,38,F,36.9,17/01/2025,"frissons, fatigue",R.A.S,Paracétamol,Patient simulé,31-50,1,seche,0,0,0,0,0,0,0,0,0,0
+rid_39602985,67,F,41.2,29/10/2025,"fièvre, vomissements",R.A.S,Paracétamol,Patient simulé,51-70,10,pluie,0,0,0,0,0,0,0,0,0,0
+rid_86924591,80,F,40.8,26/12/2024,"fièvre, frissons, fatigue",Paludisme simple,Coartem,Patient simulé,70+,12,seche,0,0,0,0,0,0,0,0,0,1
+rid_89849281,40,M,40.4,12/04/2025,"fièvre, fatigue",R.A.S,Paracétamol,Patient simulé,31-50,4,seche,0,0,0,0,0,0,0,0,0,0
+rid_62580928,61,M,41.1,30/12/2024,fièvre,R.A.S,Paracétamol,Patient simulé,51-70,12,seche,0,0,0,0,0,0,0,0,0,0
+rid_38973929,39,F,40.1,03/03/2025,"fièvre, maux de tête, fatigue",Paludisme simple,Coartem,Patient simulé,31-50,3,seche,0,0,0,0,0,0,0,0,0,1
+rid_23163961,28,M,36.2,31/03/2025,"maux de tête, frissons, fatigue",R.A.S,Paracétamol,Patient simulé,16-30,3,seche,0,0,0,0,0,0,0,0,0,0
+rid_26669665,6,M,41.1,06/01/2025,"fièvre, vomissements, fatigue",R.A.S,Paracétamol,Patient simulé,6-15,1,seche,0,0,0,0,0,0,0,0,0,0
+rid_42433632,69,F,36.0,21/04/2025,,R.A.S,Paracétamol,Patient simulé,51-70,4,seche,0,0,0,0,0,0,0,0,0,0
+rid_66719816,27,F,37.6,02/12/2024,fatigue,R.A.S,Paracétamol,Patient simulé,16-30,12,seche,0,0,0,0,0,0,0,0,0,0
+rid_89236624,19,F,36.2,24/01/2025,,R.A.S,Paracétamol,Patient simulé,16-30,1,seche,0,0,0,0,0,0,0,0,0,0
+rid_48723287,35,M,38.4,06/10/2025,"fièvre, fatigue",R.A.S,Paracétamol,Patient simulé,31-50,10,pluie,0,0,0,0,0,0,0,0,0,0
+rid_19987487,10,M,37.7,20/02/2025,"maux de tête, fatigue",R.A.S,Paracétamol,Patient simulé,6-15,2,seche,0,0,0,0,0,0,0,0,0,0
+rid_61773521,35,F,41.5,09/09/2025,"fièvre, maux de tête, fatigue",Paludisme simple,Coartem,Patient simulé,31-50,9,pluie,0,0,0,0,0,0,0,0,0,1
+rid_31360333,3,F,39.6,17/08/2025,"fièvre, fatigue",R.A.S,Paracétamol,Patient simulé,0-5,8,pluie,0,0,0,0,0,0,0,0,0,0
+rid_81692528,65,M,38.0,03/11/2025,"maux de tête, vomissements, fatigue",R.A.S,Paracétamol,Patient simulé,51-70,11,seche,0,0,0,0,0,0,0,0,0,0
+rid_19799641,13,F,41.4,26/03/2025,"fièvre, maux de tête, frissons, fatigue",Paludisme simple,Coartem,Patient simulé,6-15,3,seche,0,0,0,0,0,0,0,0,0,1
+rid_87937676,25,F,40.1,30/04/2025,"fièvre, vomissements",R.A.S,Paracétamol,Patient simulé,16-30,4,seche,0,0,0,0,0,0,0,0,0,0
+rid_2366336,26,F,36.3,07/10/2025,"frissons, fatigue",R.A.S,Paracétamol,Patient simulé,16-30,10,pluie,0,0,0,0,0,0,0,0,0,0
+rid_91772674,43,F,39.3,15/04/2025,"fièvre, frissons",Paludisme simple,Coartem,Patient simulé,31-50,4,seche,0,0,0,0,0,0,0,0,0,1
+rid_88611277,12,M,37.3,15/02/2025,"maux de tête, fatigue",R.A.S,Paracétamol,Patient simulé,6-15,2,seche,0,0,0,0,0,0,0,0,0,0
+rid_77726498,56,F,38.7,09/09/2025,"fièvre, maux de tête, frissons",R.A.S,Paracétamol,Patient simulé,51-70,9,pluie,0,0,0,0,0,0,0,0,0,0
+rid_39986598,35,M,38.3,23/02/2025,"fièvre, fatigue",R.A.S,Paracétamol,Patient simulé,31-50,2,seche,0,0,0,0,0,0,0,0,0,0
+rid_4081939,44,M,40.4,11/07/2025,"fièvre, maux de tête, fatigue",Paludisme simple,Coartem,Patient simulé,31-50,7,pluie,0,0,0,0,0,0,0,0,0,1
+rid_15829783,74,F,40.7,02/04/2025,"fièvre, maux de tête, frissons, fatigue",Paludisme simple,Coartem,Patient simulé,70+,4,seche,0,0,0,0,0,0,0,0,0,1
+rid_69015905,23,F,39.1,19/08/2025,"fièvre, maux de tête, fatigue",R.A.S,Paracétamol,Patient simulé,16-30,8,pluie,0,0,0,0,0,0,0,0,0,0
+rid_23913028,17,M,40.2,23/02/2025,"fièvre, maux de tête",Paludisme simple,Coartem,Patient simulé,16-30,2,seche,0,0,0,0,0,0,0,0,0,1
+rid_39661550,51,F,39.3,07/08/2025,fièvre,R.A.S,Paracétamol,Patient simulé,51-70,8,pluie,0,0,0,0,0,0,0,0,0,0
+rid_98602850,43,M,40.6,18/09/2025,"fièvre, frissons, fatigue",Paludisme simple,Coartem,Patient simulé,31-50,9,pluie,0,0,0,0,0,0,0,0,0,1
+rid_79000867,80,F,36.6,25/02/2025,"frissons, vomissements, fatigue",R.A.S,Paracétamol,Patient simulé,70+,2,seche,0,0,0,0,0,0,0,0,0,0
+rid_9688213,64,M,36.1,03/03/2025,fatigue,R.A.S,Paracétamol,Patient simulé,51-70,3,seche,0,0,0,0,0,0,0,0,0,0
+rid_91166222,79,F,40.0,30/09/2025,"fièvre, maux de tête",R.A.S,Paracétamol,Patient simulé,70+,9,pluie,0,0,0,0,0,0,0,0,0,0
+rid_99790875,69,M,36.9,09/07/2025,"maux de tête, fatigue",R.A.S,Paracétamol,Patient simulé,51-70,7,pluie,0,0,0,0,0,0,0,0,0,0
+rid_76153712,28,F,37.6,02/10/2025,,Paludisme simple,Coartem,Patient simulé,16-30,10,pluie,0,0,0,0,0,0,0,0,0,1
+rid_55413724,17,F,37.5,15/09/2025,"maux de tête, fatigue",R.A.S,Paracétamol,Patient simulé,16-30,9,pluie,0,0,0,0,0,0,0,0,0,0
+rid_15193600,46,F,40.6,09/01/2025,"fièvre, vomissements, fatigue",R.A.S,Paracétamol,Patient simulé,31-50,1,seche,0,0,0,0,0,0,0,0,0,0
+rid_50651698,67,M,38.5,05/12/2024,"fièvre, frissons, vomissements, fatigue",R.A.S,Paracétamol,Patient simulé,51-70,12,seche,0,0,0,0,0,0,0,0,0,0
+rid_38641157,74,M,40.6,27/09/2025,"fièvre, frissons",Paludisme simple,Coartem,Patient simulé,70+,9,pluie,0,0,0,0,0,0,0,0,0,1
+rid_11957268,65,F,39.3,14/12/2024,"fièvre, frissons, fatigue",Paludisme simple,Coartem,Patient simulé,51-70,12,seche,0,0,0,0,0,0,0,0,0,1
+rid_5539227,69,F,39.9,14/03/2025,"fièvre, frissons, vomissements",Paludisme simple,Coartem,Patient simulé,51-70,3,seche,0,0,0,0,0,0,0,0,0,1
+rid_18061108,69,M,40.4,23/06/2025,"fièvre, maux de tête, frissons",Paludisme simple,Coartem,Patient simulé,51-70,6,pluie,0,0,0,0,0,0,0,0,0,1
+rid_12971720,69,F,36.4,06/11/2025,"maux de tête, frissons, fatigue",Paludisme simple,Coartem,Patient simulé,51-70,11,seche,0,0,0,0,0,0,0,0,0,1
+rid_87981849,59,M,37.6,24/08/2025,"maux de tête, fatigue",Paludisme simple,Coartem,Patient simulé,51-70,8,pluie,0,0,0,0,0,0,0,0,0,1
+rid_15092541,60,M,36.2,04/09/2025,vomissements,R.A.S,Paracétamol,Patient simulé,51-70,9,pluie,0,0,0,0,0,0,0,0,0,0
+rid_98069634,38,F,39.2,06/10/2025,fièvre,R.A.S,Paracétamol,Patient simulé,31-50,10,pluie,0,0,0,0,0,0,0,0,0,0
+rid_97882522,19,F,38.0,17/07/2025,,R.A.S,Paracétamol,Patient simulé,16-30,7,pluie,0,0,0,0,0,0,0,0,0,0
+rid_31446081,53,M,39.6,18/01/2025,"fièvre, frissons, fatigue",Paludisme simple,Coartem,Patient simulé,51-70,1,seche,0,0,0,0,0,0,0,0,0,1
+rid_67036854,23,F,40.8,24/07/2025,"fièvre, maux de tête, frissons, fatigue",R.A.S,Paracétamol,Patient simulé,16-30,7,pluie,0,0,0,0,0,0,0,0,0,0
+rid_9645724,34,M,39.5,24/09/2025,"fièvre, fatigue",R.A.S,Paracétamol,Patient simulé,31-50,9,pluie,0,0,0,0,0,0,0,0,0,0
+rid_52933429,39,F,36.3,04/04/2025,fatigue,Paludisme simple,Coartem,Patient simulé,31-50,4,seche,0,0,0,0,0,0,0,0,0,1
+rid_76179832,7,M,38.9,16/02/2025,fièvre,R.A.S,Paracétamol,Patient simulé,6-15,2,seche,0,0,0,0,0,0,0,0,0,0
+rid_36557549,52,F,38.1,10/04/2025,"fièvre, maux de tête",R.A.S,Paracétamol,Patient simulé,51-70,4,seche,0,0,0,0,0,0,0,0,0,0
+rid_20102903,25,M,38.2,22/06/2025,fièvre,R.A.S,Paracétamol,Patient simulé,16-30,6,pluie,0,0,0,0,0,0,0,0,0,0
+rid_25635061,37,F,37.9,04/07/2025,,R.A.S,Paracétamol,Patient simulé,31-50,7,pluie,0,0,0,0,0,0,0,0,0,0
+rid_29138022,77,F,40.4,06/12/2024,"fièvre, frissons",R.A.S,Paracétamol,Patient simulé,70+,12,seche,0,0,0,0,0,0,0,0,0,0
+rid_71257599,60,F,38.0,21/12/2024,"frissons, fatigue",R.A.S,Paracétamol,Patient simulé,51-70,12,seche,0,0,0,0,0,0,0,0,0,0
+rid_82254175,44,F,40.2,13/06/2025,fièvre,Paludisme simple,Coartem,Patient simulé,31-50,6,pluie,0,0,0,0,0,0,0,0,0,1
+rid_53200014,53,F,40.0,31/12/2024,"fièvre, fatigue",R.A.S,Paracétamol,Patient simulé,51-70,12,seche,0,0,0,0,0,0,0,0,0,0
+rid_43491070,33,M,38.9,28/01/2025,"fièvre, maux de tête",Paludisme simple,Coartem,Patient simulé,31-50,1,seche,0,0,0,0,0,0,0,0,0,1
+rid_43568517,10,M,37.7,07/01/2025,"maux de tête, fatigue",Paludisme simple,Coartem,Patient simulé,6-15,1,seche,0,0,0,0,0,0,0,0,0,1
+rid_5171491,51,M,38.4,18/04/2025,"fièvre, vomissements, fatigue",R.A.S,Paracétamol,Patient simulé,51-70,4,seche,0,0,0,0,0,0,0,0,0,0
+rid_7540172,19,F,37.8,17/11/2025,fatigue,R.A.S,Paracétamol,Patient simulé,16-30,11,seche,0,0,0,0,0,0,0,0,0,0
+rid_99591749,52,F,37.6,15/02/2025,,R.A.S,Paracétamol,Patient simulé,51-70,2,seche,0,0,0,0,0,0,0,0,0,0
+rid_39994325,24,F,38.9,13/06/2025,"fièvre, maux de tête, vomissements",Paludisme simple,Coartem,Patient simulé,16-30,6,pluie,0,0,0,0,0,0,0,0,0,1
+rid_1352569,13,M,36.8,08/02/2025,frissons,R.A.S,Paracétamol,Patient simulé,6-15,2,seche,0,0,0,0,0,0,0,0,0,0
+rid_94428696,42,F,36.6,10/08/2025,"maux de tête, frissons",R.A.S,Paracétamol,Patient simulé,31-50,8,pluie,0,0,0,0,0,0,0,0,0,0
+rid_56794868,71,M,39.6,20/09/2025,"fièvre, maux de tête",Paludisme simple,Coartem,Patient simulé,70+,9,pluie,0,0,0,0,0,0,0,0,0,1
+rid_47323297,44,M,37.1,08/10/2025,fatigue,R.A.S,Paracétamol,Patient simulé,31-50,10,pluie,0,0,0,0,0,0,0,0,0,0
+rid_70964563,47,F,40.7,22/02/2025,"fièvre, maux de tête, frissons, fatigue",Paludisme simple,Coartem,Patient simulé,31-50,2,seche,0,0,0,0,0,0,0,0,0,1
+rid_95869395,76,F,36.8,01/06/2025,vomissements,R.A.S,Paracétamol,Patient simulé,70+,6,pluie,0,0,0,0,0,0,0,0,0,0
+rid_32303673,43,F,37.2,30/08/2025,frissons,R.A.S,Paracétamol,Patient simulé,31-50,8,pluie,0,0,0,0,0,0,0,0,0,0
+rid_60152909,38,M,36.8,28/10/2025,fatigue,R.A.S,Paracétamol,Patient simulé,31-50,10,pluie,0,0,0,0,0,0,0,0,0,0
+rid_39883802,8,F,40.1,23/05/2025,"fièvre, fatigue",Paludisme simple,Coartem,Patient simulé,6-15,5,pluie,0,0,0,0,0,0,0,0,0,1
+rid_83091777,13,F,37.3,25/03/2025,"frissons, vomissements, fatigue",R.A.S,Paracétamol,Patient simulé,6-15,3,seche,0,0,0,0,0,0,0,0,0,0
+rid_10133654,33,F,37.8,15/10/2025,,R.A.S,Paracétamol,Patient simulé,31-50,10,pluie,0,0,0,0,0,0,0,0,0,0
+rid_12797288,57,F,39.0,29/10/2025,"fièvre, frissons, fatigue",Paludisme simple,Coartem,Patient simulé,51-70,10,pluie,0,0,0,0,0,0,0,0,0,1
+rid_22852266,49,M,37.3,28/12/2024,frissons,R.A.S,Paracétamol,Patient simulé,31-50,12,seche,0,0,0,0,0,0,0,0,0,0
+rid_17382539,70,F,40.9,17/09/2025,"fièvre, fatigue",R.A.S,Paracétamol,Patient simulé,51-70,9,pluie,0,0,0,0,0,0,0,0,0,0
+rid_51343625,32,M,37.5,03/02/2025,maux de tête,R.A.S,Paracétamol,Patient simulé,31-50,2,seche,0,0,0,0,0,0,0,0,0,0
+rid_83307910,67,F,38.2,27/05/2025,"fièvre, frissons, vomissements, fatigue",R.A.S,Paracétamol,Patient simulé,51-70,5,pluie,0,0,0,0,0,0,0,0,0,0
+rid_60362452,24,M,40.1,10/08/2025,"fièvre, maux de tête, frissons, fatigue",Paludisme simple,Coartem,Patient simulé,16-30,8,pluie,0,0,0,0,0,0,0,0,0,1
+rid_38803793,15,F,38.5,27/12/2024,fièvre,R.A.S,Paracétamol,Patient simulé,6-15,12,seche,0,0,0,0,0,0,0,0,0,0
+rid_3775636,24,F,38.8,08/09/2025,"fièvre, vomissements, fatigue",R.A.S,Paracétamol,Patient simulé,16-30,9,pluie,0,0,0,0,0,0,0,0,0,0
+rid_73551315,9,M,36.2,18/06/2025,frissons,R.A.S,Paracétamol,Patient simulé,6-15,6,pluie,0,0,0,0,0,0,0,0,0,0
+rid_18802061,9,F,36.5,04/09/2025,"maux de tête, frissons",R.A.S,Paracétamol,Patient simulé,6-15,9,pluie,0,0,0,0,0,0,0,0,0,0
+rid_10924344,71,F,40.1,06/09/2025,"fièvre, vomissements",R.A.S,Paracétamol,Patient simulé,70+,9,pluie,0,0,0,0,0,0,0,0,0,0
+rid_98082649,38,F,37.0,09/12/2024,fatigue,R.A.S,Paracétamol,Patient simulé,31-50,12,seche,0,0,0,0,0,0,0,0,0,0
+rid_94893646,57,F,36.1,25/04/2025,"maux de tête, frissons",Paludisme simple,Coartem,Patient simulé,51-70,4,seche,0,0,0,0,0,0,0,0,0,1
+rid_70143173,52,F,36.6,02/08/2025,"maux de tête, vomissements, fatigue",R.A.S,Paracétamol,Patient simulé,51-70,8,pluie,0,0,0,0,0,0,0,0,0,0
+rid_43425740,33,M,40.6,13/02/2025,"fièvre, maux de tête",Paludisme simple,Coartem,Patient simulé,31-50,2,seche,0,0,0,0,0,0,0,0,0,1
+rid_14158420,78,M,40.0,07/05/2025,"fièvre, fatigue",R.A.S,Paracétamol,Patient simulé,70+,5,pluie,0,0,0,0,0,0,0,0,0,0
+rid_83746736,72,M,36.4,28/10/2025,,R.A.S,Paracétamol,Patient simulé,70+,10,pluie,0,0,0,0,0,0,0,0,0,0
+rid_31045397,50,M,40.5,07/03/2025,"fièvre, frissons, fatigue",Paludisme simple,Coartem,Patient simulé,31-50,3,seche,0,0,0,0,0,0,0,0,0,1
+rid_47514703,34,F,37.9,27/03/2025,fatigue,R.A.S,Paracétamol,Patient simulé,31-50,3,seche,0,0,0,0,0,0,0,0,0,0
+rid_30764948,60,F,40.9,21/10/2025,"fièvre, vomissements",R.A.S,Paracétamol,Patient simulé,51-70,10,pluie,0,0,0,0,0,0,0,0,0,0
+rid_95232882,62,M,36.1,06/12/2024,maux de tête,R.A.S,Paracétamol,Patient simulé,51-70,12,seche,0,0,0,0,0,0,0,0,0,0
+rid_98460864,37,F,38.7,10/08/2025,fièvre,R.A.S,Paracétamol,Patient simulé,31-50,8,pluie,0,0,0,0,0,0,0,0,0,0
+rid_54816720,79,M,41.1,13/10/2025,"fièvre, maux de tête, fatigue",Paludisme simple,Coartem,Patient simulé,70+,10,pluie,0,0,0,0,0,0,0,0,0,1
+rid_37802327,41,F,37.4,21/07/2025,frissons,R.A.S,Paracétamol,Patient simulé,31-50,7,pluie,0,0,0,0,0,0,0,0,0,0
+rid_32793211,12,F,36.1,23/11/2024,"maux de tête, fatigue",R.A.S,Paracétamol,Patient simulé,6-15,11,seche,0,0,0,0,0,0,0,0,0,0
+rid_93550490,49,F,37.6,05/02/2025,"maux de tête, fatigue",R.A.S,Paracétamol,Patient simulé,31-50,2,seche,0,0,0,0,0,0,0,0,0,0
+rid_16624104,65,M,40.1,13/03/2025,"fièvre, maux de tête, frissons, fatigue",R.A.S,Paracétamol,Patient simulé,51-70,3,seche,0,0,0,0,0,0,0,0,0,0
+rid_94808145,76,F,36.2,08/06/2025,"maux de tête, frissons, vomissements, fatigue",R.A.S,Paracétamol,Patient simulé,70+,6,pluie,0,0,0,0,0,0,0,0,0,0
+rid_41660510,17,F,36.1,27/01/2025,,R.A.S,Paracétamol,Patient simulé,16-30,1,seche,0,0,0,0,0,0,0,0,0,0
+rid_72387518,10,M,36.1,03/08/2025,,R.A.S,Paracétamol,Patient simulé,6-15,8,pluie,0,0,0,0,0,0,0,0,0,0
+rid_15341989,17,M,38.3,05/12/2024,fièvre,R.A.S,Paracétamol,Patient simulé,16-30,12,seche,0,0,0,0,0,0,0,0,0,0
+rid_1458524,60,F,39.9,26/02/2025,"fièvre, maux de tête, fatigue",Paludisme simple,Coartem,Patient simulé,51-70,2,seche,0,0,0,0,0,0,0,0,0,1
+rid_68578161,21,F,36.6,22/05/2025,fatigue,R.A.S,Paracétamol,Patient simulé,16-30,5,pluie,0,0,0,0,0,0,0,0,0,0
+rid_65146557,29,F,39.4,23/07/2025,"fièvre, maux de tête, frissons",R.A.S,Paracétamol,Patient simulé,16-30,7,pluie,0,0,0,0,0,0,0,0,0,0
+rid_71060276,20,M,40.3,07/07/2025,"fièvre, frissons, fatigue",Paludisme simple,Coartem,Patient simulé,16-30,7,pluie,0,0,0,0,0,0,0,0,0,1
+rid_27165140,30,M,40.4,01/05/2025,"fièvre, maux de tête",Paludisme simple,Coartem,Patient simulé,16-30,5,pluie,0,0,0,0,0,0,0,0,0,1
+rid_40696302,64,M,41.4,23/09/2025,"fièvre, fatigue",R.A.S,Paracétamol,Patient simulé,51-70,9,pluie,0,0,0,0,0,0,0,0,0,0
+rid_37252739,27,F,41.0,26/12/2024,"fièvre, fatigue",R.A.S,Paracétamol,Patient simulé,16-30,12,seche,0,0,0,0,0,0,0,0,0,0
+rid_35728869,63,F,39.6,25/06/2025,"fièvre, fatigue",R.A.S,Paracétamol,Patient simulé,51-70,6,pluie,0,0,0,0,0,0,0,0,0,0
+rid_79055213,56,M,36.6,01/09/2025,"maux de tête, frissons",R.A.S,Paracétamol,Patient simulé,51-70,9,pluie,0,0,0,0,0,0,0,0,0,0
+rid_68134184,68,M,38.5,02/05/2025,"fièvre, maux de tête, fatigue",R.A.S,Paracétamol,Patient simulé,51-70,5,pluie,0,0,0,0,0,0,0,0,0,0
+rid_10934923,27,M,38.2,09/10/2025,"fièvre, frissons, fatigue",R.A.S,Paracétamol,Patient simulé,16-30,10,pluie,0,0,0,0,0,0,0,0,0,0
+rid_18062978,3,F,38.0,25/02/2025,frissons,R.A.S,Paracétamol,Patient simulé,0-5,2,seche,0,0,0,0,0,0,0,0,0,0
+rid_97777921,15,F,38.2,26/03/2025,"fièvre, maux de tête, frissons, fatigue",Paludisme simple,Coartem,Patient simulé,6-15,3,seche,0,0,0,0,0,0,0,0,0,1
+rid_44785857,25,M,37.8,08/07/2025,"maux de tête, frissons, vomissements",R.A.S,Paracétamol,Patient simulé,16-30,7,pluie,0,0,0,0,0,0,0,0,0,0
+rid_70503529,67,F,36.4,20/11/2025,maux de tête,Paludisme simple,Coartem,Patient simulé,51-70,11,seche,0,0,0,0,0,0,0,0,0,1
+rid_63969847,45,M,38.5,31/08/2025,"fièvre, fatigue",R.A.S,Paracétamol,Patient simulé,31-50,8,pluie,0,0,0,0,0,0,0,0,0,0
+rid_88834357,22,F,41.3,22/09/2025,fièvre,R.A.S,Paracétamol,Patient simulé,16-30,9,pluie,0,0,0,0,0,0,0,0,0,0
+rid_56230057,21,F,41.5,15/10/2025,"fièvre, maux de tête, frissons, vomissements",Paludisme simple,Coartem,Patient simulé,16-30,10,pluie,0,0,0,0,0,0,0,0,0,1
+rid_65602770,31,F,40.3,27/05/2025,"fièvre, maux de tête",Paludisme simple,Coartem,Patient simulé,31-50,5,pluie,0,0,0,0,0,0,0,0,0,1
+rid_26835436,29,F,41.0,01/09/2025,fièvre,R.A.S,Paracétamol,Patient simulé,16-30,9,pluie,0,0,0,0,0,0,0,0,0,0
+rid_1640614,53,F,36.9,07/11/2025,maux de tête,R.A.S,Paracétamol,Patient simulé,51-70,11,seche,0,0,0,0,0,0,0,0,0,0
+rid_85374691,70,F,40.2,05/12/2024,"fièvre, frissons",R.A.S,Paracétamol,Patient simulé,51-70,12,seche,0,0,0,0,0,0,0,0,0,0
+rid_33561661,52,F,37.6,11/01/2025,frissons,R.A.S,Paracétamol,Patient simulé,51-70,1,seche,0,0,0,0,0,0,0,0,0,0
+rid_9706852,32,M,41.2,24/07/2025,"fièvre, maux de tête, frissons",Paludisme simple,Coartem,Patient simulé,31-50,7,pluie,0,0,0,0,0,0,0,0,0,1
+rid_88523147,1,M,41.1,26/11/2024,"fièvre, maux de tête, fatigue",Paludisme simple,Coartem,Patient simulé,0-5,11,seche,0,0,0,0,0,0,0,0,0,1
+rid_90462656,49,F,36.9,24/04/2025,frissons,R.A.S,Paracétamol,Patient simulé,31-50,4,seche,0,0,0,0,0,0,0,0,0,0
+rid_41015075,19,F,39.4,28/11/2024,"fièvre, frissons",Paludisme simple,Coartem,Patient simulé,16-30,11,seche,0,0,0,0,0,0,0,0,0,1
+rid_53488732,46,M,41.2,09/05/2025,"fièvre, fatigue",Paludisme simple,Coartem,Patient simulé,31-50,5,pluie,0,0,0,0,0,0,0,0,0,1
+rid_52079017,77,F,37.6,07/12/2024,"maux de tête, fatigue",R.A.S,Paracétamol,Patient simulé,70+,12,seche,0,0,0,0,0,0,0,0,0,0
+rid_25972562,78,M,40.8,24/01/2025,"fièvre, maux de tête, fatigue",Paludisme simple,Coartem,Patient simulé,70+,1,seche,0,0,0,0,0,0,0,0,0,1
+rid_34106390,1,M,38.8,30/01/2025,"fièvre, fatigue",R.A.S,Paracétamol,Patient simulé,0-5,1,seche,0,0,0,0,0,0,0,0,0,0
+rid_52112148,33,F,38.5,10/01/2025,"fièvre, maux de tête",R.A.S,Paracétamol,Patient simulé,31-50,1,seche,0,0,0,0,0,0,0,0,0,0
+rid_1823497,52,F,41.4,04/05/2025,fièvre,R.A.S,Paracétamol,Patient simulé,51-70,5,pluie,0,0,0,0,0,0,0,0,0,0
+rid_28999892,13,M,37.5,26/01/2025,"maux de tête, vomissements",R.A.S,Paracétamol,Patient simulé,6-15,1,seche,0,0,0,0,0,0,0,0,0,0
+rid_66538601,21,M,38.5,29/06/2025,"fièvre, maux de tête, fatigue",R.A.S,Paracétamol,Patient simulé,16-30,6,pluie,0,0,0,0,0,0,0,0,0,0
+rid_46743241,71,F,41.3,14/09/2025,fièvre,R.A.S,Paracétamol,Patient simulé,70+,9,pluie,0,0,0,0,0,0,0,0,0,0
+rid_38373886,50,M,40.2,13/10/2025,fièvre,R.A.S,Paracétamol,Patient simulé,31-50,10,pluie,0,0,0,0,0,0,0,0,0,0
+rid_47504236,51,M,38.0,11/10/2025,"maux de tête, frissons, fatigue",R.A.S,Paracétamol,Patient simulé,51-70,10,pluie,0,0,0,0,0,0,0,0,0,0
+rid_39111996,47,M,41.4,31/08/2025,"fièvre, maux de tête, vomissements, fatigue",R.A.S,Paracétamol,Patient simulé,31-50,8,pluie,0,0,0,0,0,0,0,0,0,0
+rid_74882334,35,F,40.0,14/03/2025,"fièvre, maux de tête, frissons",Paludisme simple,Coartem,Patient simulé,31-50,3,seche,0,0,0,0,0,0,0,0,0,1
+rid_89513090,19,F,36.4,31/12/2024,fatigue,R.A.S,Paracétamol,Patient simulé,16-30,12,seche,0,0,0,0,0,0,0,0,0,0
+rid_52363258,62,F,36.2,14/04/2025,fatigue,R.A.S,Paracétamol,Patient simulé,51-70,4,seche,0,0,0,0,0,0,0,0,0,0
+rid_85700814,67,F,39.8,06/02/2025,"fièvre, fatigue",R.A.S,Paracétamol,Patient simulé,51-70,2,seche,0,0,0,0,0,0,0,0,0,0
+rid_75205806,33,M,38.5,27/02/2025,fièvre,R.A.S,Paracétamol,Patient simulé,31-50,2,seche,0,0,0,0,0,0,0,0,0,0
+rid_6446260,50,F,39.8,18/05/2025,"fièvre, maux de tête, frissons",Paludisme simple,Coartem,Patient simulé,31-50,5,pluie,0,0,0,0,0,0,0,0,0,1
+rid_556284,76,F,37.6,20/09/2025,"frissons, fatigue",R.A.S,Paracétamol,Patient simulé,70+,9,pluie,0,0,0,0,0,0,0,0,0,0
+rid_53232691,67,M,37.2,22/09/2025,frissons,R.A.S,Paracétamol,Patient simulé,51-70,9,pluie,0,0,0,0,0,0,0,0,0,0
+rid_11007916,48,F,39.6,09/12/2024,"fièvre, maux de tête",Paludisme simple,Coartem,Patient simulé,31-50,12,seche,0,0,0,0,0,0,0,0,0,1
+rid_68590166,9,M,39.5,16/06/2025,"fièvre, fatigue",R.A.S,Paracétamol,Patient simulé,6-15,6,pluie,0,0,0,0,0,0,0,0,0,0
+rid_12119548,44,M,38.5,15/01/2025,"fièvre, frissons, vomissements, fatigue",R.A.S,Paracétamol,Patient simulé,31-50,1,seche,0,0,0,0,0,0,0,0,0,0
+rid_62060534,30,F,40.8,26/02/2025,"fièvre, maux de tête",R.A.S,Paracétamol,Patient simulé,16-30,2,seche,0,0,0,0,0,0,0,0,0,0
+rid_72070849,27,M,40.4,17/01/2025,"fièvre, frissons",Paludisme simple,Coartem,Patient simulé,16-30,1,seche,0,0,0,0,0,0,0,0,0,1
+rid_50663583,31,F,41.4,31/01/2025,"fièvre, maux de tête",Paludisme simple,Coartem,Patient simulé,31-50,1,seche,0,0,0,0,0,0,0,0,0,1
+rid_63212634,56,M,40.0,27/03/2025,"fièvre, fatigue",R.A.S,Paracétamol,Patient simulé,51-70,3,seche,0,0,0,0,0,0,0,0,0,0
+rid_81211366,57,F,36.9,09/12/2024,,Paludisme simple,Coartem,Patient simulé,51-70,12,seche,0,0,0,0,0,0,0,0,0,1
+rid_91620155,20,M,37.1,11/02/2025,"frissons, vomissements, fatigue",R.A.S,Paracétamol,Patient simulé,16-30,2,seche,0,0,0,0,0,0,0,0,0,0
+rid_56868532,38,M,37.5,19/01/2025,"maux de tête, fatigue",R.A.S,Paracétamol,Patient simulé,31-50,1,seche,0,0,0,0,0,0,0,0,0,0
+rid_87219322,48,F,37.0,17/11/2025,"frissons, fatigue",R.A.S,Paracétamol,Patient simulé,31-50,11,seche,0,0,0,0,0,0,0,0,0,0
+rid_61992464,8,M,36.3,03/01/2025,"frissons, fatigue",R.A.S,Paracétamol,Patient simulé,6-15,1,seche,0,0,0,0,0,0,0,0,0,0
+rid_1122790,78,F,38.0,30/07/2025,,R.A.S,Paracétamol,Patient simulé,70+,7,pluie,0,0,0,0,0,0,0,0,0,0
+rid_85543309,59,M,37.8,17/02/2025,"maux de tête, fatigue",R.A.S,Paracétamol,Patient simulé,51-70,2,seche,0,0,0,0,0,0,0,0,0,0
+rid_19545770,61,M,36.1,15/01/2025,"frissons, vomissements",R.A.S,Paracétamol,Patient simulé,51-70,1,seche,0,0,0,0,0,0,0,0,0,0
+rid_95570544,37,F,39.7,15/11/2025,"fièvre, maux de tête, frissons, fatigue",Paludisme simple,Coartem,Patient simulé,31-50,11,seche,0,0,0,0,0,0,0,0,0,1
+rid_75719441,54,M,36.6,17/11/2025,fatigue,R.A.S,Paracétamol,Patient simulé,51-70,11,seche,0,0,0,0,0,0,0,0,0,0
+rid_65212226,23,F,38.9,24/10/2025,"fièvre, maux de tête, fatigue",Paludisme simple,Coartem,Patient simulé,16-30,10,pluie,0,0,0,0,0,0,0,0,0,1
+rid_96432493,49,F,41.4,06/05/2025,"fièvre, fatigue",R.A.S,Paracétamol,Patient simulé,31-50,5,pluie,0,0,0,0,0,0,0,0,0,0
+rid_75350841,6,F,39.6,06/04/2025,fièvre,R.A.S,Paracétamol,Patient simulé,6-15,4,seche,0,0,0,0,0,0,0,0,0,0
+rid_31781479,2,M,41.0,20/08/2025,"fièvre, maux de tête, fatigue",Paludisme simple,Coartem,Patient simulé,0-5,8,pluie,0,0,0,0,0,0,0,0,0,1
+rid_82123161,51,M,36.9,06/08/2025,,R.A.S,Paracétamol,Patient simulé,51-70,8,pluie,0,0,0,0,0,0,0,0,0,0
+rid_79179306,6,F,39.2,21/04/2025,"fièvre, fatigue",Paludisme simple,Coartem,Patient simulé,6-15,4,seche,0,0,0,0,0,0,0,0,0,1
+rid_66812356,79,M,37.9,24/08/2025,fatigue,R.A.S,Paracétamol,Patient simulé,70+,8,pluie,0,0,0,0,0,0,0,0,0,0
+rid_72249489,59,F,40.4,18/05/2025,"fièvre, maux de tête, frissons",Paludisme simple,Coartem,Patient simulé,51-70,5,pluie,0,0,0,0,0,0,0,0,0,1
+rid_45898345,39,M,39.3,01/12/2024,"fièvre, maux de tête",Paludisme simple,Coartem,Patient simulé,31-50,12,seche,0,0,0,0,0,0,0,0,0,1
+rid_60390764,28,F,38.2,15/10/2025,"fièvre, fatigue",R.A.S,Paracétamol,Patient simulé,16-30,10,pluie,0,0,0,0,0,0,0,0,0,0
+rid_79957211,17,F,40.4,07/12/2024,"fièvre, maux de tête",Paludisme simple,Coartem,Patient simulé,16-30,12,seche,0,0,0,0,0,0,0,0,0,1
+rid_88634839,28,F,38.9,13/05/2025,fièvre,R.A.S,Paracétamol,Patient simulé,16-30,5,pluie,0,0,0,0,0,0,0,0,0,0
+rid_98360392,24,M,38.6,14/08/2025,"fièvre, fatigue",R.A.S,Paracétamol,Patient simulé,16-30,8,pluie,0,0,0,0,0,0,0,0,0,0
+rid_8185245,68,F,38.4,23/10/2025,"fièvre, vomissements",R.A.S,Paracétamol,Patient simulé,51-70,10,pluie,0,0,0,0,0,0,0,0,0,0
+rid_58211681,43,M,37.2,06/01/2025,"vomissements, fatigue",R.A.S,Paracétamol,Patient simulé,31-50,1,seche,0,0,0,0,0,0,0,0,0,0
+rid_24714041,53,F,36.4,04/06/2025,maux de tête,R.A.S,Paracétamol,Patient simulé,51-70,6,pluie,0,0,0,0,0,0,0,0,0,0
+rid_78420724,3,M,39.6,24/09/2025,"fièvre, maux de tête",R.A.S,Paracétamol,Patient simulé,0-5,9,pluie,0,0,0,0,0,0,0,0,0,0
+rid_75513440,34,F,41.3,30/11/2024,fièvre,R.A.S,Paracétamol,Patient simulé,31-50,11,seche,0,0,0,0,0,0,0,0,0,0
+rid_49404651,73,F,36.8,06/06/2025,fatigue,R.A.S,Paracétamol,Patient simulé,70+,6,pluie,0,0,0,0,0,0,0,0,0,0
+rid_16811456,29,M,37.7,09/03/2025,maux de tête,R.A.S,Paracétamol,Patient simulé,16-30,3,seche,0,0,0,0,0,0,0,0,0,0
+rid_60256604,22,F,36.8,06/10/2025,"frissons, fatigue",Paludisme simple,Coartem,Patient simulé,16-30,10,pluie,0,0,0,0,0,0,0,0,0,1
+rid_15625590,44,M,40.4,14/04/2025,"fièvre, frissons, vomissements",Paludisme simple,Coartem,Patient simulé,31-50,4,seche,0,0,0,0,0,0,0,0,0,1
+rid_23536302,10,M,40.5,26/02/2025,"fièvre, fatigue",R.A.S,Paracétamol,Patient simulé,6-15,2,seche,0,0,0,0,0,0,0,0,0,0
+rid_94768100,51,F,41.0,14/11/2025,"fièvre, vomissements",R.A.S,Paracétamol,Patient simulé,51-70,11,seche,0,0,0,0,0,0,0,0,0,0
+rid_1402403,47,F,37.1,19/07/2025,,R.A.S,Paracétamol,Patient simulé,31-50,7,pluie,0,0,0,0,0,0,0,0,0,0
+rid_13994826,44,M,39.0,12/08/2025,"fièvre, frissons, fatigue",Paludisme simple,Coartem,Patient simulé,31-50,8,pluie,0,0,0,0,0,0,0,0,0,1
+rid_38679289,65,F,38.6,23/05/2025,"fièvre, maux de tête",Paludisme simple,Coartem,Patient simulé,51-70,5,pluie,0,0,0,0,0,0,0,0,0,1
+rid_77576915,48,M,36.8,25/07/2025,"maux de tête, frissons, vomissements, fatigue",R.A.S,Paracétamol,Patient simulé,31-50,7,pluie,0,0,0,0,0,0,0,0,0,0
+rid_81619675,28,M,39.5,25/04/2025,"fièvre, maux de tête",Paludisme simple,Coartem,Patient simulé,16-30,4,seche,0,0,0,0,0,0,0,0,0,1
+rid_58025919,60,M,38.2,20/07/2025,"fièvre, vomissements",R.A.S,Paracétamol,Patient simulé,51-70,7,pluie,0,0,0,0,0,0,0,0,0,0
+rid_89051129,45,F,41.4,21/01/2025,"fièvre, frissons, fatigue",Paludisme simple,Coartem,Patient simulé,31-50,1,seche,0,0,0,0,0,0,0,0,0,1
+rid_45596376,30,M,39.6,31/10/2025,"fièvre, vomissements, fatigue",Paludisme simple,Coartem,Patient simulé,16-30,10,pluie,0,0,0,0,0,0,0,0,0,1
+rid_10031791,41,M,40.9,29/10/2025,"fièvre, fatigue",R.A.S,Paracétamol,Patient simulé,31-50,10,pluie,0,0,0,0,0,0,0,0,0,0
+rid_58414168,21,F,36.4,19/04/2025,frissons,R.A.S,Paracétamol,Patient simulé,16-30,4,seche,0,0,0,0,0,0,0,0,0,0
+rid_9991421,12,F,37.9,04/09/2025,"maux de tête, fatigue",R.A.S,Paracétamol,Patient simulé,6-15,9,pluie,0,0,0,0,0,0,0,0,0,0
+rid_21424980,25,M,41.0,13/11/2025,"fièvre, fatigue",R.A.S,Paracétamol,Patient simulé,16-30,11,seche,0,0,0,0,0,0,0,0,0,0
+rid_93010532,55,F,39.8,07/07/2025,"fièvre, maux de tête, fatigue",Paludisme simple,Coartem,Patient simulé,51-70,7,pluie,0,0,0,0,0,0,0,0,0,1
+rid_98614514,67,F,38.7,14/11/2025,"fièvre, fatigue",R.A.S,Paracétamol,Patient simulé,51-70,11,seche,0,0,0,0,0,0,0,0,0,0
+rid_83349328,52,M,38.9,17/12/2024,"fièvre, maux de tête",Paludisme simple,Coartem,Patient simulé,51-70,12,seche,0,0,0,0,0,0,0,0,0,1
+rid_6787728,25,F,36.5,12/04/2025,fatigue,R.A.S,Paracétamol,Patient simulé,16-30,4,seche,0,0,0,0,0,0,0,0,0,0
+rid_462831,16,M,37.2,16/09/2025,,R.A.S,Paracétamol,Patient simulé,16-30,9,pluie,0,0,0,0,0,0,0,0,0,0
+rid_92754793,72,M,38.4,10/10/2025,"fièvre, maux de tête, frissons, fatigue",R.A.S,Paracétamol,Patient simulé,70+,10,pluie,0,0,0,0,0,0,0,0,0,0
+rid_38099031,20,M,39.2,24/11/2024,"fièvre, frissons, fatigue",Paludisme simple,Coartem,Patient simulé,16-30,11,seche,0,0,0,0,0,0,0,0,0,1
+rid_11828972,45,M,39.2,22/04/2025,"fièvre, maux de tête, frissons",R.A.S,Paracétamol,Patient simulé,31-50,4,seche,0,0,0,0,0,0,0,0,0,0
+rid_74339929,31,M,38.3,27/02/2025,fièvre,R.A.S,Paracétamol,Patient simulé,31-50,2,seche,0,0,0,0,0,0,0,0,0,0
+rid_57742014,49,F,39.5,07/07/2025,"fièvre, vomissements",R.A.S,Paracétamol,Patient simulé,31-50,7,pluie,0,0,0,0,0,0,0,0,0,0
+rid_74677984,51,M,41.3,05/07/2025,"fièvre, fatigue",R.A.S,Paracétamol,Patient simulé,51-70,7,pluie,0,0,0,0,0,0,0,0,0,0
+rid_71786109,25,M,39.9,05/09/2025,"fièvre, vomissements, fatigue",R.A.S,Paracétamol,Patient simulé,16-30,9,pluie,0,0,0,0,0,0,0,0,0,0
+rid_37877501,6,M,38.8,08/04/2025,"fièvre, maux de tête",Paludisme simple,Coartem,Patient simulé,6-15,4,seche,0,0,0,0,0,0,0,0,0,1
+rid_63038749,45,F,38.0,22/06/2025,"maux de tête, frissons, fatigue",R.A.S,Paracétamol,Patient simulé,31-50,6,pluie,0,0,0,0,0,0,0,0,0,0
+rid_99856587,29,M,39.2,20/09/2025,fièvre,R.A.S,Paracétamol,Patient simulé,16-30,9,pluie,0,0,0,0,0,0,0,0,0,0
+rid_61922199,40,M,37.4,26/03/2025,"frissons, fatigue",Paludisme simple,Coartem,Patient simulé,31-50,3,seche,0,0,0,0,0,0,0,0,0,1
+rid_68344964,3,F,37.2,23/07/2025,frissons,Paludisme simple,Coartem,Patient simulé,0-5,7,pluie,0,0,0,0,0,0,0,0,0,1
+rid_54257501,59,F,39.4,04/03/2025,"fièvre, frissons, fatigue",Paludisme simple,Coartem,Patient simulé,51-70,3,seche,0,0,0,0,0,0,0,0,0,1
+rid_3018483,69,M,39.8,14/02/2025,"fièvre, fatigue",R.A.S,Paracétamol,Patient simulé,51-70,2,seche,0,0,0,0,0,0,0,0,0,0
+rid_82322454,40,F,41.4,28/07/2025,"fièvre, maux de tête",Paludisme simple,Coartem,Patient simulé,31-50,7,pluie,0,0,0,0,0,0,0,0,0,1
+rid_96639562,14,F,36.1,11/02/2025,fatigue,R.A.S,Paracétamol,Patient simulé,6-15,2,seche,0,0,0,0,0,0,0,0,0,0
+rid_1787761,47,F,39.6,01/04/2025,"fièvre, fatigue",Paludisme simple,Coartem,Patient simulé,31-50,4,seche,0,0,0,0,0,0,0,0,0,1
+rid_92041988,74,F,36.7,24/07/2025,"frissons, vomissements",R.A.S,Paracétamol,Patient simulé,70+,7,pluie,0,0,0,0,0,0,0,0,0,0
+rid_3111945,31,M,38.0,27/04/2025,fatigue,R.A.S,Paracétamol,Patient simulé,31-50,4,seche,0,0,0,0,0,0,0,0,0,0
+rid_69962526,64,M,40.0,06/12/2024,"fièvre, maux de tête, frissons",Paludisme simple,Coartem,Patient simulé,51-70,12,seche,0,0,0,0,0,0,0,0,0,1
+rid_34286015,39,M,36.6,07/12/2024,,R.A.S,Paracétamol,Patient simulé,31-50,12,seche,0,0,0,0,0,0,0,0,0,0
+rid_63474743,12,F,36.1,01/11/2025,,R.A.S,Paracétamol,Patient simulé,6-15,11,seche,0,0,0,0,0,0,0,0,0,0
+rid_66547925,28,F,41.0,12/06/2025,"fièvre, maux de tête, frissons, fatigue",R.A.S,Paracétamol,Patient simulé,16-30,6,pluie,0,0,0,0,0,0,0,0,0,0
+rid_88780926,9,F,40.7,03/08/2025,"fièvre, frissons",R.A.S,Paracétamol,Patient simulé,6-15,8,pluie,0,0,0,0,0,0,0,0,0,0
+rid_41397047,62,M,40.7,12/06/2025,"fièvre, maux de tête, frissons, fatigue",Paludisme simple,Coartem,Patient simulé,51-70,6,pluie,0,0,0,0,0,0,0,0,0,1
+rid_59982434,26,M,38.4,05/05/2025,"fièvre, frissons, fatigue",R.A.S,Paracétamol,Patient simulé,16-30,5,pluie,0,0,0,0,0,0,0,0,0,0
+rid_39684038,75,M,36.4,07/09/2025,"frissons, fatigue",R.A.S,Paracétamol,Patient simulé,70+,9,pluie,0,0,0,0,0,0,0,0,0,0
+rid_73466877,35,M,40.3,31/07/2025,"fièvre, frissons, vomissements",Paludisme simple,Coartem,Patient simulé,31-50,7,pluie,0,0,0,0,0,0,0,0,0,1
+rid_87273497,35,M,38.7,13/10/2025,"fièvre, fatigue",R.A.S,Paracétamol,Patient simulé,31-50,10,pluie,0,0,0,0,0,0,0,0,0,0
+rid_10535594,66,M,39.0,10/08/2025,fièvre,R.A.S,Paracétamol,Patient simulé,51-70,8,pluie,0,0,0,0,0,0,0,0,0,0
+rid_17787036,28,M,36.9,24/04/2025,fatigue,R.A.S,Paracétamol,Patient simulé,16-30,4,seche,0,0,0,0,0,0,0,0,0,0
+rid_10147308,78,F,36.9,22/07/2025,fatigue,Paludisme simple,Coartem,Patient simulé,70+,7,pluie,0,0,0,0,0,0,0,0,0,1
+rid_33514840,57,F,40.9,09/09/2025,"fièvre, fatigue",R.A.S,Paracétamol,Patient simulé,51-70,9,pluie,0,0,0,0,0,0,0,0,0,0
+rid_77387332,70,F,41.2,19/07/2025,"fièvre, fatigue",R.A.S,Paracétamol,Patient simulé,51-70,7,pluie,0,0,0,0,0,0,0,0,0,0

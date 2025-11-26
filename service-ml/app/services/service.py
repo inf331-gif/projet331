@@ -59,11 +59,9 @@ def pipeline_orchestrator(ml_models_dict):
     
     try:
         
-        # Etape 1: Extraction & Génération CSV
         logger.info("1. Génération du dataset depuis la DB...")
         generateur.generer_dataset(from_db=True, save=True)
         
-        # Etape 2: Nettoyage
         logger.info("2. Nettoyage des données...")
         processed_csv = Path(settings.PROCESSED_DIR) / "patients_client.csv"
         if not processed_csv.exists():
@@ -72,13 +70,11 @@ def pipeline_orchestrator(ml_models_dict):
         df = pd.read_csv(processed_csv)
         X_train, X_test, X_val, y_train, y_test, y_val = cleaning.cleaning_process(df)
         
-        # Etape 3: Transformation en Images
         logger.info("3. Génération des images...")
         transform_images.generer_sauvergarde_image(X_train, y_train, settings.IMAGES_TRAIN, settings.TAILLE_IMAGE)
         transform_images.generer_sauvergarde_image(X_val, y_val, settings.IMAGES_VALIDATION, settings.TAILLE_IMAGE)
         transform_images.generer_sauvergarde_image(X_test, y_test, settings.IMAGES_TEST, settings.TAILLE_IMAGE)
         
-        # Etape 4: Entraînement
         logger.info("4. Entraînement du modèle CNN...")
         new_model, metrics = training.entrainement() 
         
